@@ -21,30 +21,30 @@ faqs:
     answer: "The older GE models, such as the GXSH40V, GXSH45V and GXMH31H, are on NSF's own NSF/ANSI 44 listing under GE Appliances, but GE flags them as obsolete. The 2025 Wi-Fi models, GXSH35W, GXSH45W and GXMD30W, are not on NSF's list. Their manual says they are certified by IAPMO R&T to NSF/ANSI 44 for hardness reduction and NSF/ANSI 372 for lead content, so look them up with IAPMO rather than NSF."
 ---
 
-**NSF certified water softeners** are easy to claim and quick to check. On 2 October 2026, NSF's NSF/ANSI 44 listing covered softeners sold as Whirlpool, EcoPure, Morton, Rheem, North Star and Kenmore, all under one company, Water Channel Partners. It also covered WaterBoss and older GE models. Of the certified models, the ones you could actually order on Amazon that day were the EcoPure EP31 and EP42 and a WaterBoss listing. The current GE range is certified to the same standard by a different body, IAPMO R&T. Several popular online brands, including SoftPro, SpringWell, Aquasure and Pelican, had no NSF/ANSI 44 listing under their own names.
+**NSF certified water softeners** are easy to claim and quick to check. On 2 October 2026, NSF's NSF/ANSI 44 listing covered softeners sold as Whirlpool, EcoPure, Morton, Rheem, North Star and Kenmore, all under one company, Water Channel Partners. It also covered WaterBoss and older GE models. Of the certified models, this page links the EcoPure EP31 and EP42 and a 22,000-grain WaterBoss listing on Amazon. The current GE range is certified to the same standard by a different body, IAPMO R&T. Several popular online brands, including SoftPro, SpringWell, Aquasure and Pelican, had no NSF/ANSI 44 listing under their own names.
 
 That is the finding in short. Below, 14 models are checked one at a time, with the date, the listed company and what the listing does and does not prove.
 
 ## NSF Certified Water Softeners: The Model-by-Model Check
 
-| Model | What the box or listing says | NSF/ANSI 44 check, 2 Oct 2026 | Listed company | NSF flow | Amazon on 1 to 2 Oct |
+| Model | What the box or listing says | NSF/ANSI 44 check, 2 Oct 2026 | Listed company | NSF flow | Amazon listing |
 |---|---|---|---|---|---|
 | EcoPure EP31 | "NSF-Certified" in Amazon title | **Listed**: hardness reduction, efficiency rated | Water Channel Partners | 7.2 gpm | [Check price on Amazon](https://www.amazon.com/dp/B01N5S983U) |
 | EcoPure EP42 | "NSF-Certified" in Amazon listing | **Listed**: hardness reduction, efficiency rated | Water Channel Partners | 8.2 gpm | [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK) |
-| EcoPure EPHS | "NSF Certified" in Amazon title | **Listed**: plus barium and radium reduction | Water Channel Partners | 8 gpm | Currently unavailable on 1 Oct |
-| Whirlpool WHES33 | "NSF certified" in listing copy | **Listed** | Water Channel Partners | 8 gpm | Currently unavailable on 1 Oct |
-| Whirlpool WHES40E | "NSF certified" in Amazon title | **Listed** as WHES40 | Water Channel Partners | 7.6 gpm | Listing returned 404 on 1 Oct |
-| Morton M34 | NSF certified in manual | **Listed** | Water Channel Partners | per listing | MSD34C currently unavailable on 1 Oct |
+| EcoPure EPHS | "NSF Certified" in Amazon title | **Listed**: plus barium and radium reduction | Water Channel Partners | 8 gpm | Not linked |
+| Whirlpool WHES33 | "NSF certified" in listing copy | **Listed** | Water Channel Partners | 8 gpm | Not linked |
+| Whirlpool WHES40E | "NSF certified" in Amazon title | **Listed** as WHES40 | Water Channel Partners | 7.6 gpm | Not linked |
+| Morton M34 | NSF certified in manual | **Listed** | Water Channel Partners | per listing | Not linked |
 | WaterBoss 700 (22,000 grain) | Certified in manual | **Listed**: plus barium and radium | WaterBoss, Groveport, OH | 8 gpm | 22,000-grain listing, model not confirmed: [Check price on Amazon](https://www.amazon.com/dp/B000R8UN34) |
-| WaterBoss 900 | Certified in manual | **Listed** | WaterBoss | 7.5 gpm | Currently unavailable on 1 Oct |
-| GE GXSH40V / GXSH45V | NSF certified | **Listed**; GE flags them obsolete | GE Appliances | per listing | No active offer on 1 Oct |
+| WaterBoss 900 | Certified in manual | **Listed** | WaterBoss | 7.5 gpm | Not linked |
+| GE GXSH40V / GXSH45V | NSF certified | **Listed**; GE flags them obsolete | GE Appliances | per listing | Not linked |
 | GE GXSH35W | NSF/ANSI 44 in manual | **Not on NSF's list**; manual names IAPMO R&T | GE Appliances (warrantor) | n/a | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
 | SoftPro Elite 48k | "NSF / WQA / ANSI Certified" badge | **No SoftPro entry**; Canature lists its own models | (Canature, reported) | n/a | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
-| SpringWell SS | Not checked for claims | **No matching products** | none | n/a | Currently unavailable on 1 Oct |
-| Aquasure Harmony | Not checked for claims | **No 44 listing**; Aquasure lists only RO membranes under NSF/ANSI 58 | Aquasure Corporation | n/a | Listed |
-| Pelican | Not checked for claims | **No matching products** under 44 | none | n/a | Not checked |
+| SpringWell SS | Not checked for claims | **No matching products** | none | n/a | Not linked |
+| Aquasure Harmony | Not checked for claims | **No 44 listing**; Aquasure lists only RO membranes under NSF/ANSI 58 | Aquasure Corporation | n/a | Not linked |
+| Pelican | Not checked for claims | **No matching products** under 44 | none | n/a | Not linked |
 
-> **How this list was built.** Each model was searched on [NSF's NSF/ANSI 44 listing](https://info.nsf.org/Certified/DWTU/Listings.asp?Standard=044) by trade name and by company on 2 October 2026, and the result recorded as found. Box and listing claims come from the Amazon titles, the maker's page or the owner's manual. Amazon availability is from our checks on 1 and 2 October. Nothing was physically tested.
+> **How this list was built.** Each model was searched on [NSF's NSF/ANSI 44 listing](https://info.nsf.org/Certified/DWTU/Listings.asp?Standard=044) by trade name and by company on 2 October 2026, and the result recorded as found. Box and listing claims come from the Amazon titles, the maker's page or the owner's manual. Nothing was physically tested.
 >
 > - **Included:** popular whole-house softeners sold online or at big-box stores, plus the models in the Amazon titles that say "NSF certified".
 > - **Not covered by the check:** WQA's Gold Seal directory. It is a search app that returned no results to our tools, so WQA listings were not confirmed here. Where a maker claims WQA, the table says so and you should search WQA's directory yourself.
