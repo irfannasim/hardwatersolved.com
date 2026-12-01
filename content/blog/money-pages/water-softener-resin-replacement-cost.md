@@ -1,8 +1,8 @@
 ---
 title: "Water Softener Resin Replacement Cost: DIY vs Pro by Tank Size"
 seoTitle: "Water Softener Resin Replacement Cost: Honest DIY vs Pro"
-seoDescription: "Water softener resin replacement cost runs about $180 to $430 DIY or $480 to $1,130 by a pro. Prices by tank size, and when valve age says replace."
-excerpt: "Softener resin costs about $150 to $200 a cubic foot online, so the bed itself is rarely the expensive part. This page prices a rebed for 1, 1.5 and 2 cubic foot tanks done yourself and by a pro, names the resin worth buying, and gives a simple valve-age rule for when new resin under an old control head is money thrown away."
+seoDescription: "Water softener resin replacement cost by tank size: how much resin to buy, what a pro charges in labor, and when valve age says replace the softener."
+excerpt: "This page sets out a softener rebed for 1, 1.5 and 2 cubic foot tanks, done yourself and by a pro: how much resin to buy, the service call and labor a pro charges, the resin worth buying, and a simple valve-age rule for when new resin under an old control head is money thrown away."
 date: "2026-10-02"
 author: "Irfan Nasim"
 category: "Prices and Buying"
@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/5534767/pexels-photo-5534767.jp
 ogImageAlt: "Gloved hand holding an adjustable wrench, the main tool for lifting a control valve off a softener tank during a DIY resin replacement"
 faqs:
   - question: "How much does it cost to replace the resin in a water softener?"
-    answer: "Doing it yourself, about $180 to $230 for a 1 cubic foot tank, $255 to $330 for 1.5 cubic feet and $330 to $430 for 2 cubic feet, using resin at about $150 to $200 a cubic foot plus roughly $30 of gravel and sundries. A professional rebed is about $480 to $780, $555 to $930 and $680 to $1,130 for the same sizes in our illustrative model, because labor and the service call are most of the bill."
+    answer: "Doing it yourself, you pay for the resin, 1, 1.5 or 2 cubic feet depending on the tank, plus roughly $30 of gravel and sundries in our illustrative model. A professional rebed adds a service call and labor, about $300 to $450 for a 1 or 1.5 cubic foot tank and $350 to $500 for 2 cubic feet in the same model, and the installer bills the resin as well. Resin prices change often, so check the current price on the day you buy."
   - question: "Is it worth replacing water softener resin or buying a new softener?"
     answer: "Rebed when the control valve is under about 8 years old, has no repair history and the tank is sound. Between 8 and 12 years, rebed only if the job costs less than about two thirds of a comparable new unit, which in practice means doing it yourself. Past 12 years, or with a valve that has already needed repairs, a new softener usually costs little more than a professional rebed and replaces the valve as well."
   - question: "How much resin do I need for my water softener?"
@@ -21,9 +21,9 @@ faqs:
     answer: "Commonly 10 years or more on well-maintained, unchlorinated water and less on chlorinated city water, where chlorine slowly breaks down the beads. 10% crosslink resin resists chlorine better than standard 8% resin, which is why both picks on this page are 10% grades. Fixing whatever killed the old bed, such as chlorine or iron, matters more to the new bed's life than the brand of resin."
 ---
 
-**Water softener resin replacement cost** is about **$180 to $430 if you do it yourself** and roughly **$480 to $1,130 for a professional rebed**, depending on whether the tank holds 1, 1.5 or 2 cubic feet. The resin itself sells for about $150 to $200 a cubic foot online, and premium 10% crosslink grades such as ResinTech CG10 sit inside that range. Labor and the service call are most of a pro's bill. Rebedding makes sense when the control valve is under about 8 years old. Past about 12 years, new resin under an old head is usually a false economy.
+**Water softener resin replacement cost** is the resin itself plus, if a pro does the job, a service call and labor: about $300 to $450 for a 1 or 1.5 cubic foot tank and $350 to $500 for 2 cubic feet in our illustrative model. Doing it yourself saves that line and adds only about $30 of gravel and sundries. Premium 10% crosslink grades such as ResinTech CG10 are worth the step up. Rebedding makes sense when the control valve is under about 8 years old. Past about 12 years, new resin under an old head is usually a false economy.
 
-> **How these numbers were built.** Nothing on this page was physically tested. Resin price ranges come from retailer listings and the makers' product pages; labor figures are illustrative placeholders using the same method as the site's repair-cost pages: a $100 to $150 service call plus labor at $100 an hour. Replace them with the rates on your own quote.
+> **How these numbers were built.** Nothing on this page was physically tested. Resin is not priced here, because online prices change often; check the current price on the day you buy. Labor figures are illustrative placeholders using the same method as the site's repair-cost pages: a $100 to $150 service call plus labor at $100 an hour. Replace them with the rates on your own quote.
 >
 > - **Included:** whole 1 cubic foot bags of 10% crosslink cation softening resin from a named resin maker.
 > - **Excluded:** unbranded "high capacity" resin with no maker named, half-cubic-foot top-up bags, and two listings in our original research that we could not verify on the day (details below).
@@ -31,21 +31,21 @@ faqs:
 
 ## Water Softener Resin Replacement Cost by Tank Size
 
-| Resin volume | Typical tank | DIY: resin | DIY total | Pro: resin billed | Pro: call and labor | Pro total |
-|---|---|---|---|---|---|---|
-| 1 cu ft | 9 x 48 in | $150–$200 | **$180–$230** | $150–$300 | $300–$450 (2–3 h) | **$480–$780** |
-| 1.5 cu ft | 10 x 54 in | $225–$300 | **$255–$330** | $225–$450 | $300–$450 (2–3 h) | **$555–$930** |
-| 2 cu ft | 12 x 52 in | $300–$400 | **$330–$430** | $300–$600 | $350–$500 (2.5–3.5 h) | **$680–$1,130** |
+| Resin volume | Typical tank | Resin to buy | DIY: sundries | Pro: call and labor |
+|---|---|---|---|---|
+| 1 cu ft | 9 x 48 in | One 1 cu ft bag | about $30 | $300–$450 (2–3 h) |
+| 1.5 cu ft | 10 x 54 in | One and a half 1 cu ft bags | about $30 | $300–$450 (2–3 h) |
+| 2 cu ft | 12 x 52 in | Two 1 cu ft bags | about $30 | $350–$500 (2.5–3.5 h) |
 
-*Both totals include about $30 for gravel, a funnel and a new tank O-ring. DIY resin is priced at $150 to $200 per cubic foot. The pro column bills resin at $150 to $300 per cubic foot, because an installer marks up stock it carries and hauls. Illustrative, not a price survey.*
+*The DIY column is an illustrative allowance for gravel, a funnel and a new tank O-ring; add the resin at its current price. The pro column is the service call and labor only. An installer also bills the resin, usually with a markup on stock it carries and hauls. Illustrative, not a price survey.*
 
 Three things stand out from the table.
 
-**The resin is the cheap part of a pro job.** On a 1.5 cubic foot tank, resin is under half of the bill at almost any point in the range. That is the same pattern the site's guide to [water softener resin life and replacement](/blog/water-softener-resin-life-and-replacement/) describes: draining, emptying, cleaning, refilling and recommissioning take hours, and hours are what you pay for.
+**Labor is the line a pro adds.** Draining, emptying, cleaning, refilling and recommissioning take hours, and hours are what you pay for. The site's guide to [water softener resin life and replacement](/blog/water-softener-resin-life-and-replacement/) describes the same pattern.
 
-**DIY saves more than half.** The gap between the two columns is roughly $300 to $700 on every size. That is real money for an afternoon's work, if you can manage the weight.
+**DIY saves the whole labor line.** That is $300 to $500 on these sizes, real money for an afternoon's work, if you can manage the weight.
 
-**Bigger tanks cost more to rebed, but not proportionally.** Going from 1 to 2 cubic feet roughly doubles the resin cost, but the service call stays the same and labor rises only slightly. A 2 cubic foot rebed is still well under the price of a new 64,000-grain system installed.
+**Bigger tanks cost more to rebed, but not proportionally.** Going from 1 to 2 cubic feet doubles the resin you buy, but the service call stays the same and labor rises only slightly.
 
 ## How Much Resin Your Tank Holds
 
@@ -70,18 +70,17 @@ Both picks are 10% crosslink resin. The extra crosslinking makes the beads tough
 - **Grade:** premium 10% crosslink strong acid cation resin, sodium form
 - **Certifications:** WQA Gold Seal; meets NSF/ANSI/CAN 61 and 372, per [ResinTech's CG10 product page](https://www.resintech.com/media/ion-exchange-resin/cg10)
 - **Bag:** 1 cubic foot, about 53 to 55 lb
-- **Price note:** an unusually low price on this bag is usually a short-term sale, not the normal price
 
 [Check price on Amazon](https://www.amazon.com/dp/B01N7G2UHT)
 
 CG10 is the safest choice when you want to know exactly what went into the tank. ResinTech publishes the specification, the capacity figure (2.2 meq/mL) and the certifications for it. Buy one bag for a 9 x 48 inch tank. For a 10 x 54 inch tank you need a second half bag, or two bags with the spare kept sealed and damp for a top-up later.
 
-**Watch for:** shipping. A 55 lb bag can carry a freight charge that changes which seller is cheapest.
+**Watch for:** shipping. A 55 lb bag can carry a freight charge that changes which seller works out best.
 
 ### Aldex C-800 10%: the certified alternative
 
 - **Grade:** gel-type 10% crosslink strong acid cation resin, sodium form
-- **Certifications:** NSF/ANSI 44, 61 and 372 and CSA B483.1, as listed by the retailers we checked
+- **Certifications:** NSF/ANSI 44, 61 and 372 and CSA B483.1, as listed by the sellers we checked
 - **Capacity listed:** about 30,000 grains per cubic foot at 15 lb of salt, or 20,000 grains at 6 lb
 
 [Check price on Amazon](https://www.amazon.com/dp/B0DKPHHNM4)
@@ -92,7 +91,7 @@ The useful thing about the Aldex listing is that it prints capacity at two salt 
 
 ### Dropped from this page
 
-Two products from our original research were left out. A LiquaGen 2 cubic foot pack with funnel could not be found as a resin product on the day; LiquaGen listings we found were gravel and accessories. A generic 1.5 cubic foot "10% crosslink refill kit" could not be matched to a named resin maker or a current price. We do not recommend resin we cannot identify.
+Two products from our original research were left out. A LiquaGen 2 cubic foot pack with funnel could not be found as a resin product on the day; LiquaGen listings we found were gravel and accessories. A generic 1.5 cubic foot "10% crosslink refill kit" could not be matched to a named resin maker. We do not recommend resin we cannot identify.
 
 ![Open black toolbox holding pliers, screwdrivers and wrenches, the kit a homeowner needs to unscrew a control valve and refill a softener tank with new resin](https://images.pexels.com/photos/7640990/pexels-photo-7640990.jpeg)
 
@@ -130,20 +129,15 @@ A rebed restores the bed. It does nothing for the control valve, which is the pa
 
 **The rule:** rebed if the valve is under about 8 years old. Between 8 and 12 years, rebed only if the job costs less than about two thirds of a comparable new unit. Past 12 years, or after any valve repair, replace the softener. Those thresholds follow the crossover in [water softener resin life and replacement](/blog/water-softener-resin-life-and-replacement/).
 
-**A worked example.** A 13-year-old 1.5 cubic foot softener needs new resin. A pro quotes $700 for the rebed. A comparable new 48,000-grain unit with a Fleck 5600SXT valve, bought online and swapped into the existing plumbing with perhaps $300 to $600 of labor and fittings, comes to about $1,075 to $1,375 for a brand-new softener in our model.
+**A worked example.** A 13-year-old 1.5 cubic foot softener needs new resin, and a pro quotes, say, $700 for the rebed. If the old valve then fails, a replacement metered head adds roughly $580 to $880 installed, the range on the site's repair-cost pages. That takes the rebed path to about $1,280 to $1,580.
+
+Set that against a comparable new 48,000-grain unit with a Fleck 5600SXT valve, swapped into the existing plumbing with perhaps $300 to $600 of labor and fittings. Price the unit on the day: if it plus that labor comes in under the rebed path's total, the new softener wins, and it arrives with a new valve under warranty.
+
+The rebed only wins if the old valve keeps going for years. At 13 years, that is a bet against the odds. At 5 years, with a DIY rebed, it is the clearly better buy.
 
 [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162)
 
-| Path | Upfront | If the old valve then fails | Total |
-|---|---|---|---|
-| Pro rebed on the 13-year-old valve | $700 | Valve replacement, roughly $580–$880 installed | **$1,280–$1,580** |
-| New softener, swapped into existing plumbing | $1,075–$1,375 | New valve, under warranty | **$1,075–$1,375** |
-
-*Illustrative. The valve figure uses the installed range for a complete metered valve head on the site's repair-cost pages.*
-
-The rebed only wins if the old valve keeps going for years. At 13 years, that is a bet against the odds. At 5 years, with a DIY rebed at $255 to $330, it is the clearly better buy.
-
-The two-thirds test in numbers, on that same tank: two thirds of $1,075 is about $715. A pro rebed at $555 to $930 straddles the line, which is why 8 to 12 years is the "get both quoted" zone. A DIY rebed at $255 to $330 passes easily.
+The two-thirds test works the same way with your own quotes. A DIY rebed usually passes it easily. A pro rebed often straddles the line, which is why 8 to 12 years is the "get both quoted" zone.
 
 ## Costs a Resin Quote Leaves Out
 
@@ -162,4 +156,4 @@ The wider budget picture, including what a fresh installation costs when a rebed
 - **Homes with untreated chlorine, chloramine or iron.** Fix the water ahead of the softener first, or budget to rebed again in a few years.
 - **Owners of dealer systems with proprietary media and a service contract.** Check the contract; the rebed may be covered, or you may be barred from doing it yourself without losing the warranty.
 
-If your valve is young and the tank is sound, buy a 10% crosslink resin from a named maker, put one cubic foot back for every cubic foot that came out, and expect to spend about a third of what a pro would charge.
+If your valve is young and the tank is sound, buy a 10% crosslink resin from a named maker, put one cubic foot back for every cubic foot that came out, and expect the labor line to be the biggest saving.

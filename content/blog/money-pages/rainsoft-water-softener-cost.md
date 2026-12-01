@@ -136,7 +136,9 @@ RainSoft softeners are not sold on Amazon; only replacement drinking-water filte
 | APEC WH-SOFTENER-30-FG | 30,000-grain softener plus alkaline-mineral 75 GPD RO; listed as WQA Gold Seal certified | [Check price on Amazon](https://www.amazon.com/dp/B0CM8CLZZ4) |
 | AFWFilters Fleck 5600SXT 48k, 10% resin | Softener only, on a standard Fleck valve with parts from many sellers | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
 
-Add a plumber. Fixr puts installation labor at about $150 to $1,000 depending on the plumbing needed, and a house without a loop, drain or outlet sits at the top of that. Even at the high end, an online package installed by a plumber usually comes to $1,000 to $2,000. That does not make a RainSoft quote wrong, because you give up the dealer, the in-home service and the lifetime parts warranty. It does tell you how much of the quote is paying for them.
+Online prices change often, so check each one on the day, and add a plumber if you are not installing it yourself.
+
+Fixr puts installation labor at about $150 to $1,000 depending on the plumbing needed, and a house without a loop, drain or outlet sits at the top of that. Add that to the online price and set the total against the dealer's cash price. A lower online total does not make a RainSoft quote wrong, because you give up the dealer, the in-home service and the lifetime parts warranty. It does tell you how much of the quote is paying for them.
 
 ![Hand holding a smartphone calculator over US dollar bills and printed statements, converting a monthly water softener payment into its cash price](https://images.pexels.com/photos/7735796/pexels-photo-7735796.jpeg)
 

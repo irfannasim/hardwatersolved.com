@@ -1,8 +1,8 @@
 ---
 title: "Well Water Treatment System Cost for the 4 Most Common Well Profiles"
 seoTitle: "Well Water Treatment System Cost: 4 Proven Budgets for 2026"
-seoDescription: "Well water treatment system cost ranges from one softener to five stages. Installed cost for the four most common well profiles, plus yearly running cost."
-excerpt: "A well water treatment system can be one softener or a five-stage train, so a single national average says little about your bill. This page prices four common well profiles, from hard water only to bacteria with iron and sulfur, splitting each into equipment, installation and the yearly cost of salt, calcite, UV lamps and cartridges."
+seoDescription: "Well water treatment system cost ranges from one softener to five stages. Installation and yearly running cost for the four most common well profiles."
+excerpt: "A well water treatment system can be one softener or a five-stage train, so a single national average says little about your bill. This page sets out four common well profiles, from hard water only to bacteria with iron and sulfur, with the equipment each one needs, the installation range and the yearly cost of salt, calcite, UV lamps and cartridges."
 date: "2026-10-02"
 author: "Irfan Nasim"
 category: "Prices and Buying"
@@ -10,29 +10,29 @@ featuredImage: "https://images.pexels.com/photos/17973243/pexels-photo-17973243.
 ogImageAlt: "Red farmhouse and outbuildings in green countryside, a rural home on a private well that needs its own water treatment system"
 faqs:
   - question: "How much does a well water treatment system cost?"
-    answer: "It depends on what the well contains. In our four-profile model, equipment runs from about $1,000 for a sediment filter and softener on a hard-only well to about $3,180 for an iron and sulfur filter, softener and UV system. Installation adds roughly $400 to $2,500, and running costs range from about $155 to $475 a year."
+    answer: "It depends on what the well contains. In our four-profile model, installation runs from roughly $400 for a sediment filter and softener to about $2,500 for an iron and sulfur filter, softener and UV system, and running costs range from about $155 to $475 a year. Equipment prices change often, so price the stages your water test calls for on the day you buy."
   - question: "What is the yearly cost of running a well water treatment system?"
     answer: "Roughly $155 to $475 a year in our model for a family of four. A softener-only system mainly uses salt and sediment cartridges. A calcite neutralizer adds media top-ups, and a UV system adds a yearly replacement lamp plus about $90 of electricity."
-  - question: "How much does a UV system for well water cost?"
-    answer: "In our model, adding a whole-house UV stage such as the VIQUA VH410, with its 5-micron prefilter, takes equipment from about $2,200 for an iron filter and softener to about $3,180. Budget for a replacement lamp every year, a quartz sleeve every few years, and around $90 a year of electricity. UV also needs clean, softened water ahead of it, so the stages before it are part of its cost."
+  - question: "How much does a UV system for well water cost to run?"
+    answer: "Budget for a replacement lamp every year, a quartz sleeve every few years, and around $90 a year of electricity for a unit like the VIQUA VH410. UV also needs clean, softened water ahead of it, so the stages before it are part of its cost."
   - question: "Is it cheaper to treat iron with a softener or an iron filter?"
-    answer: "For low iron, a fine-mesh softener alone is cheaper. Above about 3 ppm, or where manganese or hydrogen sulfide is present, an iron filter ahead of the softener is the reliable choice. An air-injection filter such as the AFWFilters Air Injection Silver 10, rated to 10 ppm iron, uses no chemicals; in our model, adding an iron filter takes equipment from about $1,000 to about $2,200."
+    answer: "For low iron, a fine-mesh softener alone is cheaper. Above about 3 ppm, or where manganese or hydrogen sulfide is present, an iron filter ahead of the softener is the reliable choice. An air-injection filter such as the AFWFilters Air Injection Silver 10, rated to 10 ppm iron, uses no chemicals, though each backwash sends water to drain."
   - question: "How much does an acid neutralizer cost for well water?"
-    answer: "Calcite neutralizer systems run about $660 to $800 for a 1.5 cubic foot unit. Calcite dissolves as it works, so budget for top-ups; our model allows one to two 0.5 cubic foot bags of calcite media a year, about $165. The neutralizer adds hardness, so a softener after it may need a higher setting."
+    answer: "The unit itself is a one-off purchase, so check the current price of a 1.5 cubic foot calcite system. Calcite dissolves as it works, so budget for top-ups; our model allows one to two 0.5 cubic foot bags of calcite media a year, about $165. The neutralizer adds hardness, so a softener after it may need a higher setting."
 ---
 
-**Well water treatment system cost** depends almost entirely on what your well test shows. A hard-only well needs a sediment filter and a softener, about $1,000 in equipment and roughly $1,700 installed. A well with bacteria, iron and sulfur needs an iron-sulfur filter, a softener and a UV system, about $3,180 in equipment and nearer $5,000 installed. Running costs climb in the same way, from about $155 a year to about $475. Below, each of four common profiles is broken into equipment, installation and annual running cost.
+**Well water treatment system cost** depends almost entirely on what your well test shows. A hard-only well needs a sediment filter and a softener. A well with bacteria, iron and sulfur needs an iron-sulfur filter, a softener and a UV system. Installation climbs with the number of stages, from roughly $400 to about $2,500, and running costs climb the same way, from about $155 a year to about $475. Below, each of four common profiles is broken into the equipment it needs, its installation range and its annual running cost.
 
-> **How this page was put together.** Equipment budgets are rounded from retailer prices in October 2026 and given as a total for each profile, not as the price of any one listing. Installation ranges are illustrative, built from Fixr's national labor figures for one stage and scaled for extra tanks and an outlet. Running costs use one household: four people, about 300 gallons a day, salt at $0.20 a lb and electricity at about 17 cents per kWh. Nothing was physically tested. **Prices of individual products are not listed here** because they change often. Use the buttons to see the current price on Amazon.
+> **How this page was put together.** The equipment for each profile is listed by stage without prices, because online prices change often; check each one on the day you buy. Installation ranges are illustrative, built from Fixr's national labor figures for one stage and scaled for extra tanks and an outlet. Running costs use one household: four people, about 300 gallons a day, salt at $0.20 a lb and electricity at about 17 cents per kWh. Nothing was physically tested. **Prices of individual products are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
 ## Well Water Treatment System Cost at a Glance
 
-| Profile | Typical test result | Equipment | Installed (illustrative) | Running cost a year |
+| Profile | Typical test result | Stages | Installation (illustrative) | Running cost a year |
 |---|---|---|---|---|
-| 1. Hard only | 10 to 20 gpg, no iron | about $1,000 | about $1,400 to $2,000 | about $155 |
-| 2. Hard + iron | Iron over 3 ppm, some manganese | about $2,200 | about $2,900 to $3,700 | about $185 |
-| 3. Acidic + iron | pH 6.0 to 6.8, iron present | about $2,930 | about $3,830 to $4,930 | about $370 |
-| 4. Bacteria + iron + sulfur | Coliform positive, iron, rotten-egg odor | about $3,180 | about $4,180 to $5,680 | about $475 |
+| 1. Hard only | 10 to 20 gpg, no iron | Sediment prefilter, softener | $400 to $1,000 | about $155 |
+| 2. Hard + iron | Iron over 3 ppm, some manganese | Adds an iron filter | $700 to $1,500 | about $185 |
+| 3. Acidic + iron | pH 6.0 to 6.8, iron present | Adds an acid neutralizer | $900 to $2,000 | about $370 |
+| 4. Bacteria + iron + sulfur | Coliform positive, iron, rotten-egg odor | Adds a UV system | $1,000 to $2,500 | about $475 |
 
 These are starting budgets, not quotes. The EPA puts it plainly: "Private well owners are responsible for delivering safe drinking water to their households," and [its private well guidance](https://www.epa.gov/privatewells) starts with testing. A certified lab panel is what turns one of these profiles into your actual bill of equipment.
 
@@ -40,42 +40,49 @@ These are starting budgets, not quotes. The EPA puts it plainly: "Private well o
 
 ## The Four Profiles Over Ten Years
 
-Upfront price favours the simple systems, and running cost widens the gap over time. Over ten years, the most complex profile costs about three times the simplest:
+Every stage you add brings its own yearly cost, not just its purchase price. Over ten years, running costs alone, before equipment and installation, come to:
 
-![Stacked bar chart of well water treatment system cost over 10 years by profile: hard only $3,250, hard plus iron $5,150, acidic plus iron $8,080, bacteria plus iron plus sulfur $9,680](/diagrams/well-water-treatment-system-cost-by-profile-10-year.svg "Every stage you add brings its own yearly cost, not just its purchase price")
+| Profile | Running cost over 10 years |
+|---|---|
+| 1. Hard only | about $1,550 |
+| 2. Hard + iron | about $1,850 |
+| 3. Acidic + iron | about $3,700 |
+| 4. Bacteria + iron + sulfur | about $4,750 |
 
-The order in which these stages are plumbed matters as much as the price, because each one protects the next. The full sequence, from pressure tank to UV, is set out in [well water treatment train order](/blog/well-water-treatment-train-order/). The profiles below follow it.
+The most complex profile costs about three times the simplest to run. The order in which these stages are plumbed matters as much as the price, because each one protects the next. The full sequence, from pressure tank to UV, is set out in [well water treatment train order](/blog/well-water-treatment-train-order/). The profiles below follow it.
 
 ## Profile 1: Hard Water Only
 
-The cheapest well to treat. With no iron, manganese or bacteria, the system is a sediment prefilter and a softener.
+The simplest well to treat. With no iron, manganese or bacteria, the system is a sediment prefilter and a softener.
 
-| Item | Example | Budget in our model | Amazon |
-|---|---|---|---|
-| Sediment prefilter | Standard whole-house housing and cartridge | illustrative $100 | |
-| Softener | AFWFilters Iron Pro 2 64k, 2.0 cu ft fine-mesh resin, Fleck 5600SXT | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
-| **Equipment total** | | **about $1,000** | |
-| Installation | Loop, drain, outlet; illustrative | $400 to $1,000 | |
+| Item | Example | Amazon |
+|---|---|---|
+| Sediment prefilter | Standard whole-house housing and cartridge | |
+| Softener | AFWFilters Iron Pro 2 64k, 2.0 cu ft fine-mesh resin, Fleck 5600SXT | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
+
+Fine-mesh resin tolerates traces of iron, which many wells develop over time. A smaller 48k model would also suit a two-bathroom home. Sizing for well water is covered in [water softener for well water](/blog/water-softener-for-well-water/).
 
 **Running cost, about $155 a year.** At 15 gpg and 300 gallons a day, the softener removes about 1.64 million grains a year. At an efficient 6 lb of salt per cubic foot, that is roughly 470 lb of salt, about $94. Add sediment cartridges at about $60.
 
-Fine-mesh resin costs little extra and tolerates traces of iron, which many wells develop over time. A smaller 48k model would also suit a two-bathroom home. Sizing for well water is covered in [water softener for well water](/blog/water-softener-for-well-water/).
+**Installation, about $400 to $1,000 (illustrative)** for the loop, drain and outlet.
 
 ## Profile 2: Hard Water With Iron
 
 Above about 3 ppm of iron, or with manganese present, a softener alone fouls. An iron filter goes ahead of it.
 
-| Item | Example | Budget in our model | Amazon |
-|---|---|---|---|
-| Sediment prefilter | Standard housing | illustrative $100 | |
-| Iron filter | AFWFilters Air Injection Silver 10, AIS10-25SXT: up to 10 ppm iron, 2 ppm manganese, 4 ppm hydrogen sulfide, 10 gpm peak | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC) |
-| Softener | AFWFilters Iron Pro 2 64k | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
-| **Equipment total** | | **about $2,200** | |
-| Installation | Two tanks, two drain connections; illustrative | $700 to $1,500 | |
+| Item | Example | Amazon |
+|---|---|---|
+| Sediment prefilter | Standard housing | |
+| Iron filter | AFWFilters Air Injection Silver 10, AIS10-25SXT: up to 10 ppm iron, 2 ppm manganese, 4 ppm hydrogen sulfide, 10 gpm peak | [Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC) |
+| Softener | AFWFilters Iron Pro 2 64k | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
 
-**Running cost, about $185 a year.** Salt about $94 and sediment cartridges about $60, as in profile 1, plus an illustrative $30 a year set aside for the iron filter's media, which wears slowly but is eventually replaced. Air injection uses no chemicals, but each backwash sends water to drain, so homes on a low-yield well should check backwash flow first.
+Air injection uses no chemicals, but each backwash sends water to drain, so homes on a low-yield well should check backwash flow first.
 
-**The cheaper route at low iron.** If iron is 3 ppm or less with manganese at 1 ppm or less, two other options cost less up front. A fine-mesh softener alone, like profile 1, handles low dissolved iron. Or a cartridge system such as the iSpring WGB32BM, rated for iron up to 3 ppm and manganese up to 1 ppm, can go ahead of the softener. Its cartridges are a yearly cost; the listing rates them at up to 12 months or 100,000 gallons.
+**Running cost, about $185 a year.** Salt about $94 and sediment cartridges about $60, as in profile 1, plus an illustrative $30 a year set aside for the iron filter's media, which wears slowly but is eventually replaced.
+
+**Installation, about $700 to $1,500 (illustrative)** for two tanks and two drain connections.
+
+**The budget route at low iron.** If iron is 3 ppm or less with manganese at 1 ppm or less, two other options cost less up front. A fine-mesh softener alone, like profile 1, handles low dissolved iron. Or a cartridge system such as the iSpring WGB32BM, rated for iron up to 3 ppm and manganese up to 1 ppm, can go ahead of the softener. Its cartridges are a yearly cost; the listing rates them at up to 12 months or 100,000 gallons.
 
 [Check price on Amazon](https://www.amazon.com/dp/B01FI3BLYM)
 
@@ -83,36 +90,36 @@ Above about 3 ppm of iron, or with manganese present, a softener alone fouls. An
 
 Low pH corrodes copper and leaves blue-green stains, and many iron media work poorly below neutral. A calcite neutralizer raises the pH first.
 
-| Item | Example | Budget in our model | Amazon |
-|---|---|---|---|
-| Sediment prefilter | Standard housing | illustrative $100 | |
-| Acid neutralizer | 1.5 cu ft calcite system, such as AFWFilters' GreenFlo pH 15 upflow or its Digital pH 15 on a Fleck 5600SXT, or an Oceanic Water Systems 1.5 cu ft calcite neutralizer on Amazon | category range $660 to $800 | [Check price on Amazon](https://www.amazon.com/dp/B0CJ2SXGXQ) |
-| Iron filter | AFWFilters Air Injection Silver 10 | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC) |
-| Softener | AFWFilters Iron Pro 2 64k | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
-| **Equipment total** | | **about $2,930** | |
-| Installation | Three tanks; illustrative | $900 to $2,000 | |
+| Item | Example | Amazon |
+|---|---|---|
+| Sediment prefilter | Standard housing | |
+| Acid neutralizer | 1.5 cu ft calcite system, such as AFWFilters' GreenFlo pH 15 upflow or its Digital pH 15 on a Fleck 5600SXT, or an Oceanic Water Systems 1.5 cu ft calcite neutralizer on Amazon | [Check price on Amazon](https://www.amazon.com/dp/B0CJ2SXGXQ) |
+| Iron filter | AFWFilters Air Injection Silver 10 | [Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC) |
+| Softener | AFWFilters Iron Pro 2 64k | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
+
+Two sizing traps. First, the 1.5 cubic foot neutralizers are rated at about 3.2 gpm of service flow, aimed at one to two bathrooms; a larger home needs the 2 cubic foot size, which costs more. Second, below pH 6.0, AFW blends calcite with Corosex, a faster media that raises pH more strongly and is used up faster. Retest the pH after the neutralizer before setting the softener.
 
 **Running cost, about $370 a year.** This profile costs the most to run per stage, because calcite dissolves as it neutralizes. The model allows one to two 0.5 cubic foot bags of calcite a year, about $165. The dissolved calcite adds hardness, so the softener works harder, at about $113 of salt. Add $60 of sediment cartridges and the $30 iron media reserve.
 
-Two cost traps. First, the 1.5 cubic foot neutralizers are rated at about 3.2 gpm of service flow, aimed at one to two bathrooms; a larger home needs the 2 cubic foot size, which costs more, about $830 to $1,120. Second, below pH 6.0, AFW blends calcite with Corosex, a faster media that raises pH more strongly and is used up faster. Retest the pH after the neutralizer before setting the softener.
+**Installation, about $900 to $2,000 (illustrative)** for three tanks.
 
 ## Profile 4: Bacteria, Iron and Sulfur
 
 The most expensive profile, because it adds disinfection on top of iron and sulfur removal. UV goes last, and it only works on clean water.
 
-| Item | Example | Budget in our model | Amazon |
-|---|---|---|---|
-| Sediment prefilter | Standard housing | illustrative $100 | |
-| Iron and sulfur filter | AFWFilters Air Injection Silver 10, rated to 4 ppm hydrogen sulfide | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC) |
-| Softener | AFWFilters Iron Pro 2 64k | in the total | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
-| UV prefilter | 5-micron cartridge housing | illustrative $100 | |
-| UV system | VIQUA VH410: up to 18 gpm at 30 mJ/cm², 60 W, 9,000-hour lamp | in the total | [Check price on Amazon](https://www.amazon.com/dp/B0054RB5HG) |
-| **Equipment total** | | **about $3,180** | |
-| Installation | Four stages and an outlet for the UV; illustrative | $1,000 to $2,500 | |
+| Item | Example | Amazon |
+|---|---|---|
+| Sediment prefilter | Standard housing | |
+| Iron and sulfur filter | AFWFilters Air Injection Silver 10, rated to 4 ppm hydrogen sulfide | [Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC) |
+| Softener | AFWFilters Iron Pro 2 64k | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
+| UV prefilter | 5-micron cartridge housing | |
+| UV system | VIQUA VH410: up to 18 gpm at 30 mJ/cm², 60 W, 9,000-hour lamp | [Check price on Amazon](https://www.amazon.com/dp/B0054RB5HG) |
+
+UV needs the water in front of it to be clean. One UV maker's manual quoted in the treatment-order guide asks for iron below 0.3 ppm, hardness below 7 gpg and manganese below 0.05 ppm. That is why the iron filter and softener sit ahead of it, and why this profile cannot skip them to save money. A well with a positive bacteria test is normally shock-chlorinated and retested before any equipment is chosen. That is a one-off cost, not counted here.
 
 **Running cost, about $475 a year.** The UV lamp is the main new line. VIQUA rates the VH410 lamp at 9,000 hours, about a year of continuous running, so the model budgets one S410RL-HO replacement lamp a year, or the QL-410 lamp-and-sleeve set in the years the sleeve also needs changing. At 60 W running around the clock, the unit uses about 525 kWh a year, roughly $90. Add salt at about $94, sediment and 5-micron cartridges at about $100, and the iron media reserve. Specifications are on [VIQUA's VH410 page](https://viqua.com/product/vh410/).
 
-UV needs the water in front of it to be clean. One UV maker's manual quoted in the treatment-order guide asks for iron below 0.3 ppm, hardness below 7 gpg and manganese below 0.05 ppm. That is why the iron filter and softener sit ahead of it, and why this profile cannot skip them to save money. A well with a positive bacteria test is normally shock-chlorinated and retested before any equipment is chosen. That is a one-off cost, not shown in the chart.
+**Installation, about $1,000 to $2,500 (illustrative)** for four stages and an outlet for the UV.
 
 ## What Changes the Installation Price
 
@@ -142,4 +149,4 @@ Installing yourself saves most of the labor line, but every tank in a well syste
 - **Low-yield wells.** Backwashing filters can draw more water than the well delivers at once. Check backwash flow against your pump test before buying.
 - **Anyone without a recent lab test.** Until you have one, any profile on this page is a guess.
 
-Once the test is back, match it to the closest profile, price each stage against the tables above, and add the yearly running cost to the comparison. The cheapest system is the one that treats only what the test found, in the right order.
+Once the test is back, match it to the closest profile, price each stage on the day you buy, and add the yearly running cost to the comparison. The most economical system is the one that treats only what the test found, in the right order.
