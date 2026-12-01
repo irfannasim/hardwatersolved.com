@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="wps-title wps-desc">
+<title id="wps-title">How to test well water pH: calibrate, sample and read in five steps</title>
+<desc id="wps-desc">Five-step sequence for testing well water pH at home: calibrate the meter with fresh pH 7 and pH 4 buffers, use a raw cold tap ahead of any treatment, flush, fill the cup gently, then read at once and record pH with temperature. A side panel shows a sample left standing in an open cup losing carbon dioxide so its pH reads higher than the water at the tap.</desc>
+<defs>
+<marker id="wps-ink" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2f4a"/></marker>
+<marker id="wps-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="wps-mut" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78716c"/></marker>
+</defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">How to test well water pH at home</text>
+<text x="30" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Calibrate first, then get the sample to the probe before it changes</text>
+
+<!-- Step boxes -->
+<rect class="box" x="30" y="90" width="420" height="66" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<circle cx="58" cy="123" r="15" fill="#0b2f4a"/>
+<text x="58" y="128" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="86" y="117" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Calibrate the meter that day</text>
+<text x="86" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Fresh pH 7 buffer first, then pH 4, near water temperature</text>
+
+<path class="ln" d="M240,158 L240,174" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#wps-ink)"/>
+
+<rect class="box" x="30" y="186" width="420" height="66" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<circle cx="58" cy="219" r="15" fill="#0b2f4a"/>
+<text x="58" y="224" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="86" y="213" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Use a raw cold tap</text>
+<text x="86" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Ahead of any neutralizer, softener or filter. No hot tap</text>
+
+<path class="ln" d="M240,254 L240,270" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#wps-ink)"/>
+
+<rect class="box" x="30" y="282" width="420" height="66" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<circle cx="58" cy="315" r="15" fill="#0b2f4a"/>
+<text x="58" y="320" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="86" y="309" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Aerator off, flush to steady temperature</text>
+<text x="86" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Clears water that stood in the pipe</text>
+
+<path class="ln" d="M240,350 L240,366" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#wps-ink)"/>
+
+<rect class="box" x="30" y="378" width="420" height="66" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<circle cx="58" cy="411" r="15" fill="#0b2f4a"/>
+<text x="58" y="416" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="86" y="405" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Rinse the cup, fill it gently</text>
+<text x="86" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Low flow down the side of the cup, no splashing</text>
+
+<path class="ln" d="M240,446 L240,462" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#wps-ink)"/>
+
+<rect class="box" x="30" y="474" width="420" height="66" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<circle cx="58" cy="507" r="15" fill="#0e7490"/>
+<text x="58" y="512" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="86" y="501" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Read at once, record pH and °C</text>
+<text x="86" y="524" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Stable when 3 to 5 readings agree within 0.1</text>
+
+<!-- Side panel: standing cup -->
+<rect class="box" x="480" y="90" width="250" height="258" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="496" y="116" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">If the cup stands open</text>
+<!-- cup -->
+<path d="M548,170 L556,248 L632,248 L640,170" fill="none" stroke="#3a5a72" stroke-width="2.5"/>
+<path d="M549,180 L556,247 L632,247 L639,180 Z" fill="#dbeafe"/>
+<line x1="549" y1="180" x2="639" y2="180" stroke="#0e7490" stroke-width="1.5"/>
+<!-- CO2 leaving -->
+<path class="ln" d="M570,176 L570,142" fill="none" stroke="#78716c" stroke-width="3" marker-end="url(#wps-mut)"/>
+<path class="ln" d="M594,176 L594,136" fill="none" stroke="#78716c" stroke-width="3" marker-end="url(#wps-mut)"/>
+<path class="ln" d="M618,176 L618,142" fill="none" stroke="#78716c" stroke-width="3" marker-end="url(#wps-mut)"/>
+<text x="652" y="158" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#78716c">CO₂</text>
+<text x="652" y="176" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#78716c">escapes</text>
+<text x="496" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Well water can hold extra CO₂</text>
+<text x="496" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Splashing and waiting let it out</text>
+<text x="496" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#dc2626">pH creeps up: the water looks</text>
+<text x="496" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#dc2626">less acidic than it is</text>
+
+<!-- Side panel: at the tap -->
+<rect class="box" x="480" y="378" width="250" height="162" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="496" y="404" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#15803d">Read it at the tap</text>
+<text x="496" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">USGS: measure as soon as</text>
+<text x="496" y="447" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">possible after collection</text>
+<text x="496" y="471" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">EPA method holding time:</text>
+<text x="496" y="490" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">analyze within 15 minutes</text>
+<text x="496" y="514" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">A mailed lab bottle is read later</text>
+
+<text x="30" y="572" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#52697a">Sources: USGS National Field Manual, chapter A6.4 (Measurement of pH); EPA 40 CFR 136.3 Table II; Hanna Instruments.</text>
+</svg>

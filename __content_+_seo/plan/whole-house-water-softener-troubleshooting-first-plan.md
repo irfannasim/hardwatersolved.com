@@ -3355,6 +3355,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** A fixture-by-fixture thread and compatibility check from primary sources (washer valve spec, shower-arm and aerator threads, On The Go and Watts manuals and warranty) with two SVGs: the three hookups and an indoor regeneration layout
 - **Links:** up H8 (where-to-install-a-water-softener); across water-softener-for-condo-or-apartment, water-softeners-in-rental-properties, portable-exchange-tank-vs-installed-softener; commercial best-portable-water-softeners, best-water-softener-for-apartments, on-the-go-portable-water-softener-review
 
+### 377. How to Test Well Water pH at Home Before Buying a Neutralizer ✅ Published — 2026-12-01 — /blog/how-to-test-well-water-ph/
+- **Publish in:** Batch 4
+- **Hub:** H5
+- **Funnel role:** Pre-purchase confirmation step that gives the acid-neutralizer decision a trustworthy pH number
+- **Search intent:** A well owner wants to measure pH correctly before buying a neutralizer: strips vs meter vs lab, calibration and sampling
+- **Focus keyword:** `test well water pH`
+- **Meta title:** `How to Test Well Water pH: 5 Steps to an Accurate Reading`
+- **Slug:** `/blog/how-to-test-well-water-ph/`
+- **Meta description:** `Test well water pH before you buy a neutralizer: strips vs meter vs lab, calibrating with buffers, and why a sample left standing reads falsely high.`
+- **Source:** Search Console proposal item 7
+- **Unique angle:** Measurement method from the USGS National Field Manual: CO2 degassing raises a standing sample's pH, the 15-minute pH holding time, low-mineral water, and a ±0.1 too-close-to-the-line check, in two SVGs
+- **Links:** up H5 (water-softener-for-well-water); across low-ph-well-water-treatment, interpreting-ph-and-hardness-together, home-water-test-vs-lab-test, does-a-water-softener-change-ph, how-to-test-well-water-hardness; commercial best-acid-neutralizers-for-well-water
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

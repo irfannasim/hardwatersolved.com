@@ -146,6 +146,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 
 **Testing and diagnosis**
 - [How to test hardness in private well water](/blog/how-to-test-well-water-hardness/)
+- [How to test well water pH at home](/blog/how-to-test-well-water-ph/)
 - [Test iron and manganese before sizing a softener](/blog/test-iron-and-manganese-before-sizing/)
 - [Dissolved vs oxidized iron in well water](/blog/dissolved-vs-oxidized-iron-in-well-water/)
 - [Why well water is often hard](/blog/why-is-well-water-hard/)

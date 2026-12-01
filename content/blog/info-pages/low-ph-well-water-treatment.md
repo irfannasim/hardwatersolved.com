@@ -87,7 +87,7 @@ A neutralizer bought on the strength of a blue stain can still be the wrong size
 
 On a well, add iron and manganese to the same order. They change the treatment order, covered below, and the softener sizing. [Test iron and manganese before sizing a softener](/blog/test-iron-and-manganese-before-sizing/) lists what to ask the lab for.
 
-One sample gives you a starting point. A well at pH 6.9 in winter can drop after spring recharge. If the first result is borderline, take a second sample in a different season before choosing between treatments. Why the numbers move is in [why well water chemistry changes](/blog/why-well-water-chemistry-changes/).
+One sample gives you a starting point, but only if it was taken correctly: [how to test well water pH](/blog/how-to-test-well-water-ph/) covers calibration and why a cup left standing reads high. A well at pH 6.9 in winter can drop after spring recharge. If the first result is borderline, take a second sample in a different season before choosing between treatments. Why the numbers move is in [why well water chemistry changes](/blog/why-well-water-chemistry-changes/).
 
 ## Low pH Well Water Treatment: Three Methods, Matched to the pH
 

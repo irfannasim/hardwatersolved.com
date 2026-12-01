@@ -107,7 +107,7 @@ Hardness alone will not let you design a treatment train. On a private well, the
 
 The last row is the one to take seriously. [EPA's private well guidance](https://www.epa.gov/privatewells) is explicit that private wells are not covered by federal drinking water regulations and that testing is the owner's responsibility. A hardness kit tells you nothing about bacteria or nitrate, and no amount of softening addresses either. Penn State Extension's [guide to testing your drinking water](https://extension.psu.edu/testing-your-drinking-water) sets out what a sensible annual panel contains.
 
-The pH result deserves a specific warning. Softening acidic water without addressing the pH first can make corrosion worse, not better, because you have removed the calcium that was forming a protective film. That interaction is worked through in [reading pH and hardness together](/blog/interpreting-ph-and-hardness-together/).
+The pH result deserves a specific warning, and a careful sample: unlike hardness, pH drifts in a cup left standing, as [how to test well water pH](/blog/how-to-test-well-water-ph/) explains. Softening acidic water without addressing the pH first can make corrosion worse, not better, because you have removed the calcium that was forming a protective film. That interaction is worked through in [reading pH and hardness together](/blog/interpreting-ph-and-hardness-together/).
 
 ## Home Kit or Certified Lab for a Well?
 

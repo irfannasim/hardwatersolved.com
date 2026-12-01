@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="wpd-title wpd-desc">
+<title id="wpd-title">Well water pH reading: the decision lines and when a reading is too close to call</title>
+<desc id="wpd-desc">pH scale from 5.0 to 9.0 for well water with the lines that matter: about 5.3, below which neutralizing filters are not enough; 6.5 to 8.5, EPA's secondary range; and 7.0, below which soft acidic water tends to be more corrosive. Illustrative meter readings with plus or minus 0.1 accuracy show that a reading of 6.45 straddles the 6.5 line and needs a fresh sample.</desc>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Where a well water pH reading falls</text>
+<text x="30" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Raw water, cold tap, calibrated meter. Each line comes from the source named below</text>
+
+<!-- band bar: x = 60 + (pH-5)*160 -->
+<rect x="60" y="88" width="48" height="46" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="108" y="88" width="192" height="46" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+<rect x="300" y="88" width="320" height="46" fill="#ecfeff" stroke="#0e7490" stroke-width="1.5"/>
+<rect x="620" y="88" width="80" height="46" fill="#f1f5f9" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="204" y="116" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Below EPA range</text>
+<text x="500" y="116" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">EPA secondary range</text>
+<text x="660" y="116" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">High</text>
+<line x1="380" y1="88" x2="380" y2="134" stroke="#0b2f4a" stroke-width="2" stroke-dasharray="4 3"/>
+
+<!-- ticks -->
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a" text-anchor="middle">
+<line x1="60" y1="134" x2="60" y2="142" stroke="#3a5a72" stroke-width="1.5"/><text x="60" y="158">5.0</text>
+<line x1="220" y1="134" x2="220" y2="142" stroke="#3a5a72" stroke-width="1.5"/><text x="220" y="158">6.0</text>
+<line x1="540" y1="134" x2="540" y2="142" stroke="#3a5a72" stroke-width="1.5"/><text x="540" y="158">8.0</text>
+<line x1="700" y1="134" x2="700" y2="142" stroke="#3a5a72" stroke-width="1.5"/><text x="700" y="158">9.0</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
+<line x1="108" y1="134" x2="108" y2="142" stroke="#dc2626" stroke-width="2"/><text x="108" y="158" fill="#dc2626">5.3</text>
+<line x1="300" y1="134" x2="300" y2="142" stroke="#c2410c" stroke-width="2"/><text x="300" y="158" fill="#c2410c">6.5</text>
+<line x1="380" y1="134" x2="380" y2="142" stroke="#0b2f4a" stroke-width="2"/><text x="380" y="158" fill="#0b2f4a">7.0</text>
+<line x1="620" y1="134" x2="620" y2="142" stroke="#0e7490" stroke-width="2"/><text x="620" y="158" fill="#0e7490">8.5</text>
+</g>
+
+<!-- USGS groundwater bracket 6.0 to 8.5 -->
+<path class="ln" d="M220,176 L220,186 L620,186 L620,176" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="420" y="206" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Most US groundwaters: about 6.0 to 8.5 (USGS)</text>
+
+<!-- meaning list -->
+<rect x="30" y="230" width="14" height="14" fill="#fecaca" stroke="#dc2626"/>
+<text x="54" y="242" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a"><tspan font-weight="bold">Below 5.3:</tspan> past what neutralizing filters treat; soda ash feed instead (Virginia Coop. Extension)</text>
+<rect x="30" y="254" width="14" height="14" fill="#ffedd5" stroke="#c2410c"/>
+<text x="54" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a"><tspan font-weight="bold">5.3 to 6.5:</tspan> EPA lists bitter metallic taste and corrosion; calcite filter range (VCE)</text>
+<line x1="30" y1="285" x2="44" y2="285" stroke="#0b2f4a" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="54" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a"><tspan font-weight="bold">Under 7.0:</tspan> soft, acidic water tends to be more corrosive (Penn State Extension)</text>
+<rect x="30" y="302" width="14" height="14" fill="#f1f5f9" stroke="#3a5a72"/>
+<text x="54" y="314" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a"><tspan font-weight="bold">Above 8.5:</tspan> EPA lists slippery feel, soda taste and deposits</text>
+
+<!-- Section 2 -->
+<line x1="30" y1="340" x2="730" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+<text x="30" y="368" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#0b2f4a">Is the reading clear of the line?</text>
+<text x="30" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Illustrative readings, each shown with ±0.1, the USGS minimum accuracy for a field meter</text>
+
+<!-- zoom axis: x = 60 + (pH-5.5)*320, axis y=470 -->
+<line x1="380" y1="430" x2="380" y2="470" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="60" y1="470" x2="700" y2="470" stroke="#3a5a72" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a" text-anchor="middle">
+<line x1="60" y1="470" x2="60" y2="478" stroke="#3a5a72" stroke-width="1.5"/><text x="60" y="494">5.5</text>
+<line x1="220" y1="470" x2="220" y2="478" stroke="#3a5a72" stroke-width="1.5"/><text x="220" y="494">6.0</text>
+<line x1="540" y1="470" x2="540" y2="478" stroke="#3a5a72" stroke-width="1.5"/><text x="540" y="494">7.0</text>
+<line x1="700" y1="470" x2="700" y2="478" stroke="#3a5a72" stroke-width="1.5"/><text x="700" y="494">7.5</text>
+</g>
+<line x1="380" y1="470" x2="380" y2="478" stroke="#c2410c" stroke-width="2"/>
+<text x="380" y="494" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">6.5</text>
+
+<!-- reading A 5.80 -> x=156 -->
+<text x="156" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">5.80</text>
+<line x1="124" y1="448" x2="188" y2="448" stroke="#0b2f4a" stroke-width="2"/>
+<line x1="124" y1="441" x2="124" y2="455" stroke="#0b2f4a" stroke-width="2"/>
+<line x1="188" y1="441" x2="188" y2="455" stroke="#0b2f4a" stroke-width="2"/>
+<circle cx="156" cy="448" r="6" fill="#c2410c"/>
+<!-- reading B 6.45 -> x=364 -->
+<text x="338" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#dc2626">6.45</text>
+<line x1="332" y1="448" x2="396" y2="448" stroke="#dc2626" stroke-width="2"/>
+<line x1="332" y1="441" x2="332" y2="455" stroke="#dc2626" stroke-width="2"/>
+<line x1="396" y1="441" x2="396" y2="455" stroke="#dc2626" stroke-width="2"/>
+<circle cx="364" cy="448" r="6" fill="#dc2626"/>
+<!-- reading C 7.20 -> x=604 -->
+<text x="604" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">7.20</text>
+<line x1="572" y1="448" x2="636" y2="448" stroke="#0b2f4a" stroke-width="2"/>
+<line x1="572" y1="441" x2="572" y2="455" stroke="#0b2f4a" stroke-width="2"/>
+<line x1="636" y1="441" x2="636" y2="455" stroke="#0b2f4a" stroke-width="2"/>
+<circle cx="604" cy="448" r="6" fill="#0e7490"/>
+
+<!-- verdicts -->
+<text x="156" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">Below 6.5 either way</text>
+<text x="364" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">Straddles 6.5: resample</text>
+<text x="604" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0e7490">Inside the range</text>
+<text x="156" y="541" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Get a lab panel</text>
+<text x="364" y="541" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">before buying anything</text>
+<text x="604" y="541" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">on this sample</text>
+
+<text x="30" y="578" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#52697a">Sources: EPA secondary standards; Virginia Cooperative Extension 442-665; Penn State Extension; USGS NFM A6.4.</text>
+</svg>

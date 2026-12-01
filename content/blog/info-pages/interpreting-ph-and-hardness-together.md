@@ -156,7 +156,7 @@ Three limits worth stating plainly.
 
 **A balanced index does not prove your pipes are safe.** Pinhole leaks occur on balanced water through velocity, workmanship, particulates and electrical effects. If you have leaks and your index is near zero, the cause is elsewhere and a water treatment purchase will not help.
 
-**pH from a home strip is not accurate enough for this.** Strip pH resolves to about half a unit at best, and half a unit swings the LSI by half a point — enough to move water from "investigate" to "fine". Use a lab, or a calibrated meter, for any decision that involves buying equipment.
+**pH from a home strip is not accurate enough for this.** Strip pH resolves to about half a unit at best, and half a unit swings the LSI by half a point — enough to move water from "investigate" to "fine". Use a lab, or a calibrated meter used the way [testing well water pH at home](/blog/how-to-test-well-water-ph/) describes, for any decision that involves buying equipment.
 
 **Hardness and pH both move on a well.** A single reading places you in a zone on one day. [Seasonal recharge shifts both](/blog/why-well-water-chemistry-changes/), and a well that sits at pH 6.9 in winter can read 6.5 after spring melt. Two samples in opposite seasons is the minimum before committing to a treatment train.
 
