@@ -128,4 +128,4 @@ Clack valves also store daily water use for the last 63 days. That history is th
 - **They do not fix bypassed water.** Water drawn during regeneration, a leaking bypass valve or an unsoftened branch line is hard whatever the settings.
 - **They cannot remove what a softener does not remove.** Correct programming delivers softened water. It does nothing for bacteria, nitrate, lead or most other contaminants.
 
-Enter capacity at your salt dose. Set the reserve to your heaviest normal day. Then check the gallon count the next morning.
+Enter capacity at your salt dose. Set the reserve to your heaviest normal day. Then check the gallon count the next morning. To work out all of the numbers in one pass, use the [water softener settings calculator](/blog/water-softener-settings-calculator/).

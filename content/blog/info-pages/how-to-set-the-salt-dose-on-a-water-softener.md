@@ -137,4 +137,4 @@ The setting is what the valve intends. What reaches the resin depends on the ref
 - **It does not change what a softener removes.** A heavier dose removes more hardness per cycle, not other contaminants. It does not treat bacteria, nitrate, lead or chlorine.
 - **It does not make water taste salty when set correctly.** Salty water after regeneration is a rinse or brine-draw fault, not a dose.
 
-Start at about 6 lb per cubic foot, change the capacity to match, and check the salt use after two months.
+Start at about 6 lb per cubic foot, change the capacity to match, and check the salt use after two months. The [water softener settings calculator](/blog/water-softener-settings-calculator/) carries the new dose through to capacity, reserve and days between regenerations.

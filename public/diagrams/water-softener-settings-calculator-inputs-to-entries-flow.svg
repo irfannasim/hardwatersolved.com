@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 708" width="760" height="708" role="img" aria-labelledby="wssc-title wssc-desc">
+<title id="wssc-title">Water softener settings calculator: from water test and household to valve entries</title>
+<desc id="wssc-desc">Six-step flow of a water softener settings calculator: test results and household use give compensated hardness, then daily demand, capacity at the chosen salt dose, gallons per cycle and reserve, and days between regenerations, with the hardness, salt, capacity, reserve and day override entries each step produces.</desc>
+<defs>
+<marker id="wssc-ah" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 z" fill="#3a5a72"/></marker>
+<marker id="wssc-at" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 z" fill="#0e7490"/></marker>
+</defs>
+<rect width="760" height="708" fill="#ffffff"/>
+<text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">Water softener settings: inputs to valve entries</text>
+<text x="550" y="186" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0e7490">ENTER ON THE VALVE</text>
+
+<g font-family="Arial, Helvetica, sans-serif">
+<rect class="box" x="30" y="84" width="480" height="74" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="46" y="108" font-size="15" font-weight="bold" fill="#0b2f4a">1. Inputs</text>
+<text x="46" y="130" font-size="14" fill="#0b2f4a">Hardness, ferrous iron (ppm), people, metered gallons a day</text>
+<text x="46" y="149" font-size="13" fill="#52697a">Untreated water, highest result; resin cu ft from the label</text>
+
+<rect class="box" x="30" y="188" width="480" height="74" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="212" font-size="15" font-weight="bold" fill="#0b2f4a">2. Compensated hardness (gpg)</text>
+<text x="46" y="234" font-size="14" fill="#0b2f4a">mg/L ÷ 17.1, plus iron ppm × your manual's multiplier</text>
+<text x="46" y="253" font-size="13" fill="#b45309">Multiplier: Hellenbrand 3, Chandler 4 (Fe + Mn), A.O. Smith 5</text>
+
+<rect class="box" x="30" y="292" width="480" height="74" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="316" font-size="15" font-weight="bold" fill="#0b2f4a">3. Daily demand</text>
+<text x="46" y="338" font-size="14" fill="#0b2f4a">Gallons a day (meter, or people × 70) × compensated gpg</text>
+<text x="46" y="357" font-size="13" fill="#52697a">= grains of hardness the resin must remove each day</text>
+
+<rect class="box" x="30" y="396" width="480" height="74" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="420" font-size="15" font-weight="bold" fill="#0b2f4a">4. Capacity at your salt dose</text>
+<text x="46" y="442" font-size="14" fill="#0b2f4a">Resin cu ft × grains per cu ft at the dose (start at 6 lb)</text>
+<text x="46" y="461" font-size="13" fill="#52697a">About 21,000 at 6 lb, 26,000 at 9, 29,000 at 12, 31,000 at 15</text>
+
+<rect class="box" x="30" y="500" width="480" height="74" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="524" font-size="15" font-weight="bold" fill="#0b2f4a">5. Gallons per cycle and reserve</text>
+<text x="46" y="546" font-size="14" fill="#0b2f4a">Capacity ÷ compensated gpg; reserve = heaviest normal day</text>
+<text x="46" y="565" font-size="13" fill="#52697a">Starting reserve: people × 70 gallons (Pentair)</text>
+
+<rect class="box" x="30" y="604" width="480" height="74" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="628" font-size="15" font-weight="bold" fill="#0b2f4a">6. Days between regenerations</text>
+<text x="46" y="650" font-size="14" fill="#0b2f4a">Next whole number above (gallons − reserve) ÷ gallons a day</text>
+<text x="46" y="669" font-size="13" fill="#52697a">3 days or less: more resin or dose. With iron: cap at 3 days</text>
+</g>
+
+<g stroke="#3a5a72" stroke-width="5" fill="none">
+<line class="ln" x1="270" y1="160" x2="270" y2="180" marker-end="url(#wssc-ah)"/>
+<line class="ln" x1="270" y1="264" x2="270" y2="284" marker-end="url(#wssc-ah)"/>
+<line class="ln" x1="270" y1="368" x2="270" y2="388" marker-end="url(#wssc-ah)"/>
+<line class="ln" x1="270" y1="472" x2="270" y2="492" marker-end="url(#wssc-ah)"/>
+<line class="ln" x1="270" y1="576" x2="270" y2="596" marker-end="url(#wssc-ah)"/>
+</g>
+<g stroke="#0e7490" stroke-width="5" fill="none">
+<line class="ln" x1="512" y1="225" x2="540" y2="225" marker-end="url(#wssc-at)"/>
+<line class="ln" x1="512" y1="433" x2="540" y2="433" marker-end="url(#wssc-at)"/>
+<line class="ln" x1="512" y1="537" x2="540" y2="537" marker-end="url(#wssc-at)"/>
+<line class="ln" x1="512" y1="641" x2="540" y2="641" marker-end="url(#wssc-at)"/>
+</g>
+
+<g font-family="Arial, Helvetica, sans-serif">
+<rect class="box" x="550" y="198" width="180" height="54" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<text x="564" y="220" font-size="15" font-weight="bold" fill="#0e7490">Hardness entry</text>
+<text x="564" y="240" font-size="13" fill="#52697a">whole grains per gallon</text>
+
+<rect class="box" x="550" y="406" width="180" height="54" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<text x="564" y="428" font-size="15" font-weight="bold" fill="#0e7490">Salt + capacity</text>
+<text x="564" y="448" font-size="13" fill="#52697a">lb per regen; grains</text>
+
+<rect class="box" x="550" y="510" width="180" height="54" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<text x="564" y="532" font-size="15" font-weight="bold" fill="#0e7490">Reserve entry</text>
+<text x="564" y="552" font-size="13" fill="#52697a">fixed gallons</text>
+
+<rect class="box" x="550" y="614" width="180" height="54" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<text x="564" y="636" font-size="15" font-weight="bold" fill="#0e7490">Day override</text>
+<text x="564" y="656" font-size="13" fill="#52697a">iron: about 3 days</text>
+</g>
+</svg>

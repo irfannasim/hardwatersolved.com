@@ -3329,6 +3329,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** A time-and-tap SVG decision chart (hot only, bypass or spigot tap too, clears then returns, first draw after regeneration) with a cold-first flush order taken from Pentair Fleck and Water-Right manuals and utility guidance
 - **Links:** up H3 (water-still-hard-after-installing-softener); across water-softener-startup-procedure, brown-water-after-softener-regeneration, dissolved-vs-oxidized-iron-in-well-water, does-soft-water-damage-or-protect-pipes, resin-beads-in-household-plumbing; commercial best-iron-filters-for-well-water
 
+### 375. Water Softener Settings Calculator: Work Out Every Number Your Valve Asks For ✅ Published — 2026-12-01 — /blog/water-softener-settings-calculator/
+- **Publish in:** Batch 6
+- **Hub:** H8
+- **Funnel role:** Setup utility; turns a test result into valve entries and sends readers to the three how-to-set pages for the reasoning
+- **Search intent:** A calculator: what hardness, capacity, salt dose and reserve to enter on a softener
+- **Focus keyword:** `water softener settings calculator`
+- **Meta title:** `Water Softener Settings Calculator: 3 Worked Examples`
+- **Slug:** `/blog/water-softener-settings-calculator/`
+- **Meta description:** `Water softener settings calculator: turn a water test and household size into hardness, salt, capacity and reserve entries, with 3 worked examples.`
+- **Source:** Search Console proposal item 3
+- **Unique angle:** A static fill-in worksheet (lines A to M) naming the manual or page behind every coefficient, three fully worked examples, and an SVG flow from inputs to valve entries; no JavaScript
+- **Links:** up H8 (where-to-install-a-water-softener); across how-to-set-hardness-on-a-water-softener, how-to-set-softener-capacity-and-reserve, how-to-set-the-salt-dose-on-a-water-softener, how-iron-changes-water-softener-sizing, advertised-vs-usable-softener-capacity
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

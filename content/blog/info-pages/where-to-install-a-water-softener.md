@@ -142,7 +142,7 @@ Location only lets the softener do its job. A well-placed unit that is undersize
 - [How to install a whole-house water softener](/blog/how-to-install-a-whole-house-water-softener/): the full sequence, start to finish.
 - [Connecting a softener to copper, PEX, CPVC and push-fit](/blog/connecting-a-softener-to-copper-pex-cpvc/): fittings for each pipe type.
 - [How to confirm flow direction at a softener loop](/blog/water-softener-loop-flow-direction/): avoiding a reversed inlet and outlet.
-- [Water softener startup procedure](/blog/water-softener-startup-procedure/) and [how to set hardness on the control valve](/blog/how-to-set-hardness-on-a-water-softener/): first fill and first programming.
+- [Water softener startup procedure](/blog/water-softener-startup-procedure/) and [how to set hardness on the control valve](/blog/how-to-set-hardness-on-a-water-softener/): first fill and first programming. The [water softener settings calculator](/blog/water-softener-settings-calculator/) works out every number to enter.
 - [No water after installing a softener](/blog/no-water-after-installing-water-softener/): the emergency checks if the taps go dry.
 
 **Regeneration and salt settings**

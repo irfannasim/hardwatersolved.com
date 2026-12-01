@@ -128,7 +128,7 @@ Reset the hardness setting when any of these happen:
 
 Many valves show **gallons remaining** until the next regeneration on their main screen. After you save the hardness, that number is the quickest way to catch a units error before it costs anything.
 
-Roughly, gallons remaining right after a regeneration should equal the softener's usable capacity divided by the hardness you entered, minus the reserve the valve holds back. You do not need the exact figure. You only need to know whether it is in the right range:
+Roughly, gallons remaining right after a regeneration should equal the softener's usable capacity divided by the hardness you entered, minus the reserve the valve holds back. The [water softener settings calculator](/blog/water-softener-settings-calculator/) works that figure out line by line. You do not need the exact figure. You only need to know whether it is in the right range:
 
 - **A few dozen gallons** on a whole-house unit means the number entered is far too high. That is usually a mg/L figure typed into a grains field.
 - **Tens of thousands of gallons** means it is far too low. Look for a grains figure in a metric field, or a hardness that was never changed from a very low value.
