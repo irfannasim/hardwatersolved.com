@@ -124,5 +124,6 @@ On a municipal supply, the annual Consumer Confidence Report gives you several o
 1. **Find your symptom in the matrix** and run the test in the third column. Most take under half an hour and cost nothing.
 2. **If the test points away from hardness, stop shopping for a softener.** Iron, tannins, silica, low pH and entrained air each need something else entirely, and the wrong unit does not partially work — it does not work.
 3. **If the test points at hardness**, get a real number in grains per gallon before sizing anything, then read [what hard water actually is and does](/blog/what-is-hard-water-and-why-does-it-matter/) so the quotes you receive make sense.
+4. **If you are cleaning scale off in the meantime**, check [which remover is safe on each surface](/blog/hard-water-scale-remover-by-surface/) before using acid on stone, coated taps or grout.
 
 The most valuable outcome of this page is the one where you close the tab and cancel an appointment.

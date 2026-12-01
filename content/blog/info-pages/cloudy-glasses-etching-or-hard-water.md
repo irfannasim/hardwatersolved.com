@@ -81,7 +81,7 @@ If you softened recently and are also seeing [white spots and soap scum that did
 
 If the vinegar test came back positive, the film is recoverable, and you have two levels of intervention.
 
-**For a few glasses:** soak them in one part white vinegar to one part warm water for 15 to 30 minutes, then wash by hand and dry immediately with a microfibre cloth. Heavy deposits may need an hour. Keep gold-rimmed, hand-painted and leaded crystal glassware out of the acid entirely — it attacks the decoration and the lead-bearing surface.
+**For a few glasses:** soak them in one part white vinegar to one part warm water for 15 to 30 minutes, then wash by hand and dry immediately with a microfibre cloth. Heavy deposits may need an hour. Keep gold-rimmed, hand-painted and leaded crystal glassware out of the acid entirely — it attacks the decoration and the lead-bearing surface. For the sink, tap and shower surfaces around it, [which scale remover each one tolerates](/blog/hard-water-scale-remover-by-surface/) is a separate chart.
 
 **For a whole cupboard:** run the load through the dishwasher with citric acid in place of detergent. [GE's own service guidance](https://products.geappliances.com/appliance/gea-support-search-content?contentId=16245) is to place citric acid in the detergent dispenser, load the filmed glassware with no metal items in the machine, and run a full cycle with no detergent at all. Citric acid powder is sold as a canning ingredient and costs very little. Keep metal out — aluminium and some finishes react with it.
 

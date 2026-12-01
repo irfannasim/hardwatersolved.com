@@ -64,7 +64,7 @@ Removal beats the bag method, because scale builds inside the head's internal pa
 
 **Rinse, reassemble in the photographed order, refit hand-tight.** A quarter turn past finger-tight on the thread tape is plenty; overtightening splits plastic connectors.
 
-Two cautions worth repeating. Keep coloured, matte and plated finishes out of long soaks — 30 minutes maximum, then rinse thoroughly. And never combine vinegar with any bleach or chlorine-based bathroom cleaner, in the soak or in the same session.
+Two cautions worth repeating. Keep coloured, matte and plated finishes out of long soaks — 30 minutes maximum, then rinse thoroughly. The [surface-by-surface scale remover chart](/blog/hard-water-scale-remover-by-surface/) shows what each finish's maker allows. And never combine vinegar with any bleach or chlorine-based bathroom cleaner, in the soak or in the same session.
 
 ![Person holding a detached brass shower head in a modern bathroom](https://images.pexels.com/photos/4154163/pexels-photo-4154163.jpeg)
 

@@ -3394,6 +3394,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** A smell-type by location decision table and SVG chart built from the Minnesota Department of Health flowchart, Wisconsin DHS sewer-gas guidance, DuPont resin storage guidance and WaterBoss/Water-Right overflow rules
 - **Links:** up H4 (water-softener-not-using-salt); across how-to-sanitize-a-water-softener, how-to-clean-a-water-softener-brine-tank, sulfur-smell-after-water-softener, water-softener-salt-looks-brown-or-dirty, water-softener-drain-air-gap; commercial best-replacement-brine-tanks
 
+### 380. Removing Hard Water Scale Without Damaging the Surface ✅ Published — 2026-12-01 — /blog/hard-water-scale-remover-by-surface/
+- **Publish in:** Batch 1
+- **Hub:** H1
+- **Funnel role:** Renter and owner how-to that cross-references the fixture symptom pages by surface; soft hand-off to portable softening when scale returns quickly
+- **Search intent:** Which scale remover is safe on a given surface, and what will damage it
+- **Focus keyword:** `hard water scale remover`
+- **Meta title:** `Hard Water Scale Remover: What's Safe on 9 Surfaces`
+- **Slug:** `/blog/hard-water-scale-remover-by-surface/`
+- **Meta description:** `Which hard water scale remover is safe on chrome, glass, acrylic, enamel, stone, grout and stainless steel? A surface chart built from makers' care guides.`
+- **Source:** Search Console proposal item 11
+- **Unique angle:** A 9-surface by 3-remover safety chart (safe / test first / avoid) as SVG, every cell traced to a named maker's or the Natural Stone Institute's care guide; cells no maker addresses are marked test first, not guessed
+- **Links:** up H1 (problems-mistaken-for-hard-water); across white-spots-on-faucets, hard-water-ring-in-toilet, hard-water-clogged-showerhead, limescale-in-kettles-coffee-makers-and-irons, cloudy-glasses-etching-or-hard-water; commercial best-portable-water-softeners
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

@@ -37,7 +37,7 @@ Two consequences follow directly:
 
 ![Cross-section of a toilet bowl showing how evaporation and oxidation form a hard water ring in a band at the waterline](/diagrams/toilet-bowl-hard-water-ring-waterline-formation.svg "Evaporation concentrates minerals at the waterline, and flushing spreads them into a band")
 
-There is a third factor people miss. Toilet bowls are vitreous china, which is glazed and non-porous when new, but decades of abrasive cleaning micro-scratch that glaze. Once scratched, the surface holds deposits mechanically as well as chemically, and the ring returns faster each time. This is the argument against reaching for scouring powder as a first move.
+There is a third factor people miss. Toilet bowls are vitreous china, which is glazed and non-porous when new, but decades of abrasive cleaning micro-scratch that glaze. Once scratched, the surface holds deposits mechanically as well as chemically, and the ring returns faster each time. This is the argument against reaching for scouring powder as a first move. For the other surfaces in the bathroom, [which scale remover is safe on which surface](/blog/hard-water-scale-remover-by-surface/) follows the fixture makers' care guides.
 
 ![Clean white ceramic toilet bowl with water flushing through it](https://images.pexels.com/photos/4239015/pexels-photo-4239015.jpeg)
 
