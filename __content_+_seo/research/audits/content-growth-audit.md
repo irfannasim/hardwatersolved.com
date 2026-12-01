@@ -4,9 +4,9 @@ _Phase 1, read-only. Generated 2026-12-01 on `master` at `c1f2aea`. Git-ignored 
 
 ## Sources and limits
 
-- **Content plan used:** `__content_+_seo/content-plan-+-outline/whole-house-water-softener-troubleshooting-first-plan.md`. It is the only plan file in the repo (folder rule: exactly one plan). No other plan, roadmap or keyword file exists in the root, `docs/`, `content/` or any other branch (`content-availability-fixes` is identical to `master`). Last plan commit: `d6777c2`. The plan says it superseded a 500-article draft, which is recoverable from commit `0bb9a2b`. I did not use that draft.
+- **Content plan used:** `__content_+_seo/plan/whole-house-water-softener-troubleshooting-first-plan.md`. It is the only plan file in the repo (folder rule: exactly one plan). No other plan, roadmap or keyword file exists in the root, `docs/`, `content/` or any other branch (`content-availability-fixes` is identical to `master`). Last plan commit: `d6777c2`. The plan says it superseded a 500-article draft, which is recoverable from commit `0bb9a2b`. I did not use that draft.
 - **Writer rules used:** `__content_+_seo/prompts/seo-constraints.md`, `prompt-with-post-outline.md` and `diagram-guidelines.md`, plus `CLAUDE.md`.
-- **Product research used:** `__content_+_seo/research/2026-09-29-amazon-high-ticket-products/`, with 141 ASINs seen on amazon.com on 2026-09-29.
+- **Product research used:** `__content_+_seo/research/asin/2026-09-29-amazon-high-ticket-products/`, with 141 ASINs seen on amazon.com on 2026-09-29.
 - **Local notes read:** `affiliate-availability-audit.md`, `affiliate-fix-plan.md`, `affiliate-verify-asins.md` and `scripts/check-affiliate-links.mjs`.
 - **Traffic data: none.** There is no Search Console, analytics or Vercel export in the repo or the project root. `.vercel/` holds only project metadata, and `ClarityAnalytics.tsx` is a tracker, not data. **Every priority below is ranked by commercial intent and topical fit, not traffic. No traffic numbers are stated or implied.**
 - **Amazon was not accessed.** Availability, prices and ratings were not checked live. ASIN status comes from the articles' own 1–2 October 2026 checks and the 2026-09-29 research.

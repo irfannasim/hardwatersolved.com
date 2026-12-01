@@ -3,7 +3,7 @@
 Use this together with `seo-constraints.md`, which is the authoritative list of SEO rules. This file only covers what that one doesn't: preconditions, research steps, and the report to hand back.
 
 Pick the article from the plan:
-`__content_+_seo/content-plan-+-outline/whole-house-water-softener-troubleshooting-first-plan.md`
+`__content_+_seo/plan/whole-house-water-softener-troubleshooting-first-plan.md`
 
 Each plan entry already carries its focus keyword, meta title, slug, meta description, funnel role, and — most importantly — a **Unique angle** field naming the specific asset that article must contain. Build the outline from that angle. Do not reuse an outline structure from another article; near-duplicate structure across articles is what the plan was rebuilt to eliminate.
 

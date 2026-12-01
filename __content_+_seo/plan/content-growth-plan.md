@@ -1,6 +1,6 @@
 # Content Growth Plan
 
-_Phase 2, read-only proposal. Written 2026-12-01 from `content-growth-audit.md`. Git-ignored through `.git/info/exclude`. Nothing is executed until you approve specific items (Q1 to Q13, N1 to N10)._
+_Phase 2, read-only proposal. Written 2026-12-01 from `content-growth-audit.md`. Originally git-ignored; now committed. Nothing is executed until you approve specific items (Q1 to Q13, N1 to N10)._
 
 **Ranking basis:** commercial intent, product fit and internal-link value. **No traffic or Search Console data exists**, so nothing here is ranked on traffic. Keyword choices for new articles are hypotheses to check against the live SERP at writing time, following the writer prompt. I have no keyword-volume data.
 

@@ -48,6 +48,6 @@ next-env.d.ts
 .vercel
 
 # local content audit reports (not committed)
-/__content_+_seo/research/affiliate-availability-audit.md
-/__content_+_seo/research/affiliate-fix-plan.md
-/__content_+_seo/research/affiliate-verify-asins.md
+/__content_+_seo/research/asin/affiliate-availability-audit.md
+/__content_+_seo/research/asin/affiliate-fix-plan.md
+/__content_+_seo/research/asin/affiliate-verify-asins.md

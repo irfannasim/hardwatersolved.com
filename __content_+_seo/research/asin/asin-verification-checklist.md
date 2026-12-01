@@ -4,7 +4,7 @@ Created 2026-12-01 from the article files in `content/blog/money-pages` and `con
 
 **How to use it:** open each link in a browser, copy the listing title into "Title seen on Amazon", and compare it with "Site says it is". Then mark "Match". If it does not match, every claim in the "Pages and what each says" column for that ASIN is at risk.
 
-**Research files:** none of the 10 ASINs appears anywhere in `__content_+_seo/` (research folders or the plan). They appear only in the root notes `content-growth-audit.md` (the page inventory, plus a list of unrecorded ASINs, around lines 532 to 543) and `content-growth-plan.md` (lines 316 and 317, which list them as "Not in any research file"). Both notes are git-ignored. One extra mention is in `affiliate-availability-audit.md`, noted in its row below.
+**Research files:** none of the 10 ASINs appears anywhere in `__content_+_seo/` (research folders or the plan). They appear only in the notes `research/audits/content-growth-audit.md` (the page inventory, plus a list of unrecorded ASINs, around lines 532 to 543) and `plan/content-growth-plan.md` (lines 316 and 317, which list them as "Not in any research file"); both were in the project root when this checklist was written. One extra mention is in `affiliate-availability-audit.md`, noted in its row below.
 
 | # | ASIN | Pages | Site says it is | Pages and what each says (claims that would be wrong if the ASIN is a different product) | Direct link | Research files | Title seen on Amazon | Match (yes/no) |
 |---|---|---|---|---|---|---|---|---|

@@ -2,19 +2,19 @@
 
 # Content & SEO working conventions
 
-`__content_+_seo/` is organised so that finished work and exploratory work never mix:
+`__content_+_seo/` is organised so that finished work and exploratory work never mix (layout in `__content_+_seo/README.md`):
 
 | Directory | Holds | Rule |
 |---|---|---|
-| `content-plan-+-outline/` | The content plan | **Exactly one plan file.** Superseding it means deleting the old one, not keeping both |
+| `plan/` | The content plan, plus the content-growth work plan | **Exactly one content plan file.** Superseding it means deleting the old one, not keeping both |
 | `prompts/` | Reusable prompt and constraint files | `seo-constraints.md` is authoritative for SEO rules |
-| `research/` | SERP analysis, keyword research, audit scripts, rejected drafts | One dated folder per investigation — see `research/README.md` |
+| `research/` | Evidence, grouped by kind: `asin/` (product dossier and ASIN checks), `audits/`, `gsc/` (Search Console exports) | See `research/README.md` |
 | `content/blog/money-pages/` | Published commercial-intent articles (`.md`) | One file per article; slug = filename |
 | `content/blog/info-pages/` | Published informational articles (`.md`) | One file per article; slug = filename |
 
 Rules that apply to every content task here:
 
-- **Put experiments and research in `__content_+_seo/research/`**, never loose in the repo root or alongside the plan. Throwaway scripts belong in the session scratchpad instead.
+- **Put experiments, research, audits and data exports in `__content_+_seo/research/`**, never loose in the repo root or alongside the plan. Throwaway scripts belong in the session scratchpad instead.
 - **Delete superseded files rather than leaving them.** Git history is the archive. Stale plans and duplicate outlines get followed by mistake.
 - **Never generate articles from a templated outline.** A plan that reuses one outline structure across many articles produces near-duplicate pages and is the thing this plan was rebuilt to fix. Each article carries its own angle.
 - Article frontmatter fields the site actually reads: `title`, `seoTitle`, `seoDescription`, `excerpt`, `date`, `updatedDate`, `author`, `category`, `featuredImage`, `ogImageAlt`, `canonical`, `faqs`.

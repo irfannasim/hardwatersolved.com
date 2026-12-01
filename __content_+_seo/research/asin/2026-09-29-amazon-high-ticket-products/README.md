@@ -10,7 +10,7 @@
 - Discontinued or unavailable: every GE softener (per geappliances.com), Morton MSD34C, Fleck 5810SXT, VIQUA IHS22-D4 and LeakSmart.
 - Aquasure Fortitude Pro is a carbon filter, not a softener. Aquasure Signature Elite is salt-based, not salt-free. Pelican has no salt-based softener on Amazon.
 
-**Decision:** The product blocks in the plan (`content-plan-+-outline/`) are built from these files. Before an article is written, its ASINs get a live Amazon price and stock check.
+**Decision:** The product blocks in the plan (`__content_+_seo/plan/`) are built from these files. Before an article is written, its ASINs get a live Amazon price and stock check.
 
 | File | Covers |
 |---|---|
