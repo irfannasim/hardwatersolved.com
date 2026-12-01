@@ -84,7 +84,7 @@ A tankless heater is a long-lived purchase with a long heat-exchanger warranty: 
 
 **Watch for:** service flow. SoftPro's page describes 1-inch internal plumbing but does not publish a service flow figure that we could find. If your heater is one of the larger models, ask SoftPro for the rated flow before you order.
 
-### AFWFilters Fleck 5600SXT 48k with 10% resin: best value
+### AFWFilters Fleck 5600SXT 48k with 10% resin: best pick on a standard Fleck valve
 
 - **Valve:** Fleck 5600SXT digital metered
 - **Resin:** 1.5 cu ft of 10% crosslink resin

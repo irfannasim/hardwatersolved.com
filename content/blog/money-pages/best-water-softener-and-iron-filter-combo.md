@@ -99,7 +99,7 @@ SpringWell does not publish resin volume, so the chart uses the industry's usual
 
 [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4)
 
-Both halves pass for Home A with room to spare: 5.8 days of capacity against a three-day target. The 10 gpm service flow suits a typical two- or three-bathroom house. For a four-person family on clear-water iron, this is the best value of any package here.
+Both halves pass for Home A with room to spare: 5.8 days of capacity against a three-day target. The 10 gpm service flow suits a typical two- or three-bathroom house. For a four-person family on clear-water iron, this is the best overall pick of any package here.
 
 **Half that is short:** the iron half, for anything but dissolved iron. **Wrong for:** rusty water at the tap, sulfur smell, or large families on hard water with iron, where Home B shows it falling just short at 2.9 days.
 

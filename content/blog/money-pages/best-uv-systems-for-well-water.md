@@ -116,7 +116,7 @@ The sensor is the reason to pay more. A lamp timer tells you when a year has pas
 
 **Wrong for:** homes that regularly draw more than 14 gpm, and wells with a positive bacteria history where a Class A certified unit is wanted.
 
-### VIQUA VH410: best value
+### VIQUA VH410: same chamber and lamp, without the UV sensor
 
 - **Flow and chamber:** the same as the VH410M
 - **Controller:** visual lamp-life countdown, audible lamp failure alarm and replacement reminder; no UV sensor

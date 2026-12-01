@@ -12,7 +12,7 @@ faqs:
   - question: "Can I put a new valve on my old water softener tank?"
     answer: "Usually, if the tank has the standard 2-1/2 inch, 8 threads per inch neck and a 1.050 inch riser tube, which covers most residential tanks. You also need the right bypass or yoke for the new valve, a drain line flow control sized for the tank diameter, and a brine tank float that suits the new valve. Cabinet softeners with built-in valves are the main exception."
   - question: "What is the best replacement valve for a water softener?"
-    answer: "For tanks from 8 to 12 inches across, a metered Fleck 5600SXT head is the best value and the easiest to find parts for. For 13 to 16 inch tanks or higher flows, the Fleck 5800SXT is the better fit, because Pentair rates it for backwash on tanks up to 16 inches. The Clack WS1 is a strong alternative but is not sold as a standalone head on Amazon."
+    answer: "For tanks from 8 to 12 inches across, a metered Fleck 5600SXT head is the best overall pick and the easiest to find parts for. For 13 to 16 inch tanks or higher flows, the Fleck 5800SXT is the better fit, because Pentair rates it for backwash on tanks up to 16 inches. The Clack WS1 is a strong alternative but is not sold as a standalone head on Amazon."
   - question: "How much does it cost to replace a water softener control valve?"
     answer: "You pay for the head itself, plus a Fleck bypass if the old one does not fit, a drain line flow control if the head ships without one, and labour if a plumber fits it. Replacing only the head keeps the tanks, resin and brine tank you already have. Check the current price of the head and any parts before ordering."
   - question: "Is it worth replacing the valve or the whole water softener?"
@@ -72,7 +72,7 @@ Also check the obvious: a power outlet within reach of the transformer cord, and
 | 13 to 14 inch | 2.5 to 3.0 cu ft | Fleck 5800SXT | DuraWater sizes its 5600SXT head for tanks up to 13 inches; at 13 the backwash needs 5 to 7 gpm |
 | 16 inch | about 4 cu ft | Fleck 5800SXT or Clack WS1 | Pentair rates the 5800 for backwash on tanks up to 16 inches |
 
-### AFWFilters Fleck 5600SXT metered head: best value for 8 to 12 inch tanks
+### AFWFilters Fleck 5600SXT metered head: best overall pick for 8 to 12 inch tanks
 
 - **What it is:** Fleck's 5600SXT digital metered softener head, which measures water use and regenerates on demand, with an LCD display, day override and adjustable cycle times.
 - **Included:** the head and a complete service manual. AFWFilters says the head requires a Fleck yoke or bypass and offers one as an option if you do not have it.
