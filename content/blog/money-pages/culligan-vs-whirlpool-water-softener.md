@@ -135,7 +135,7 @@ Culligan's numbers are longer, but both warranties leave labor to you, and both 
 
 Culligan softeners are sold only through Culligan dealers and are not on Amazon. Whirlpool's Amazon listings for the WHES18, WHES30, WHES33 and WHES48 showed as currently unavailable on 1 October 2026, and the WHES40E listing had been removed. A check on 2 October could not confirm an active offer either. Farm and home stores, such as Blain's Farm and Fleet, still list them.
 
-If you want to order a cabinet softener on Amazon, these two were active listings on 1 October 2026:
+If you want to order a cabinet softener on Amazon, these two are the closest alternatives. Check Amazon for current availability:
 
 | Amazon alternative | Why it compares | Amazon |
 |---|---|---|

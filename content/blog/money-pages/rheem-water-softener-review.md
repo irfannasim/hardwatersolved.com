@@ -100,7 +100,7 @@ Rheem sells no whole-house softeners on Amazon; only third-party adapters and cl
 
 [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK)
 
-**GE GXSH35W: a different maker's cabinet in the RHS32's size class.** Sold on Amazon and at GE. It is not a Rheem twin: GE Appliances is the warrantor, not Water Channel Partners, and its 2025 models are certified to NSF/ANSI 44 by IAPMO R&T. Its [owner's manual](https://images.salsify.com/image/upload/s--Lr_Ft1_A--/8741b1cfc8b24187902fc0ad02b4a930fc751a27.pdf) gives 1 cubic foot of resin, 13,311 grains at 2.6 lb, 32,636 grains at 9.8 lb and 37,065 at 17.1 lb, with 5,120 grains per pound at its minimum dose and up to 165 gpg of hardness. It adds built-in Wi-Fi alerts, but its clear-water iron rating is only 3 to 5 ppm (GE's specification page and manual differ), well below the RHS32's 8 ppm, and GE's full warranty is one year.
+**GE GXSH35W: a different maker's cabinet in the RHS32's size class.** Sold by GE; check Amazon for current availability. It is not a Rheem twin: GE Appliances is the warrantor, not Water Channel Partners, and its 2025 models are certified to NSF/ANSI 44 by IAPMO R&T. Its [owner's manual](https://images.salsify.com/image/upload/s--Lr_Ft1_A--/8741b1cfc8b24187902fc0ad02b4a930fc751a27.pdf) gives 1 cubic foot of resin, 13,311 grains at 2.6 lb, 32,636 grains at 9.8 lb and 37,065 at 17.1 lb, with 5,120 grains per pound at its minimum dose and up to 165 gpg of hardness. It adds built-in Wi-Fi alerts, but its clear-water iron rating is only 3 to 5 ppm (GE's specification page and manual differ), well below the RHS32's 8 ppm, and GE's full warranty is one year.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6)
 

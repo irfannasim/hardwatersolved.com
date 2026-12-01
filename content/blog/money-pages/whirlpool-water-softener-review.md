@@ -20,7 +20,7 @@ faqs:
   - question: "Do I have to buy Whirlpool cleanser to keep the warranty?"
     answer: "Not for the base warranty. You need it only for the extension. The current WHES30 and WHES33 manual extends the 1-year full warranty to 5 years if you use one bottle of Whirlpool WHE-WSC cleanser every four months and keep proof of purchase. PRO models extend from 2 years to as much as 10 years on the same basis. Any other additive does not count."
   - question: "Is a Whirlpool water softener available on Amazon?"
-    answer: "Not on 1 October 2026. The WHES18, WHES30, WHES33 and WHES48 listings showed as currently unavailable, and the WHES40E listing no longer existed. Water Channel Partners' own EcoPure softeners were listed, including the EcoPure EPH130."
+    answer: "Not on 1 October 2026. The WHES18, WHES30, WHES33 and WHES48 listings showed as currently unavailable, and the WHES40E listing no longer existed. The closest Amazon alternative from the same maker is Water Channel Partners' own EcoPure EPH130; check Amazon for current availability."
 ---
 
 This **Whirlpool water softener review** answers the question the box does not: Whirlpool doesn't make it. **Water Channel Partners** of Eagan, Minnesota manufactures and warrants Whirlpool softeners under licence, and sells the same kind of single-tank cabinet softener under its own **EcoPure** brand. What you get at the big-box price is an NSF-certified, very salt-efficient cabinet unit. Its full warranty is short unless you keep buying Whirlpool's cleanser, and parts are sold under Whirlpool part numbers. One more thing changed this year: on 1 October 2026 none of the Whirlpool softener listings on Amazon had an active offer.
@@ -147,7 +147,7 @@ Prices are not quoted here because they change often. Check the price at your lo
 | Whirlpool WHES40E | Listing no longer exists |
 | Whirlpool WHES48 | Currently unavailable |
 
-These three were active on Amazon on the same day:
+These three are the closest alternatives on Amazon. Check Amazon for current availability:
 
 **1. EcoPure EPH130 softener and filtration system.** Made by Water Channel Partners, the Whirlpool licensee. A cabinet softener with integrated filtration, sized for up to five people, with a 1-year parts and labor warranty on the listing.
 

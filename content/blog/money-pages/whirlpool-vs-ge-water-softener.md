@@ -2,7 +2,7 @@
 title: "Whirlpool vs GE Water Softener: Three Matched Pairs at the Same Salt Dose"
 seoTitle: "Whirlpool vs GE Water Softener: 3 Honest Matched Pairs"
 seoDescription: "Whirlpool vs GE water softener: similar prices and cabinets, different features. Compared on real capacity, warranty and parts availability."
-excerpt: "Whirlpool and GE sell look-alike cabinet softeners at similar prices, but the numbers on the box are measured at different salt doses. This comparison pairs the two brands at three capacity tiers, restates every rating at about 10 lb of salt, quotes each warranty from the current manuals, and checks where you can actually buy each one: on 2 October 2026, GE's current range was on Amazon and Whirlpool's was not."
+excerpt: "Whirlpool and GE sell look-alike cabinet softeners at similar prices, but the numbers on the box are measured at different salt doses. This comparison pairs the two brands at three capacity tiers, restates every rating at about 10 lb of salt, quotes each warranty from the current manuals, and sets out where each brand is sold."
 date: "2026-10-02"
 author: "Irfan Nasim"
 category: "Comparisons"
@@ -14,14 +14,14 @@ faqs:
   - question: "Who makes Whirlpool and GE water softeners?"
     answer: "Different companies. Whirlpool softeners are made and warranted under licence by Water Channel Partners of Eagan, Minnesota, which also sells EcoPure softeners. GE softeners carry the GE trademark under licence and are warranted by GE Appliances, a Haier company, of Louisville, Kentucky. NSF lists the older GE models under GE Appliances, and GE's 2025 models are certified by IAPMO R&T."
   - question: "Are GE water softeners discontinued?"
-    answer: "The older GE models are. GE's product data flags the GXSF30V, GXSH40V, GXSH45V, GXSHC40N and GXMH31H as obsolete, and their Amazon listings showed as unavailable. GE launched a replacement range in October 2025: the GXSH35W and GXSH45W smart softeners and the GXMD30W softener with a carbon filter stage. The GXSH35W and GXMD30W were listed and active on Amazon on 2 October 2026."
+    answer: "The older GE models are. GE's product data flags the GXSF30V, GXSH40V, GXSH45V, GXSHC40N and GXMH31H as obsolete, and their Amazon listings showed as unavailable. GE launched a replacement range in October 2025: the GXSH35W and GXSH45W smart softeners and the GXMD30W softener with a carbon filter stage. Check Amazon for current availability of the GXSH35W and GXMD30W."
   - question: "Can I buy a Whirlpool water softener on Amazon?"
     answer: "Not on 2 October 2026. The Whirlpool WHES33 listing showed as currently unavailable and the WHES40E listing returned a page-not-found error. Whirlpool's own product pages direct buyers to retailers such as Fleet Farm and Lowe's. The closest Amazon option from the same maker is the EcoPure EPH130, made by Water Channel Partners."
   - question: "What warranty do Whirlpool and GE water softeners have?"
     answer: "GE gives 1 year on any defective part with labor included through its factory service, 3 years on the electronic monitor and 10 years on the resin tank. Whirlpool's WHES30 and WHES33 get 1 year full parts and labor, 3 years on the control board and 10 years on the tanks, with the full warranty extendable to 5 years if you use one bottle of Whirlpool WHE-WSC cleanser every four months. PRO models start at 2 years and extend to 10."
 ---
 
-**The Whirlpool vs GE water softener choice is closer than the boxes suggest, and it flips depending on what your house needs.** Compared at the same salt dose of about 10 lb, GE's current GXSH35W and GXSH45W deliver slightly more soft water than Whirlpool's WHES33 and WHES48. Whirlpool's top model flows more, at 12 gpm, and tolerates more iron, up to 12 ppm. GE's include Wi-Fi alerts and a first-year warranty with labor from its own service network. Where you can buy them has changed too. On 2 October 2026 GE's 2025 range was listed on Amazon, while Whirlpool's softeners were not.
+**The Whirlpool vs GE water softener choice is closer than the boxes suggest, and it flips depending on what your house needs.** Compared at the same salt dose of about 10 lb, GE's current GXSH35W and GXSH45W deliver slightly more soft water than Whirlpool's WHES33 and WHES48. Whirlpool's top model flows more, at 12 gpm, and tolerates more iron, up to 12 ppm. GE's include Wi-Fi alerts and a first-year warranty with labor from its own service network. Where you can buy them differs too. Whirlpool's softeners were not available on Amazon when we checked on 2 October 2026; for GE's 2025 range, check Amazon for current availability.
 
 > **How this comparison was put together.** Nothing here was physically tested. Capacities and limits come from the current [GE GXSH35W, GXMD30W and GXSH45W owner's manual](https://images.salsify.com/image/upload/s--Lr_Ft1_A--/8741b1cfc8b24187902fc0ad02b4a930fc751a27.pdf), Whirlpool's WHES30 and WHES33 owner's manual (revision H) and Whirlpool's product pages. Warranty terms are quoted from those manuals and Whirlpool's [extended-warranty page](https://whirlpoolwatersolutions.com/softener-extended-warranties/). Certification was checked on [NSF's listing for Whirlpool](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=Whirlpool&Standard=044), current as of 2 October 2026. Capacity at 10 lb of salt is interpolated between each maker's published points and marked as an estimate. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
@@ -127,16 +127,16 @@ Whirlpool's WHES range has no Wi-Fi. Its Wi-Fi model is the WHEC46, rated at 12.
 
 ## Where You Can Buy Each
 
-| Model | Amazon, 2 Oct 2026 | Other channel |
+| Model | Amazon | Other channel |
 |---|---|---|
-| GE GXSH35W | Listing active: [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) | GE store |
-| GE GXMD30W | Listing active: [Check price on Amazon](https://www.amazon.com/dp/B0FWTY3PT8) | GE store |
-| GE GXSH45W | No listing found | GE store |
-| GE GXSH40V (obsolete) | Currently unavailable | GE store shows no add-to-cart |
-| GE GXSF30V (obsolete) | Currently unavailable | GE store shows no add-to-cart |
-| Whirlpool WHES33 | Currently unavailable | Retailers linked from Whirlpool's site |
-| Whirlpool WHES40E | Listing returns page not found | Fleet Farm, per Whirlpool's site |
-| Whirlpool WHES48 | Not on Amazon | Fleet Farm and Lowe's, per Whirlpool's site |
+| GE GXSH35W | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) | GE store |
+| GE GXMD30W | [Check price on Amazon](https://www.amazon.com/dp/B0FWTY3PT8) | GE store |
+| GE GXSH45W | No listing found on 2 Oct | GE store |
+| GE GXSH40V (obsolete) | Currently unavailable on 2 Oct | GE store shows no add-to-cart |
+| GE GXSF30V (obsolete) | Currently unavailable on 2 Oct | GE store shows no add-to-cart |
+| Whirlpool WHES33 | Currently unavailable on 2 Oct | Retailers linked from Whirlpool's site |
+| Whirlpool WHES40E | Listing returned page not found on 2 Oct | Fleet Farm, per Whirlpool's site |
+| Whirlpool WHES48 | Not on Amazon on 2 Oct | Fleet Farm and Lowe's, per Whirlpool's site |
 
 Whirlpool's product pages link buyers to Fleet Farm and Lowe's. Check the shelf price there against the GE equivalent at the same tier.
 
@@ -154,7 +154,7 @@ Because Whirlpool's softeners had no active Amazon offer, the picks below are th
 
 [Check price on Amazon](https://www.amazon.com/dp/B0FWTY3PT8)
 
-**3. EcoPure EPH130 softener and filtration system.** Listing active on 2 October. Made by Water Channel Partners, the company that makes and warrants Whirlpool's softeners. It is the nearest thing to a Whirlpool you can order on Amazon.
+**3. EcoPure EPH130 softener and filtration system.** Made by Water Channel Partners, the company that makes and warrants Whirlpool's softeners. It is the nearest thing to a Whirlpool you can order on Amazon.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 

@@ -134,7 +134,7 @@ If you might sell within the warranty term, only Kinetico's cover is an asset yo
 
 ## Amazon Availability for the Online Brands
 
-Dealer brands (Culligan, Kinetico, EcoWater, RainSoft, Hague, Rheem) are not sold on Amazon. The online and big-box brands in the table, with their status on 1 and 2 October 2026:
+Dealer brands (Culligan, Kinetico, EcoWater, RainSoft, Hague, Rheem) are not sold on Amazon. The online and big-box brands in the table. Listings that were unavailable when we checked carry the check date; for the others, check Amazon for current availability:
 
 | Product | Warranty headline | Amazon |
 |---|---|---|
