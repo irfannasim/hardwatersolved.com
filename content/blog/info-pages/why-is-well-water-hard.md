@@ -84,7 +84,7 @@ Soft groundwater is soft because it moved through rock with nothing to neutralis
 
 ![Close-up of rugged granite bedrock, the crystalline rock that produces soft but often acidic well water](https://images.pexels.com/photos/7718565/pexels-photo-7718565.jpeg)
 
-It is also worth knowing that many "hard water" complaints on wells aren't hardness at all. Orange staining is iron, black specks are manganese, a rotten-egg smell is hydrogen sulfide, and tea-coloured water is usually tannins. None of them show up on a hardness strip, and a softener fixes only some of them.
+It is also worth knowing that many "hard water" complaints on wells aren't hardness at all. Orange staining is iron, black specks are manganese, a rotten-egg smell is hydrogen sulfide, and tea-coloured water is usually tannins. None of them show up on a hardness strip, and a softener fixes only some of them. Where sulfur, iron and hardness arrive together, as they can on Florida wells, [Florida well water treatment](/blog/florida-well-water-treatment/) sets out which to treat first.
 
 ## Why Testing Only for Hardness Sizes the Wrong System
 

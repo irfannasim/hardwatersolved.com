@@ -84,7 +84,7 @@ Train: **1 → 4 → 5 → 10.** Pressure tank, coarse sediment screen, softener
 **Well B: acidic, iron-bearing and moderately hard.** pH 6.3, iron 3 ppm dissolved, hardness 8 gpg.
 Train: **1 → 4 → 5 → 7 → 8 → 10.** The neutralizer brings the pH up to what the iron media need, and the iron filter protects the resin. The softener is set for the hardness leaving the neutralizer, not the raw 8 gpg. The neutralizer adds hardness, so measure between stages 7 and 10.
 
-**Well C: sulfur smell, iron and a positive coliform test.** Hydrogen sulfide present, iron 4 ppm, hardness 12 gpg, coliform bacteria detected.
+**Well C: sulfur smell, iron and a positive coliform test.** Hydrogen sulfide present, iron 4 ppm, hardness 12 gpg, coliform bacteria detected. The Florida version of this well, with the state health department's smell test, is worked through in [Florida well water treatment for sulfur, iron and hardness](/blog/florida-well-water-treatment/).
 Train: **1 → 3 → 4 → 5 → 6 → 8 → 9 → 10 → 11.** Chlorine injection with a retention tank oxidizes the sulfide and iron, the filter catches the particles, carbon removes leftover chlorine before the softener, and UV finishes. The bacteria also call for a wellhead inspection and a shock chlorination. A lamp downstream does not fix a defect in the well.
 
 **Well D: radon and low pH, soft.** Radon in water above the level your state recommends treating, pH 6.4, hardness 2 gpg.

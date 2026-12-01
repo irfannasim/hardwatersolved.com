@@ -54,7 +54,7 @@ Iron bacteria occur naturally in soil, shallow groundwater and surface water. Th
 
 They are **not known to cause disease**, but they cause other problems:
 
-- **They shelter other organisms.** The Wisconsin DNR lists increased infestations of coliform and sulfur-reducing bacteria. The Water Systems Council notes that iron bacteria do not produce the rotten-egg smell themselves but can create an environment where sulfur bacteria do. If that smell is in the mix, see [why a sulfur smell remains after softening](/blog/sulfur-smell-after-water-softener/).
+- **They shelter other organisms.** The Wisconsin DNR lists increased infestations of coliform and sulfur-reducing bacteria. The Water Systems Council notes that iron bacteria do not produce the rotten-egg smell themselves but can create an environment where sulfur bacteria do. If that smell is in the mix, see [why a sulfur smell remains after softening](/blog/sulfur-smell-after-water-softener/). On a Florida well with sulfur, iron and hardness together, [the order to treat them](/blog/florida-well-water-treatment/) starts with the same smell test.
 - **They clog things.** Screens, pipes, fixtures and treatment equipment all lose flow, and a heavily infested well can lose yield.
 - **They arrive with people.** Drilling, pump replacement or any repair that lets equipment touch the ground or uses undisinfected water can introduce them.
 

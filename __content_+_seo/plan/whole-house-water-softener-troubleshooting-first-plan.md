@@ -3299,6 +3299,25 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Links:** up H10; across "How Much Salt Does a Water Softener Use?", "How to Set the Salt Dose on a Water Softener", "Total Cost of Owning a Water Softener", "Potassium Chloride vs Sodium Chloride in a Softener"
 
 ---
+# Batch Additions 2 — Search Console Gaps (8 articles)
+
+*Added 2026-12-01 from the Search Console proposal in `plan/next-12-articles-proposal.md` (items 1, 2, 3, 6, 7, 8, 9 and 11; items 4, 5, 10 and 12 are on hold). Numbering continues from 372.*
+
+### 373. Florida Well Water Treatment: Sulfur, Iron and Hardness, in the Right Order ✅ Published — 2026-12-01 — /blog/florida-well-water-treatment/
+- **Publish in:** Batch 4
+- **Hub:** H5
+- **Funnel role:** Regional problem-to-order entry point; routes Florida well owners from symptoms to the smell test, the lab test and the correct stage order, then to the well-water commercial guides
+- **Search intent:** Informational and local: a Florida well owner with rotten-egg smell, orange staining and scale wants to know what to treat first
+- **Focus keyword:** `florida well water treatment`
+- **Meta title:** `Florida Well Water Treatment: The Right Order for 3 Problems`
+- **Slug:** `/blog/florida-well-water-treatment/`
+- **Meta description:** `Florida well water treatment for sulfur, iron and hardness: find where the smell starts, test, then filter sulfide and iron before the softener.`
+- **Source:** Search Console proposal item 1
+- **Unique angle:** Combines the Florida Department of Health four-pattern smell test with USGS descriptions of Floridan, Biscayne and sand-and-gravel aquifer chemistry in one SVG decision-and-order diagram, plus an aquifer table of what each adds to the test list
+- **Links:** up H5 (water-softener-for-well-water); across well-water-treatment-train-order, why-is-well-water-hard, iron-bacteria-in-well-water, dissolved-vs-oxidized-iron-in-well-water, sulfur-smell-after-water-softener, low-ph-well-water-treatment; commercial best-air-injection-iron-filters, best-filters-for-sulfur-smell-in-well-water, best-water-softener-for-well-water
+
+---
+
 # Part 2 — Commercial Intent Layer (112 articles)
 
 *Added 2026-09-29. Part 1 (articles 001–260) is the informational layer and is fully published. Part 2 adds the commercial layer the informational articles hand off to.*

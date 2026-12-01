@@ -162,6 +162,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 
 **Other problems softeners don't fix**
 - [Sulfur smell after a water softener](/blog/sulfur-smell-after-water-softener/)
+- [Florida well water: sulfur, iron and hardness together](/blog/florida-well-water-treatment/)
 - [Reading pH and hardness together](/blog/interpreting-ph-and-hardness-together/)
 
 A softener on a well is a good investment when it is the last stage of a system built from a full test. It is a costly lesson when it is the only stage, chosen from one hardness number. The test costs far less than the lesson.

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 880" width="760" height="880" role="img" aria-labelledby="flw-title flw-desc">
+<title id="flw-title">Florida well water treatment order for sulfur, iron and hardness</title>
+<desc id="flw-desc">Florida well water treatment order: first smell the hot and cold taps to find where the rotten-egg odor starts, then lab test the raw water, then treat in order: pH correction if needed, an oxidizing filter for hydrogen sulfide and iron, carbon after any chlorine, the water softener for hardness, tannin resin if color remains, and UV last if bacteria are found.</desc>
+<defs>
+<marker id="flw-a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a5a72"/></marker>
+</defs>
+<rect width="760" height="880" fill="#ffffff"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Florida well: rotten eggs, orange stains and scale</text>
+<text x="30" y="66" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Find where the smell starts, test the raw water, then treat in this order.</text>
+
+<text x="30" y="104" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Step 1 · Smell the hot and cold taps (Florida DOH's four patterns)</text>
+
+<rect class="box" x="30" y="118" width="169" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="42" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Hot tap only</text>
+<rect class="box" x="207" y="118" width="169" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="219" y="141" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Softened taps only,</text>
+<text x="219" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">raw tap is fine</text>
+<rect class="box" x="384" y="118" width="169" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="396" y="141" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Strong at first,</text>
+<text x="396" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">fades as it runs</text>
+<rect class="box" x="561" y="118" width="169" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="573" y="141" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Strong and constant,</text>
+<text x="573" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">hot and cold</text>
+
+<path class="ln" d="M114,176 L114,198" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+<path class="ln" d="M291,176 L291,198" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+<path class="ln" d="M468,176 L468,198" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+<path class="ln" d="M645,176 L645,198" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="204" width="169" height="74" rx="8" fill="#f1f5f9" stroke="#78716c" stroke-width="2"/>
+<text x="42" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Water heater</text>
+<text x="42" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">anode rod, not a</text>
+<text x="42" y="264" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">well filter</text>
+<rect class="box" x="207" y="204" width="169" height="74" rx="8" fill="#f1f5f9" stroke="#78716c" stroke-width="2"/>
+<text x="219" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Sulfur bacteria</text>
+<text x="219" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">in the softener:</text>
+<text x="219" y="264" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">sanitize it</text>
+<rect class="box" x="384" y="204" width="169" height="74" rx="8" fill="#f1f5f9" stroke="#78716c" stroke-width="2"/>
+<text x="396" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Sulfur bacteria</text>
+<text x="396" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">in well or pipes:</text>
+<text x="396" y="264" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">shock chlorinate</text>
+<rect class="box" x="561" y="204" width="169" height="74" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="573" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0e7490">H₂S in the</text>
+<text x="573" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">groundwater:</text>
+<text x="573" y="264" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">go to step 2</text>
+
+<path class="ln" d="M645,280 L645,306" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="312" width="700" height="76" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="336" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Step 2 · Lab test the raw water, before any treatment</text>
+<text x="46" y="357" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Hydrogen sulfide (preserved bottle or on-site test) · total and dissolved iron · manganese · pH</text>
+<text x="46" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">hardness · color or tannins · coliform bacteria. The numbers decide which stages below you need.</text>
+
+<path class="ln" d="M160,390 L160,444" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+<text x="200" y="416" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Step 3 · Treat in this order, top to bottom</text>
+<text x="200" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Solid box: needed for this combination. Dashed: only if the test calls for it.</text>
+
+<rect class="box" x="30" y="450" width="260" height="46" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="469" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">1 · Acid neutralizer</text>
+<text x="44" y="487" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">only if pH is low</text>
+<text x="310" y="469" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Before the iron filter: many oxidizing media</text>
+<text x="310" y="487" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">need near-neutral water to work.</text>
+
+<path class="ln" d="M160,498 L160,508" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="514" width="260" height="46" rx="8" fill="#fff7ed" stroke="#b45309" stroke-width="2.5"/>
+<text x="44" y="533" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b45309">2 · Oxidizing filter</text>
+<text x="44" y="551" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">hydrogen sulfide and iron together</text>
+<text x="310" y="533" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Up to about 6 ppm H₂S: air-injection filter rated for both.</text>
+<text x="310" y="551" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Above that: chlorine feed, contact tank, backwashing filter.</text>
+
+<path class="ln" d="M160,562 L160,572" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="578" width="260" height="46" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="597" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">3 · Carbon filter</text>
+<text x="44" y="615" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">only after chlorine</text>
+<text x="310" y="597" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Removes leftover chlorine before it reaches</text>
+<text x="310" y="615" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">and damages the softener resin.</text>
+
+<path class="ln" d="M160,626 L160,636" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="642" width="260" height="46" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="44" y="661" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0e7490">4 · Water softener</text>
+<text x="44" y="679" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">hardness (scale)</text>
+<text x="310" y="661" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Sized on the water leaving the filters, not the raw</text>
+<text x="310" y="679" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">test. It cannot remove H₂S or oxidized iron.</text>
+
+<path class="ln" d="M160,690 L160,700" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="706" width="260" height="46" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="725" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">5 · Tannin resin</text>
+<text x="44" y="743" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">only if color remains</text>
+<text x="310" y="725" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">After the softener, because hardness and iron</text>
+<text x="310" y="743" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">foul anion resin.</text>
+
+<path class="ln" d="M160,754 L160,764" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#flw-a)"/>
+
+<rect class="box" x="30" y="770" width="260" height="46" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="789" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">6 · UV disinfection</text>
+<text x="44" y="807" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">only if bacteria are found</text>
+<text x="310" y="789" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Always last, on clear, soft, iron-free water.</text>
+<text x="310" y="807" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Fix the well first; UV does not repair it.</text>
+
+<text x="30" y="852" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Smell patterns: Florida Department of Health, Odor and Staining fact sheet. H₂S bands: Penn State Extension.</text>
+</svg>
