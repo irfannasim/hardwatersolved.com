@@ -19,7 +19,7 @@ faqs:
   - question: "How do I tell mineral residue from detergent residue?"
     answer: "Use the vinegar test and a no-detergent cycle. Wipe a spotted glass with white vinegar on a cloth: mineral scale clears in under a minute, silica stays, and detergent film feels slippery and smears rather than dissolving. Then run a dishwasher cycle with no detergent at all on a load of already-clean glasses. If they come out clean, your dose was the problem. If they come out spotted, the residue is coming from the water."
   - question: "Will a rinse aid fix white spots on soft water?"
-    answer: "Often, yes, and it is the cheapest thing to try. Rinse aid lowers the surface tension of the final rinse so water sheets off rather than beading, which means fewer droplets are left to evaporate and leave a mark. It does not remove anything from the water — it just stops droplets forming. If spots are caused by silica or high dissolved solids, rinse aid reduces them noticeably without eliminating them. If they are caused by detergent overdose, reducing the detergent works better than adding rinse aid."
+    answer: "Often, yes, and it is the easiest thing to try. Rinse aid lowers the surface tension of the final rinse so water sheets off rather than beading, which means fewer droplets are left to evaporate and leave a mark. It does not remove anything from the water — it just stops droplets forming. If spots are caused by silica or high dissolved solids, rinse aid reduces them noticeably without eliminating them. If they are caused by detergent overdose, reducing the detergent works better than adding rinse aid."
   - question: "What removes silica from household water?"
     answer: "Reverse osmosis is the practical household answer, and it is normally installed at a point of use such as the kitchen sink rather than whole house, because whole-house RO is expensive, slow and wasteful. Deionisation will also remove it but is impractical for domestic use. For most homes the honest answer is that silica spots are managed rather than removed — rinse aid, drying glassware by hand, and accepting a haze on the items that show it most."
 ---
@@ -107,7 +107,7 @@ Concentrations of 20–60 mg/L are unremarkable in US groundwater, and higher in
 | Approach | Effect | Reality |
 |---|---|---|
 | Dry glassware by hand immediately | Eliminates spots on those items | Free, tedious, effective |
-| Rinse aid in the dishwasher | Large reduction | Cheapest real fix |
+| Rinse aid in the dishwasher | Large reduction | Simplest real fix |
 | Point-of-use reverse osmosis | Removes it from drinking and cooking water | Does nothing for the dishwasher unless plumbed to it |
 | Whole-house RO | Removes it everywhere | Expensive, slow, water-wasteful — rarely justified |
 | Acid limescale cleaners | **No effect** | People buy these repeatedly and blame the product |

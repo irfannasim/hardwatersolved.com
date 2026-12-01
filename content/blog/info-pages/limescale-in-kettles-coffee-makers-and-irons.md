@@ -121,7 +121,7 @@ That is why an iron delivers scale onto your shirt while a kettle merely stores 
 
 | Agent | Best for | Avoid in | Notes |
 |---|---|---|---|
-| **White vinegar** | Stainless and glass kettles, heavy visible deposit | Aluminium boilers, ceramic soleplates, sealed espresso groups | Cheapest and most aggressive. Rinse thoroughly — the taste lingers |
+| **White vinegar** | Stainless and glass kettles, heavy visible deposit | Aluminium boilers, ceramic soleplates, sealed espresso groups | Budget option, and the most aggressive. Rinse thoroughly — the taste lingers |
 | **Citric acid powder** | Almost everything, including coffee makers and irons | Nothing common | Odourless, rinses clean, gentler on seals. The sensible default |
 | **Proprietary descaler** | Espresso machines, appliances under warranty | — | Buffered and inhibited for mixed metals. Follow the dose exactly |
 | **Lemon juice** | Light deposit, in a pinch | Anything you care about | Weak, inconsistent, and leaves sugars behind. Not worth it |

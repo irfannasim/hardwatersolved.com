@@ -113,7 +113,7 @@ From the manual's maintenance section:
 - **Softened city water, careful use:** pre-filters every 12 months, membrane and stage 5 every 4 years. This is the low end.
 - **Unsoftened or well water:** pre-filters every 6 months, membrane and stage 5 every 2 years. That is about twice as many filters a year, and roughly twice the cost.
 
-The difference between the two ends is mostly your water. Softened, chlorinated city water with prefilters changed on time is the cheapest way to run it.
+The difference between the two ends is mostly your water. Softened, chlorinated city water with prefilters changed on time is the most economical way to run it.
 
 **Test TDS once or twice a year,** as the manual advises. Product water at 3 to 10 percent of tap water TDS is normal. At 15 to 20 percent, the manual says it is time to change the membrane. A softener does not lower TDS, so measure the softened water feeding the RO, not the raw supply.
 

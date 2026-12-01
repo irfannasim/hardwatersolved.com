@@ -2,7 +2,7 @@
 title: "Why Hard Water Clogs Showerheads"
 seoTitle: "Hard Water Clogged Showerhead: Fix It in 30 Minutes"
 seoDescription: "A hard water clogged showerhead is fixable in 30 minutes. Measure flow before and after with a bucket, and the regrowth rate tells you what your water is doing."
-excerpt: "Descaling a showerhead is the easy part. Measuring the flow before and after — and again next month — turns a chore into the cheapest scale-rate log you will ever run."
+excerpt: "Descaling a showerhead is the easy part. Measuring the flow before and after — and again next month — turns a chore into the simplest scale-rate log you will ever run."
 date: "2026-09-09"
 updatedDate: "2026-09-25"
 author: "Irfan Nasim"

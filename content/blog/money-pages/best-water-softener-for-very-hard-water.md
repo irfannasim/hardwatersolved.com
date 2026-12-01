@@ -158,4 +158,4 @@ Buying the right size is half the job. The valve programming decides whether you
 - **Renters, or homes with no drain near the main line.** A large two-tank softener needs a drain, an outlet and permission.
 - **Anyone who will not program the valve.** A big bed left on a heavy factory salt setting loses most of its running-cost advantage.
 
-At 20 gpg and above, the cheapest softener to run is rarely the cheapest to buy. Choose the resin volume from your hardness and household size, then set the salt dose deliberately.
+At 20 gpg and above, the softener that costs least to run rarely costs least to buy. Choose the resin volume from your hardness and household size, then set the salt dose deliberately.

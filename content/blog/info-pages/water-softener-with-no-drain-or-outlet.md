@@ -63,7 +63,7 @@ The softener's drain line is not a gravity drain. The control valve pushes backw
 
 **Running the line overhead.** If the nearest drain is a pipe near the ceiling, the drain line can often rise to it. Water-Right says that where the drain empties into an overhead sewer line, "a sink-type trap must be used with appropriate air gap." It also says that where the line is raised but empties into a drain below the valve, you should form a loop at the discharge end so the line cannot siphon. How high each type of valve can push is covered in detail in [how high a softener can pump its drain water](/blog/water-softener-drain-lift-height/).
 
-**Cost:** tubing or pipe, fittings and an air gap. This is the cheapest fix and the most reliable one if you stay inside the limits.
+**Cost:** tubing or pipe, fittings and an air gap. This is the simplest fix and the most reliable one if you stay inside the limits.
 
 ## 2. Share the Laundry Standpipe or Sink
 

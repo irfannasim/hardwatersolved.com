@@ -2,7 +2,7 @@
 title: "Why a Water Softener Will Not Regenerate"
 seoTitle: "Water Softener Will Not Regenerate? 5 Easy Checks in Order"
 seoDescription: "Water softener will not regenerate? Check power, then programming, then the meter with a 5-gallon test, then the motor. Most faults end before the valve."
-excerpt: "The salt level has not moved in weeks, the water has turned hard, and the softener has not gone through a cycle since anyone can remember. Before assuming the valve is dead, work through the checks in order of cost and likelihood — power, programming, the water meter, then the motor. The meter test in the middle, a five-gallon bucket and a glance at the display, catches one of the most common and cheapest faults on metered softeners, and one that is routinely misdiagnosed as a failed control valve."
+excerpt: "The salt level has not moved in weeks, the water has turned hard, and the softener has not gone through a cycle since anyone can remember. Before assuming the valve is dead, work through the checks in order of cost and likelihood — power, programming, the water meter, then the motor. The meter test in the middle, a five-gallon bucket and a glance at the display, catches one of the most common and simplest faults on metered softeners, and one that is routinely misdiagnosed as a failed control valve."
 date: "2026-09-23"
 updatedDate: "2026-09-25"
 author: "Irfan Nasim"
@@ -11,7 +11,7 @@ featuredImage: "https://images.pexels.com/photos/14319099/pexels-photo-14319099.
 ogImageAlt: "Gloved hands testing control panel wiring with a yellow digital multimeter, the kind of electrical check that comes late in the sequence when a softener will not regenerate"
 faqs:
   - question: "Why won't my water softener regenerate?"
-    answer: "In rough order of likelihood: the control has lost power or its clock, the programming is wrong or the unit is sitting in bypass, the water meter has stalled so the control never counts enough gallons to trigger a cycle, or the motor or drive has failed. Checking those in that order, cheapest and most likely first, resolves most cases before anything mechanical needs replacing."
+    answer: "In rough order of likelihood: the control has lost power or its clock, the programming is wrong or the unit is sitting in bypass, the water meter has stalled so the control never counts enough gallons to trigger a cycle, or the motor or drive has failed. Checking those in that order, simplest and most likely first, resolves most cases before anything mechanical needs replacing."
   - question: "How do I force my water softener to regenerate?"
     answer: "Use the manual regeneration button. On a Fleck 5600SXT, hold Extra Cycle for five seconds. On an Autotrol Logix 740/760, hold REGEN for five seconds for an immediate cycle, or press it once to queue one for the next scheduled time. On a GE GXSH40V-type control, hold RECHARGE for three seconds. If the unit regenerates when you press the button but never on its own, the drive is fine and the fault is in the trigger: programming, clock or meter."
   - question: "How do I know if my water softener is regenerating?"

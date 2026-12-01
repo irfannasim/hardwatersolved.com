@@ -76,7 +76,7 @@ To find one:
 
 1. **Start with EPA's list of state certification programs.** The [contact page for drinking water laboratory certification](https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water) links each state's program, and most states publish a searchable list of certified labs.
 2. **Check your county health department.** Many sell low-cost well test kits and send samples to a state lab.
-3. **Check your land-grant university.** Extension labs such as Penn State's are often the cheapest route; Penn State's is accredited by the Pennsylvania Department of Environmental Protection for drinking water analysis.
+3. **Check your land-grant university.** Extension labs such as Penn State's are often a budget route; Penn State's is accredited by the Pennsylvania Department of Environmental Protection for drinking water analysis.
 4. **Confirm the specific test.** Ask "are you certified for total coliform and E. coli in drinking water?", not "are you certified?"
 
 ## Sample Bottles, Holding Times and Chain of Custody

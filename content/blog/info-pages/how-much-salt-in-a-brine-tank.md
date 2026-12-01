@@ -148,4 +148,4 @@ The other failure direction gets less attention because it is less common, but t
 9. **Watch for a stalled level** — that is a bridge or a failed brine draw, not a full tank.
 10. **Clean the tank annually** regardless of level, because the floor is invisible from above.
 
-The level is the cheapest diagnostic in the system and the one most often mismanaged, because the instruction that comes with the salt is the wrong one. Two thirds, three inches above the water, checked once a month — that is the entire discipline.
+The level is the simplest diagnostic in the system and the one most often mismanaged, because the instruction that comes with the salt is the wrong one. Two thirds, three inches above the water, checked once a month — that is the entire discipline.

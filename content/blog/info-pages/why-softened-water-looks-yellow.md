@@ -163,7 +163,7 @@ Two rules hold across all of them:
 Anion exchange is the usual whole-house answer, but it is not the only one and it is not always the right one.
 
 - **Activated carbon.** Reduces colour and the musty taste, and it is cheap to try. The problem is capacity: organics load carbon quickly, so a whole-house carbon filter on real tannin water needs replacing far more often than the label suggests. Good as a polish, poor as the primary treatment.
-- **Reverse osmosis at the kitchen sink.** Removes tannin colour and taste very effectively at one tap. If the complaint is drinking water and coffee rather than laundry, this is the cheapest route by a wide margin. It does nothing for the bathroom or the washing machine.
+- **Reverse osmosis at the kitchen sink.** Removes tannin colour and taste very effectively at one tap. If the complaint is drinking water and coffee rather than laundry, this is the most economical route by a wide margin. It does nothing for the bathroom or the washing machine.
 - **Oxidation and filtration.** An oxidiser followed by a filter will break down part of the tannin load. It needs contact time, a filter, and carbon to strip the residual oxidiser before it reaches any resin. Usually only worth building when iron or sulphide treatment is going in anyway.
 - **A deeper or better-sealed well.** Where tannin comes from shallow surface influence, fixing the well sometimes removes the problem entirely. Worth pricing against a treatment train before committing to equipment, and worth raising with a driller if the well is shallow or the casing is old.
 

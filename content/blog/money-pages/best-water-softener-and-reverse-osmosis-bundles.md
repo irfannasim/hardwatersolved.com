@@ -66,7 +66,7 @@ The bundle exists to save money, so the first check is whether it does. Each sof
 Three things follow from that:
 
 1. **The saving is real but small.** It is less than a tenth of the price, and not large enough to justify a softener that is too small for your water, or an RO unit you would not otherwise have picked.
-2. **The cheapest bundle has the cheapest RO.** The Aquasure Premier costs less than the APEC ROES-PH75 when each is bought alone, and most of the price gap between the two smaller bundles is the RO half.
+2. **The budget bundle has the budget RO.** The Aquasure Premier costs less than the APEC ROES-PH75 when each is bought alone, and most of the price gap between the two smaller bundles is the RO half.
 3. **Price both ways.** Buying the softener and the RO unit separately can come close to the bundle. Check the current price of the bundle and of each half on the day you buy.
 
 Aquasure also sells a version that adds a sediment, carbon and zinc pre-filter (Signature Pro, AS-WHF32D) at a higher price. The extra money buys one whole-house cartridge filter. It is worth it only if your water carries sediment or chlorine you want out of every tap.

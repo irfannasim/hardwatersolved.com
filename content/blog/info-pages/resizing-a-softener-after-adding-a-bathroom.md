@@ -138,7 +138,7 @@ The full method for step 5 and for choosing a new size if you need one is in [ho
 
 ## Plumbing Checks While the Walls Are Open
 
-A remodel is the cheapest time to fix softener plumbing, because the pipes are exposed. Worth checking before the drywall goes up:
+A remodel is the easiest time to fix softener plumbing, because the pipes are exposed. Worth checking before the drywall goes up:
 
 - **Is the new bathroom on the softened side?** New branches are sometimes tied into the nearest cold line, which may be upstream of the softener. Test the new fixtures for hardness once they are running.
 - **Is the branch pipe sized for the fixtures?** A new bathroom on an undersized branch will have weak pressure however good the softener is.

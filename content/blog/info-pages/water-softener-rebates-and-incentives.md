@@ -67,7 +67,7 @@ The Minnesota results show why cities bother. The MPCA reports that in [Marshall
 
 The MPCA guide sorts existing programs into three types, and nearly every program you will find is one of them.
 
-**1. Optimize (reduction-based).** The program pays to tune the softener you already own. A contractor resets hardness, salt dose and reserve so the unit uses less salt per grain removed. In the Minnesota grant programs, contractors were paid $50 per tune-up. This is the cheapest type for the city and the least disruptive for you. It helps most when a softener was left on factory settings.
+**1. Optimize (reduction-based).** The program pays to tune the softener you already own. A contractor resets hardness, salt dose and reserve so the unit uses less salt per grain removed. In the Minnesota grant programs, contractors were paid $50 per tune-up. This is the most economical type for the city and the least disruptive for you. It helps most when a softener was left on factory settings.
 
 **2. Upgrade (technology-based).** The program pays part of the cost of replacing an old unit, usually a timer softener, with a demand-initiated one. The Marshall and Worthington rebates for replacing timer units ran $500 to $700. Some programs structure this as a bill credit rather than a check.
 

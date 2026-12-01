@@ -100,7 +100,7 @@ Your own numbers will differ with bag prices, cleaner brand, bed size and regene
 
 - **The cleaner dose follows the iron. The salt dose follows the salt setting.** With a cleaner you can double the dose after a bad month and cut it when iron is low. With additive salt you get whatever the salt setting delivers.
 - **The cleaner is usually stronger chemistry.** It can clean a bed that has started to foul. The salt only helps keep a clean bed clean.
-- **The cleaner works with any salt**, including potassium chloride and the cheapest plain pellets.
+- **The cleaner works with any salt**, including potassium chloride and budget plain pellets.
 - **The salt needs no attention.** For many households that is worth a few dollars a year, and it is a perfectly good reason to buy it.
 
 When and how to dose a cleaner, and how to tell whether it worked, is covered in [resin and iron cleaners: when and how to use them](/blog/water-softener-resin-and-iron-cleaners/).

@@ -115,7 +115,7 @@ The drain matters more than people expect. [Penn State Extension](https://extens
 
 ## Who Should Buy None of These
 
-- **Renters who will move within a year** and only want soft water in the shower. A shower filter will not soften, but it is the cheapest way to deal with chlorine. If softening is the point, the portable is the only pick that moves with you.
+- **Renters who will move within a year** and only want soft water in the shower. A shower filter will not soften, but it is a budget way to deal with chlorine. If softening is the point, the portable is the only pick that moves with you.
 - **Units on a shared supply line without building approval.** Any cut-in softener here treats water for other people.
 - **Buildings that already soften centrally.** Test the tap before buying. Some condo buildings soften the whole supply.
 - **Units with very high iron or sulfur smell.** These need treatment upstream that an apartment rarely has room for.

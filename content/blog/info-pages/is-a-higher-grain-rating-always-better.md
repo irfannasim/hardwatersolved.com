@@ -75,7 +75,7 @@ Take one household: four people using a measured 60 gallons per person per day i
 Three things stand out:
 
 1. **The largest grain rating run as advertised (C) uses the most salt,** more than twice setup A. The unit is not faulty. It runs at maximum dose, and the override regenerates it with about a fifth of its capacity still unused.
-2. **The same large unit (E) is the cheapest to run** once it is set to the efficient dose. More resin let it use a low dose and still last about a week.
+2. **The same large unit (E) costs the least to run** once it is set to the efficient dose. More resin let it use a low dose and still last about a week.
 3. **A and D use the same salt.** At the same dose per cubic foot, bed size does not change salt use. It only changes how long each cycle lasts.
 
 So the honest answer is that the rating tells you very little about running cost. The dose you program decides that, and the bed size decides how long each cycle lasts.

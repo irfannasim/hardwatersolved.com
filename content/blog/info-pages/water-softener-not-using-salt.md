@@ -1,7 +1,7 @@
 ---
 title: "Why a Water Softener Is Not Using Salt"
 seoTitle: "Water Softener Not Using Salt? 6 Proven Checks in Order"
-seoDescription: "Water softener not using salt? It is either not regenerating or not drawing brine. Six checks, cheapest first, and a 20-minute test that tells which."
+seoDescription: "Water softener not using salt? It is either not regenerating or not drawing brine. Six checks, simplest first, and a 20-minute test that tells which."
 excerpt: "The salt line on the tank has not moved in a month, and the water is starting to feel hard again. That one symptom has two completely separate causes: a softener that never starts a regeneration, and one that regenerates on schedule but never pulls brine out of the tank. They share nothing else — different parts, different fixes, different costs — so the first job is working out which one you have. A manual regeneration and twenty minutes of watching the water level settles it."
 date: "2026-09-23"
 updatedDate: "2026-09-25"
@@ -67,7 +67,7 @@ This is the test that settles the branch. You need a flashlight, a ruler or a ma
 **Before you start:**
 
 1. **Note the water level.** Lift the brine well cap, shine the flashlight down, and measure from the top of the well to the water surface. Write the number down.
-2. **Check the bypass is in service.** A valve left in bypass is the cheapest fault there is.
+2. **Check the bypass is in service.** A valve left in bypass is the simplest fault there is.
 
 **Start the regeneration.** Button sequences vary by brand, so check your manual, but two of the most common residential valves work like this:
 
@@ -122,7 +122,7 @@ The valve is doing its job. The brine is not getting out of the tank. These are 
 
 **6. Low inlet pressure.** Injectors are pressure-driven. The Fleck manual gives 20 psi as the minimum line pressure for brine draw. Wells with a low pump cut-in pressure, and houses with a failing pressure regulator, fall below this during regeneration. Check a pressure gauge on a hose bib while the softener is in brine draw.
 
-## The Six Checks, Cheapest First
+## The Six Checks, Simplest First
 
 If you would rather work straight down a list than read through both branches, this is the order that wastes the least time and money. Stop as soon as one check fails.
 

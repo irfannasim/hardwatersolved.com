@@ -2,7 +2,7 @@
 title: "Best Water Softener for City Water: Picks That Survive Chlorine"
 seoTitle: "Best Water Softener for City Water: 3 Chlorine-Proof Picks"
 seoDescription: "The best water softener for city water survives chlorine and chloramine. Picks with crosslinked resin or a carbon stage, ranked on 10-year running cost."
-excerpt: "City water arrives with a disinfectant that wears softener resin out, so the cheapest softener up front is rarely the cheapest over ten years. This guide only admits softeners with 10 percent crosslink resin or a carbon stage, shows expected resin life on chlorine and on chloramine for each, and ranks them on ten-year cost at your utility's residual. It starts with how to find that residual in your Consumer Confidence Report."
+excerpt: "City water arrives with a disinfectant that wears softener resin out, so the softener that costs least up front rarely costs least over ten years. This guide only admits softeners with 10 percent crosslink resin or a carbon stage, shows expected resin life on chlorine and on chloramine for each, and ranks them on ten-year cost at your utility's residual. It starts with how to find that residual in your Consumer Confidence Report."
 date: "2026-10-01"
 author: "Irfan Nasim"
 category: "Best Picks"
@@ -59,7 +59,7 @@ The reasoning behind the gate is short. Chlorine attacks the cross-links that ho
 
 ## Best Water Softener for City Water: The Picks at a Glance
 
-| Pick | What protects the resin | Cheapest over 10 years when… | Amazon |
+| Pick | What protects the resin | Most economical over 10 years when… | Amazon |
 |---|---|---|---|
 | AFWFilters Fleck 5600SXT 48k, 10% resin | 10% crosslink resin | Residual is about 1 mg/L or less | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
 | AFWFilters 48k with upflow carbon, 10% resin | 10% resin plus 1.5 cu ft of carbon | Free chlorine near 2 mg/L or above | [Check price on Amazon](https://www.amazon.com/dp/B07M7B5G9M) |
@@ -91,9 +91,9 @@ This is an illustrative model. Beyond the purchase price, it counts what each pi
 
 **How to read it:**
 
-- **At about 1 mg/L or less,** 10 percent resin alone is the cheapest way to soften city water. The carbon combo costs more and protects a bed that was going to last a decade anyway.
+- **At about 1 mg/L or less,** 10 percent resin alone is the most economical way to soften city water. The carbon combo costs more and protects a bed that was going to last a decade anyway.
 - **Near 2 mg/L of free chlorine,** the two AFW options come out close over ten years, and the combo usually costs a little less. It also removes chlorine taste and smell, which resin never does. Above 2 mg/L the gap widens in the combo's favour.
-- **On chloramine,** neither picked combo protects the resin. The cheapest sound setup is the 10 percent unit plus a separately sized **catalytic** carbon tank. For an 8 gpm peak that is roughly 3.2 cubic feet of catalytic media, about twice the carbon in the combo. How to size and schedule one is in [how a carbon filter and water softener work together](/blog/carbon-filter-and-water-softener-together/).
+- **On chloramine,** neither picked combo protects the resin. The most economical sound setup is the 10 percent unit plus a separately sized **catalytic** carbon tank. For an 8 gpm peak that is roughly 3.2 cubic feet of catalytic media, about twice the carbon in the combo. How to size and schedule one is in [how a carbon filter and water softener work together](/blog/carbon-filter-and-water-softener-together/).
 
 ## The Picks
 

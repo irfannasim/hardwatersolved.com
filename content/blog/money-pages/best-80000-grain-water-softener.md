@@ -2,7 +2,7 @@
 title: "Best 80,000 Grain Water Softener, and When a Twin Tank Is the Better Buy"
 seoTitle: "Best 80,000 Grain Water Softener vs a Twin-Tank Setup"
 seoDescription: "The best 80,000 grain water softener needs a 13x54 tank and strong backwash flow. Single-tank picks, and when a twin tank is the better buy."
-excerpt: "An 80,000 grain softener is 2.5 cubic feet of resin in a 13-inch tank. It is the cheapest way to buy a lot of softening capacity, and it asks a well for about 4.6 gpm of backwash. A Fleck 9100SXT twin with two smaller tanks costs more per usable grain but needs far less backwash flow and never sends hard water to the taps. This guide compares both on usable grains per cycle, picks the 80k singles worth buying, and ends with a simple rule for choosing."
+excerpt: "An 80,000 grain softener is 2.5 cubic feet of resin in a 13-inch tank. It is a budget way to buy a lot of softening capacity, and it asks a well for about 4.6 gpm of backwash. A Fleck 9100SXT twin with two smaller tanks costs more per usable grain but needs far less backwash flow and never sends hard water to the taps. This guide compares both on usable grains per cycle, picks the 80k singles worth buying, and ends with a simple rule for choosing."
 date: "2026-10-01"
 author: "Irfan Nasim"
 category: "Best Picks"
@@ -164,4 +164,4 @@ Choose a **twin** if any one of them fails. Choose nothing at this size if your 
 
 ## The Bottom Line
 
-An 80,000 grain single is the cheapest way to buy a lot of softening. The best 80,000 grain water softener for most homes, the AFWFilters Iron Pro 2 80k, adds fine-mesh resin and handles clear-water iron. Buy it, or the DuraWater standard-resin equivalent, when your load is 5,600 to 12,500 grains a day and your well can hold about 4.6 gpm of backwash. Choose the Fleck 2510 version for very high peak flow. When the well falls short, the load runs higher, or you want soft water at 2 am, the 9100SXT twin costs more per grain and is the right buy anyway.
+An 80,000 grain single is a budget way to buy a lot of softening. The best 80,000 grain water softener for most homes, the AFWFilters Iron Pro 2 80k, adds fine-mesh resin and handles clear-water iron. Buy it, or the DuraWater standard-resin equivalent, when your load is 5,600 to 12,500 grains a day and your well can hold about 4.6 gpm of backwash. Choose the Fleck 2510 version for very high peak flow. When the well falls short, the load runs higher, or you want soft water at 2 am, the 9100SXT twin costs more per grain and is the right buy anyway.

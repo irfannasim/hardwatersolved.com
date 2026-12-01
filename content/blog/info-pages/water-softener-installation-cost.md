@@ -56,7 +56,7 @@ Take one 1 cubic foot metered softener, $900 in equipment, quoted for two houses
 
 Neither installer is overcharging. In Quote A the equipment is 72 percent of the bill. In Quote B it is 41 percent. This is why national averages are nearly useless for judging a specific bid, and why the first question to ask is **which of these lines does my house trigger**.
 
-Houses built with a softener loop and drain already in place skip lines 3 and 4 almost entirely. If you are building or remodeling, [what a softener loop rough-in should include](/blog/water-softener-loop-new-construction/) is the cheapest time to get it.
+Houses built with a softener loop and drain already in place skip lines 3 and 4 almost entirely. If you are building or remodeling, [what a softener loop rough-in should include](/blog/water-softener-loop-new-construction/) is the easiest time to get it.
 
 ## What the Labor Line Is Paying For
 

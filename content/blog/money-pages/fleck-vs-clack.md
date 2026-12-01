@@ -14,9 +14,9 @@ faqs:
   - question: "Can a Clack valve replace a Fleck valve?"
     answer: "Yes, on most residential tanks. Both the Fleck 5600SXT and the Clack WS1 mount on the standard 2.5-inch, 8-thread tank opening. You need the Clack's own bypass and connectors, an injector and drain line flow control sized for your tank diameter, and a distributor tube cut to the right height. The plumbing connections are different, so plan for new fittings at the inlet and outlet."
   - question: "How much does it cost to rebuild a Fleck 5600SXT?"
-    answer: "It depends on which parts have worn. The cheapest fixes are an injector nozzle and throat or a brine piston; next come the seal and spacer kit (60125) and the piston assembly; a complete rebuild kit for the 5600SXT softener valve replaces all of them at once. Even the full kit costs much less than a new metered 5600SXT head, so a rebuild usually makes sense unless the body is cracked or the electronics have failed. Parts prices change often, so check current prices with a parts supplier."
+    answer: "It depends on which parts have worn. The simplest fixes are an injector nozzle and throat or a brine piston; next come the seal and spacer kit (60125) and the piston assembly; a complete rebuild kit for the 5600SXT softener valve replaces all of them at once. Even the full kit costs much less than a new metered 5600SXT head, so a rebuild usually makes sense unless the body is cracked or the electronics have failed. Parts prices change often, so check current prices with a parts supplier."
   - question: "How much does it cost to rebuild a Clack WS1?"
-    answer: "Most WS1 rebuilds need only the interior kit, a bundle of the seal pack and brine piston, or the V3005-02 spacer stack on its own. A WS1 injector is the cheapest part; a replacement five-button circuit board costs more. A complete WS1 head from a parts specialist costs far more than any of these, so the interior kit is the first fix for most leaks to drain. Parts prices change often, so check current prices with a parts supplier."
+    answer: "Most WS1 rebuilds need only the interior kit, a bundle of the seal pack and brine piston, or the V3005-02 spacer stack on its own. A WS1 injector costs the least; a replacement five-button circuit board costs more. A complete WS1 head from a parts specialist costs far more than any of these, so the interior kit is the first fix for most leaks to drain. Parts prices change often, so check current prices with a parts supplier."
   - question: "Is a Clack valve easier to repair than a Fleck?"
     answer: "Usually, yes. Clack designed the WS1 to come apart without screws: caps and nuts seal on o-rings and need only hand tightening, and the one-piece spacer stack pulls out by hand once the drive cap and pistons are out. A Fleck 5600SXT needs the covers and powerhead removed and the screws and end plug plate undone before the piston comes out, then each seal and spacer comes out separately. Neither job needs special skills."
 ---
@@ -79,7 +79,7 @@ Both manuals' troubleshooting tables point at the same small group of parts. Her
 
 *Part names from the service manuals and the AFWFilters store, which stocks both families; Clack heads come from parts specialists. Prices are not listed because they change often. Most of these are small, inexpensive parts, so we don't link them as picks.*
 
-Two patterns stand out. The Clack's interior kit costs less than the Fleck's rebuild kit, because it is fewer parts. The Fleck's complete head is cheaper than the Clack's, so a badly damaged Fleck is cheaper to replace outright. A plugged injector is the cheapest fault on either. Before ordering anything for a softener that will not draw brine, clean it using [how to clean a water softener injector](/blog/how-to-clean-a-water-softener-injector/).
+Two patterns stand out. The Clack's interior kit costs less than the Fleck's rebuild kit, because it is fewer parts. The Fleck's complete head is cheaper than the Clack's, so a badly damaged Fleck is cheaper to replace outright. A plugged injector is the simplest fault on either. Before ordering anything for a softener that will not draw brine, clean it using [how to clean a water softener injector](/blog/how-to-clean-a-water-softener-injector/).
 
 ## The Repairs a Homeowner Can Do on Each
 
@@ -175,7 +175,7 @@ So compare the seller's written warranty, not the valve brand. Our checklist for
 
 | If you | Choose |
 |---|---|
-| Want the cheapest system with parts everywhere | Fleck 5600SXT |
+| Want a budget system with parts everywhere | Fleck 5600SXT |
 | Have a 1 to 3 bathroom home on a 1.5 cu ft tank | Either; buy the better seller |
 | Need a tank wider than 12 inches or a backwashing filter | Clack WS1 |
 | Want to rebuild the valve yourself with the fewest parts | Clack WS1 |

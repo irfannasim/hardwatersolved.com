@@ -156,7 +156,7 @@ The pattern holds at almost any usage. Treating the few litres a day that people
 - **Most softened homes:** RO at the kitchen tap. Start with the APEC ROES-50 on cost, or the Waterdrop G3P600 for flow and the TDS readout.
 - **Plain RO water goes undrunk:** the Home Master TMAFC, accepting the lack of a system listing.
 - **Low sodium wanted at every tap,** and nobody limiting potassium: potassium chloride, with the running cost above.
-- **New build, city water, no other treatment:** a hard line fitted at rough-in is the cheapest option of all.
+- **New build, city water, no other treatment:** a hard line fitted at rough-in is the simplest option of all.
 
 ## Who Should Buy None of These
 

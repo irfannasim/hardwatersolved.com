@@ -69,7 +69,7 @@ The practical rule in [Penn State Extension's guidance on iron and manganese in 
 
 **Tannins** are organic matter leached from decaying vegetation, common in shallow wells and surface-influenced supplies. The water looks yellow to tea-brown and, critically, it does not clear on standing and nothing settles out. Tannins get mistaken for iron, iron gets mistaken for hardness, and two wrong purchases follow one after the other. Tannins need an anion exchange resin — a different resin in a different vessel.
 
-**Silica** is dissolved silicon dioxide. It leaves a white haze that looks exactly like limescale and resists acid completely. If a vinegar soak dissolves the deposit it was calcium; if the deposit barely changes, you are looking at silica and ion exchange will not touch it. That is the fastest and cheapest test on this page — [the vinegar test on faucet spotting](/blog/white-spots-on-faucets/) takes ten minutes and costs nothing.
+**Silica** is dissolved silicon dioxide. It leaves a white haze that looks exactly like limescale and resists acid completely. If a vinegar soak dissolves the deposit it was calcium; if the deposit barely changes, you are looking at silica and ion exchange will not touch it. That is the fastest and simplest test on this page — [the vinegar test on faucet spotting](/blog/white-spots-on-faucets/) takes ten minutes and costs nothing.
 
 ![Laboratory technician analysing water samples in test tubes and beakers](https://images.pexels.com/photos/8531359/pexels-photo-8531359.jpeg)
 

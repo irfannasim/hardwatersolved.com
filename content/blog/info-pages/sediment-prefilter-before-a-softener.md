@@ -2,7 +2,7 @@
 title: "When to Replace a Sediment Prefilter Before a Softener"
 seoTitle: "Sediment Filter Before Water Softener: 3 Smart Change Rules"
 seoDescription: "A clogged sediment filter before a water softener starves backwash and causes channeling. Change it on pressure drop, not the calendar. Here's how."
-excerpt: "The sediment cartridge in front of a softener is the cheapest part of the whole system, and it's the one most likely to be swapped on a guess. Change it too late and the softener's backwash runs short of water, so the bed slowly channels. Pick the wrong micron rating and you either clog it in a fortnight or let silt straight through to the resin. Two pressure gauges and a notebook replace the guessing."
+excerpt: "The sediment cartridge in front of a softener is the simplest part of the whole system, and it's the one most likely to be swapped on a guess. Change it too late and the softener's backwash runs short of water, so the bed slowly channels. Pick the wrong micron rating and you either clog it in a fortnight or let silt straight through to the resin. Two pressure gauges and a notebook replace the guessing."
 date: "2026-09-23"
 updatedDate: "2026-09-25"
 author: "Irfan Nasim"

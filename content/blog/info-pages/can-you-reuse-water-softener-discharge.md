@@ -109,7 +109,7 @@ It helps to put the volume in proportion before building anything to capture it.
 
 A household of four using 240 gallons a day indoors uses about 87,600 gallons a year. A weekly regeneration schedule is about 3 percent of that. One summer week of watering a 2,000 square foot lawn with an inch of water uses about 1,250 gallons, roughly half a year of efficient regenerations.
 
-Two conclusions follow. For an efficient softener, the water at stake is modest, and a capture system for toilet flushing would save a few thousand gallons a year at best. For an inefficient timer unit, the waste is several times larger, and the cheapest fix is not reuse. It is regenerating less often. Moving from nightly to demand-initiated regeneration saves more water than any reuse scheme could capture, and it cuts the salt at the same time.
+Two conclusions follow. For an efficient softener, the water at stake is modest, and a capture system for toilet flushing would save a few thousand gallons a year at best. For an inefficient timer unit, the waste is several times larger, and the simplest fix is not reuse. It is regenerating less often. Moving from nightly to demand-initiated regeneration saves more water than any reuse scheme could capture, and it cuts the salt at the same time.
 
 EPA WaterSense puts typical regeneration at 20 to 70 gallons per cycle, and up to 200 gallons for some larger systems, so check your own valve's program before assuming 50.
 

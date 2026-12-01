@@ -14,14 +14,14 @@ faqs:
   - question: "What is the best replacement valve for a water softener?"
     answer: "For tanks from 8 to 12 inches across, a metered Fleck 5600SXT head is the best value and the easiest to find parts for. For 13 to 16 inch tanks or higher flows, the Fleck 5800SXT is the better fit, because Pentair rates it for backwash on tanks up to 16 inches. The Clack WS1 is a strong alternative but is not sold as a standalone head on Amazon."
   - question: "How much does it cost to replace a water softener control valve?"
-    answer: "You pay for the head itself, plus a Fleck bypass if the old one does not fit, a drain line flow control if the head ships without one, and labour if a plumber fits it. A metered Fleck 5600SXT head on its own costs well under a complete new 48,000-grain Fleck 5600SXT softener from the same seller. Prices change often, so check the current price of the head and any parts before ordering."
+    answer: "You pay for the head itself, plus a Fleck bypass if the old one does not fit, a drain line flow control if the head ships without one, and labour if a plumber fits it. Replacing only the head keeps the tanks, resin and brine tank you already have. Check the current price of the head and any parts before ordering."
   - question: "Is it worth replacing the valve or the whole water softener?"
     answer: "Replace only the valve when the tank is sound and the resin still works, and the old valve is cracked, its board is obsolete or parts are unavailable. If the resin is also worn out, a new valve plus a rebed approaches the price of a new softener. Try a seal and spacer kit first if the old valve simply leaks internally."
   - question: "Do I need to reprogram a new softener valve?"
     answer: "Yes. A replacement head arrives with factory settings. Set the time, your hardness in grains per gallon, the system capacity for your resin volume at the salt dose you intend to use, and the regeneration time. Use the capacity of the resin you have, not the grain number on the old softener's box."
 ---
 
-The **best water softener replacement valves** for most homes are metered Fleck heads: the **Fleck 5600SXT** for tanks from 8 to 12 inches across, and the **Fleck 5800SXT** for 13 to 16 inch tanks or higher flows. A metered 5600SXT head costs well under a complete new softener from the same seller. But a head only works on an old tank if six things around it fit, and most failed swaps go wrong on those, not on the valve itself.
+The **best water softener replacement valves** for most homes are metered Fleck heads: the **Fleck 5600SXT** for tanks from 8 to 12 inches across, and the **Fleck 5800SXT** for 13 to 16 inch tanks or higher flows. Replacing only the head keeps the tanks, resin and plumbing you already have. But a head only works on an old tank if six things around it fit, and most failed swaps go wrong on those, not on the valve itself.
 
 So check the fit before you order. The quick picks below match a head to your tank size, and the checklist that follows confirms the fit.
 

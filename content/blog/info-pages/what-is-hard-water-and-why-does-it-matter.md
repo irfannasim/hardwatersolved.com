@@ -39,7 +39,7 @@ Two details matter later, when you start comparing test results. First, hardness
 You can usually spot the effects before you ever test for the cause. These are the five that send most people looking for answers, roughly in the order they get noticed:
 
 1. **White, chalky crust on faucet aerators and showerheads.** The most reliable visual sign, because it forms where water evaporates repeatedly in the same spot. If it comes back within weeks of cleaning, hardness is high. [White spots on faucets have a few possible causes](/blog/white-spots-on-faucets/), though, and only one of them responds to softening.
-2. **Soap that won't lather.** Calcium and magnesium bind to soap and form an insoluble curd before it can foam, so you use more shampoo, more detergent, more dish soap for the same result. [This is the single cheapest way to gauge your hardness at home](/blog/soap-wont-lather-in-hard-water/).
+2. **Soap that won't lather.** Calcium and magnesium bind to soap and form an insoluble curd before it can foam, so you use more shampoo, more detergent, more dish soap for the same result. [This is the single simplest way to gauge your hardness at home](/blog/soap-wont-lather-in-hard-water/).
 3. **Cloudy film on glassware.** Dishes come out of the dishwasher technically clean but hazy. Worth checking carefully — mineral film wipes off with vinegar, while permanent etching does not.
 4. **A bathtub ring that returns faster than it should.** That grey ring is soap scum, not dirt: the same calcium-soap reaction, deposited on the tub wall.
 5. **Water heater noise and rising energy use.** Popping or rumbling means the burner is heating through a layer of settled scale. This one costs you money quietly, long before anything visibly fails.

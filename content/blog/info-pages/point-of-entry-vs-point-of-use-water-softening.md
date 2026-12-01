@@ -120,7 +120,7 @@ Two things to be wary of. Shower filters sold as "softening" usually contain car
 ## Four Scope Mistakes That Cost Money
 
 1. **Buying a point-of-use product to fix a whole-house symptom.** A pitcher, faucet filter or shower filter will not change the scale in the water heater or the spots on the shower glass. If the problem shows up at more than one outlet, it is a point-of-entry problem.
-2. **Putting the tie-in downstream of the heater, or leaving the heater on a hard branch.** Hot water is where hardness does most of its damage, so a softener that misses the heater protects the cheapest part of the house.
+2. **Putting the tie-in downstream of the heater, or leaving the heater on a hard branch.** Hot water is where hardness does most of its damage, so a softener that misses the heater protects the parts of the house that cost least to replace.
 3. **Sizing the softener for the whole flow when irrigation is bypassed,** or leaving irrigation on the softened side. Either way, salt and capacity go to the lawn.
 4. **Feeding a reverse osmosis unit hard water to "keep the minerals" on the drinking side.** RO removes most of the minerals anyway, and hardness shortens membrane life. Feed it softened water and let the membrane deal with the sodium.
 ## What Each Approach Cannot Do

@@ -19,8 +19,8 @@ faqs:
     answer: "Hardness itself is not a health concern at household levels, and boiling does not make hard water unsafe. The white flakes in a kettle are calcium carbonate. Boiling does concentrate everything dissolved in the water slightly as some evaporates, so it is not a way to reduce any other contaminant, and it does not remove nitrate, lead or dissolved salts."
   - question: "Does a water heater soften water?"
     answer: "No, though it can look that way. Water from the hot tap sometimes tests a few grains softer than the cold tap because part of the temporary hardness has come out as scale inside the tank or heat exchanger. The hardness has not left the house. It is sitting on the element, the tank bottom or the exchanger walls."
-  - question: "What is the cheapest way to soften hard water?"
-    answer: "For one use, the cheapest option is targeted: vinegar to descale a kettle, a detergent booster or washing soda in the laundry, or distilled water in an iron or humidifier. For drinking water, a reverse osmosis unit at one tap removes hardness along with other dissolved solids. For the whole house, including the water heater, pipes and showers, only an ion exchange softener actually removes the hardness."
+  - question: "How can I soften hard water on a budget?"
+    answer: "For one use, the budget option is targeted: vinegar to descale a kettle, a detergent booster or washing soda in the laundry, or distilled water in an iron or humidifier. For drinking water, a reverse osmosis unit at one tap removes hardness along with other dissolved solids. For the whole house, including the water heater, pipes and showers, only an ion exchange softener actually removes the hardness."
 ---
 
 Does boiling water remove hardness? Partly. Boiling turns some of the temporary (bicarbonate) hardness into calcium carbonate scale, so the water can test a little softer once the sediment settles. It does nothing to permanent hardness. Pitcher filters remove little or none, and a water heater only moves the hardness onto its own element.

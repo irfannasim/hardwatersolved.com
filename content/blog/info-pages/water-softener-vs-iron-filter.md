@@ -98,7 +98,7 @@ These installed price ranges come from [HomeGuide's well water filtration cost g
 
 **Path C is not simply twice the cost of path A.** Once an iron filter sits in front of the softener, the softener is sized on hardness alone. In the worked example in [how iron changes water softener sizing](/blog/how-iron-changes-water-softener-sizing/), a 15 gpg well with 4 ppm of iron would push a 1 cu ft softener to about 888 lb of salt a year. With the iron removed first, the same softener needs about 430 lb. The salt saved each year offsets part of the filter's running costs.
 
-**Path A is cheapest only while the iron stays within its limits.** A softener carrying iron above its rating fails gradually and expensively. Capacity falls, iron comes through after regeneration, and the resin wears out long before the valve does. When that happens, the savings from skipping the filter go on resin, cleaner and service calls.
+**Path A costs least only while the iron stays within its limits.** A softener carrying iron above its rating fails gradually and expensively. Capacity falls, iron comes through after regeneration, and the resin wears out long before the valve does. When that happens, the savings from skipping the filter go on resin, cleaner and service calls.
 
 HomeGuide also gives a range for a typical multi-stage well setup: $3,000 to $7,000 installed for a sediment filter, iron removal, a softener and an under-sink RO unit. That is a useful ceiling check if an installer's quote for path C comes in far above it.
 

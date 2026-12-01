@@ -2,7 +2,7 @@
 title: "Water Softener Planning During a Remodel"
 seoTitle: "Adding a Water Softener During Remodel: 6-Phase Smart Plan"
 seoDescription: "Adding a water softener during remodel work costs least while walls are open. Plan the loop, drain and outlet early, and protect the existing unit's resin."
-excerpt: "A remodel is the cheapest moment to add, move or protect a water softener, because the walls and floors are already open. This page gives a phase-by-phase timeline of what to decide and install from design to final fixtures, and the shutdown procedure that keeps construction debris, solder and pressure surges out of an existing softener's resin bed."
+excerpt: "A remodel is the easiest moment to add, move or protect a water softener, because the walls and floors are already open. This page gives a phase-by-phase timeline of what to decide and install from design to final fixtures, and the shutdown procedure that keeps construction debris, solder and pressure surges out of an existing softener's resin bed."
 date: "2026-09-26"
 author: "Irfan Nasim"
 category: "Cost and Ownership"
@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/5691495/pexels-photo-5691495.jp
 ogImageAlt: "Kitchen mid-remodel with white walls, new supply and drain pipes stubbed out at floor level and electrical cable coiled on the wood floor"
 faqs:
   - question: "When should I add a water softener during a remodel?"
-    answer: "Decide at the design stage and install the plumbing at rough-in, while walls and floors are open. That is when the softener loop, the drain line with its air gap and an electrical outlet are cheapest to add. The softener itself can be connected after the dusty work is over."
+    answer: "Decide at the design stage and install the plumbing at rough-in, while walls and floors are open. That is when the softener loop, the drain line with its air gap and an electrical outlet are easiest to add. The softener itself can be connected after the dusty work is over."
   - question: "Should I bypass my water softener during construction?"
     answer: "Yes. Put it in bypass, or isolate it, before the water is shut off for the first time, and keep it bypassed until the new plumbing has been flushed. That keeps solder, pipe shavings, sealant and air out of the resin bed and the control valve."
   - question: "Can construction debris damage a water softener?"
@@ -56,7 +56,7 @@ Settle these on paper before anyone swings a hammer.
 
 ## Phase 4: What to Rough In While the Walls Are Open
 
-A whole house softener needs four things from the building. All four are cheapest at rough-in.
+A whole house softener needs four things from the building. All four are easiest to add at rough-in.
 
 1. **A softener loop with a bypass.** The main line comes to the softener location as an inlet and an outlet, with a bypass so the house has water when the softener is serviced. Where the plumbing is being run fresh, as in a basement finish or a gut renovation, the loop can be built in the way it would be in a new house. That approach is covered in [water softener planning for new construction](/blog/water-softener-loop-new-construction/).
 2. **A drain.** Regeneration discharges to a drain through an air gap: a standpipe, laundry box or floor drain. Plan the run so it does not need to climb far overhead. Hellenbrand notes that overhead drains should be avoided where possible to prevent back pressure on the brine injector.

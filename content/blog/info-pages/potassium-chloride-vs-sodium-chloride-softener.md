@@ -128,7 +128,7 @@ A softener running on potassium chloride works like a salt substitute in every g
 
 ## What Neither Regenerant Can Do
 
-- **Make softening cheaper by switching products.** The cheapest regenerant is the one you use less of. Settings matter far more than chemistry.
+- **Make softening cheaper by switching products.** The most economical regenerant is the one you use less of. Settings matter far more than chemistry.
 - **Remove anything but hardness,** plus modest amounts of dissolved iron. Neither affects lead, arsenic, nitrate or bacteria.
 - **Cut the chloride in your discharge.** Only using less regenerant does that.
 - **Replace medical advice.** Whether the sodium or the potassium matters for a particular person is a question for their doctor, not for the brine tank.

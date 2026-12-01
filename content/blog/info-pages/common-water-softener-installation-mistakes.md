@@ -113,7 +113,7 @@ Water-Right warns that heat from soldering can damage these parts. It says solde
 
 **Symptom later:** O-rings that swell, soften or crack, then leak at the bypass. It often looks like a failed bypass when it is really a damaged seal.
 
-Budget online units make this mistake more likely, because the adapters you solder are often ones you bought separately. [The Aquasure Harmony box-contents audit](/blog/aquasure-harmony-review/) lists which fittings ship with one of the cheapest two-tank softeners and which you still have to buy before the water goes off.
+Budget online units make this mistake more likely, because the adapters you solder are often ones you bought separately. [The Aquasure Harmony box-contents audit](/blog/aquasure-harmony-review/) lists which fittings ship with a budget two-tank softener and which you still have to buy before the water goes off.
 
 ## Electrical Mistake
 

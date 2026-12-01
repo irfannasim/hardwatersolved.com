@@ -26,7 +26,7 @@ faqs:
 
 A **water softener salt bridge** is a hardened crust of salt spanning the brine tank with an empty void beneath it. The tank looks comfortably full, but the water underneath never touches the salt, so no brine is made and the resin is never recharged.
 
-It is the cheapest fault in the whole system to fix — and one of the most common, because the symptom that would normally give it away, a falling salt level, is the exact thing a bridge hides.
+It is the simplest fault in the whole system to fix — and one of the most common, because the symptom that would normally give it away, a falling salt level, is the exact thing a bridge hides.
 
 ## Why a Water Softener Salt Bridge Fools Everyone
 

@@ -139,7 +139,7 @@ On most residential softeners the bypass is a separate plastic assembly that cli
 
 ## The Annual Exercise Routine
 
-The cheapest way to avoid both the leak and the bleed is to stop the O-rings taking a set. Clack uses self-lubricating EPDM seals in its bypass specifically "to help prevent valve seizing after long periods of non-use" — a sign that long periods without movement are exactly the condition manufacturers design against.
+The simplest way to avoid both the leak and the bleed is to stop the O-rings taking a set. Clack uses self-lubricating EPDM seals in its bypass specifically "to help prevent valve seizing after long periods of non-use" — a sign that long periods without movement are exactly the condition manufacturers design against.
 
 **Once a year, pick a day when nobody needs water for ten minutes:**
 

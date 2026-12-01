@@ -160,4 +160,4 @@ A second back-to-back cycle recharges more of a bed that was completely exhauste
 - **Whether the timing is right.** A valve that regenerates perfectly on demand can still be scheduled at the wrong hour or not at all. That is a clock or programming issue.
 - **Small bypass leaks.** A few grains of bleed-through will not show during the cycle; they show in a careful hardness test afterwards.
 
-Used this way, a manual regeneration is not a reset button. It is the cheapest diagnostic instrument a softener owner has: four observations, a dowel, a glass of water and a test kit, and in most cases you will know which part of the system to look at next.
+Used this way, a manual regeneration is not a reset button. It is the simplest diagnostic instrument a softener owner has: four observations, a dowel, a glass of water and a test kit, and in most cases you will know which part of the system to look at next.

@@ -2,7 +2,7 @@
 title: "Water Softener Salt Types Compared"
 seoTitle: "Water Softener Salt Types: 5 Compared, Best to Worst"
 seoDescription: "Water softener salt types compared: evaporated pellets, solar crystals, rock, block and potassium. Purity beats shape, and the cleaning bill proves it."
-excerpt: "Pellets, crystals, rock, block, potassium: the bags look like a choice of shape, but the real difference is what does not dissolve. Sodium chloride softens resin the same way whatever it looks like. The insoluble grit that comes with it is what ends up on the tank floor, in the brine well and in the injector. Count the cleanouts along with the bags and the cheapest salt stops being the cheapest."
+excerpt: "Pellets, crystals, rock, block, potassium: the bags look like a choice of shape, but the real difference is what does not dissolve. Sodium chloride softens resin the same way whatever it looks like. The insoluble grit that comes with it is what ends up on the tank floor, in the brine well and in the injector. Count the cleanouts along with the bags and the budget salt stops being the budget choice."
 date: "2026-09-26"
 author: "Irfan Nasim"
 category: "Installation and Setup"
@@ -23,7 +23,7 @@ faqs:
     answer: "Only if your water has dissolved iron. The additive, often citric acid, helps keep iron from building up on the resin during each regeneration. On iron-free water it does nothing useful and costs more. At higher iron levels, a separate resin cleaner or iron pretreatment does more than any salt additive."
 ---
 
-The main **water softener salt types** are evaporated pellets, solar crystals, rock salt, block salt and potassium chloride, plus pellets with an iron additive. For most homes, evaporated pellets are the best choice. Solar crystals are a close, cheaper second. Rock salt is cheapest per bag but leaves the most insoluble residue, which means more brine tank cleanouts.
+The main **water softener salt types** are evaporated pellets, solar crystals, rock salt, block salt and potassium chloride, plus pellets with an iron additive. For most homes, evaporated pellets are the best choice. Solar crystals are a close, cheaper second. Rock salt is the budget option per bag but leaves the most insoluble residue, which means more brine tank cleanouts.
 
 The shape of the salt matters much less than its purity. Here is why, and what each grade actually costs once cleaning is counted.
 
@@ -75,7 +75,7 @@ Seawater or salt-lake brine is let into shallow ponds and left for sun and wind 
 
 ## Rock Salt
 
-Mined salt, crushed and screened but not dissolved and re-crystallised. That makes it the cheapest per bag and the least pure.
+Mined salt, crushed and screened but not dissolved and re-crystallised. That makes it the budget option per bag and the least pure.
 
 **The manufacturers are fairly consistent here.** WaterBoss does not recommend it, because of the injector. Morton's softener manual lists "rock salt, high in impurities" among the salts not recommended. The [Water-Right owner's manual](https://www.water-right.com/wp-content/uploads/2023/08/Water-Right-IM-IMP-Softener-Manual.pdf) says that if pellet or rock salt is used in its dry-salt-storage tanks, the brine tank should be cleaned every six months.
 
@@ -116,7 +116,7 @@ Salt aisles compare price per bag. The fairer comparison is price per year inclu
 | Rock salt | $75 | 2 (Water-Right's six-month interval) | $80 | **$155** |
 | Potassium chloride | $414 | 0.5 | $20 | **$434** |
 
-![Bar chart of water softener salt types by cost a year including brine tank cleaning: evaporated pellets 116 dollars, solar crystals 124, rock salt 155, potassium chloride 434](/diagrams/water-softener-salt-types-annual-cost-with-tank-cleaning.svg "The cheapest bag becomes the dearest salt once the cleanouts are counted")
+![Bar chart of water softener salt types by cost a year including brine tank cleaning: evaporated pellets 116 dollars, solar crystals 124, rock salt 155, potassium chloride 434](/diagrams/water-softener-salt-types-annual-cost-with-tank-cleaning.svg "The budget bag becomes the dearest salt once the cleanouts are counted")
 
 Rock salt saves about $21 a year on the bags and costs $60 more in cleaning. That is before any service call to clear a blocked injector.
 
@@ -138,7 +138,7 @@ Rock salt saves about $21 a year on the bags and costs $60 more in cleaning. Tha
 
 The front of the bag is marketing. The useful information is elsewhere:
 
-- **The grade.** Look for "evaporated," "solar" or "rock." A bag that does not say is usually the cheapest grade.
+- **The grade.** Look for "evaporated," "solar" or "rock." A bag that does not say is usually the budget grade.
 - **The safety data sheet.** Producers publish one for each product, and it lists composition by percentage. That is how you know a pellet is 99.6 percent sodium chloride, or what an "iron fighting" additive actually is.
 - **Additives.** Iron-removal and "protect" additives are listed on the bag or the data sheet. If your water has no iron, you are paying for nothing.
 - **What it is not.** Ice melt, road salt, table salt and water softener salt can sit in the same aisle. Only buy a bag that says it is for water softeners.

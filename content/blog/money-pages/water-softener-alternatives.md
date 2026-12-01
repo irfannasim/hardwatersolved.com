@@ -87,7 +87,7 @@ NuvoH2O doses citric acid, which binds calcium and lowers pH toward neutral. Its
 
 [Check price on Amazon](https://www.amazon.com/dp/B01LQYM5X8)
 
-A polyphosphate cartridge slowly dissolves into the water and holds hardness minerals in solution so they are less likely to form scale. It is the cheapest way to protect one appliance, such as a washing machine or a single water heater, and the cheapest whole-house option here to buy. The evidence is the thinnest of the tank-or-cartridge options: Express Water's page describes what it does but cites no test. Its own page also notes it will not reduce total dissolved solids.
+A polyphosphate cartridge slowly dissolves into the water and holds hardness minerals in solution so they are less likely to form scale. It is a budget way to protect one appliance, such as a washing machine or a single water heater, and the budget whole-house option here. The evidence is the thinnest of the tank-or-cartridge options: Express Water's page describes what it does but cites no test. Its own page also notes it will not reduce total dissolved solids.
 
 **Do not combine it with TAC.** Watts says not to apply any other antiscalant before or after its media, and caps total phosphates at 3.0 ppm.
 
@@ -117,7 +117,7 @@ Shower filters sell hard on "hard water", but the common media (carbon, KDF, vit
 
 ### 7. Magnet clamp: no reliable fix
 
-Permanent-magnet clamps are the cheapest "alternative" and the least supported. The University of Nebraska-Lincoln's extension guide to [salt-free water softener alternatives](https://water.unl.edu/article/drinking-water-wells/salt-free-water-softener-alternatives) says "there is no scientific consensus as to the effectiveness of magnetic water treatment". It adds that standardised test procedures for these devices have not been developed. Skip it.
+Permanent-magnet clamps are the budget "alternative" and the least supported. The University of Nebraska-Lincoln's extension guide to [salt-free water softener alternatives](https://water.unl.edu/article/drinking-water-wells/salt-free-water-softener-alternatives) says "there is no scientific consensus as to the effectiveness of magnetic water treatment". It adds that standardised test procedures for these devices have not been developed. Skip it.
 
 ## Which One for Your Home
 
@@ -148,7 +148,7 @@ The box price is the smaller part of the bill for most of these. For a family of
 
 *Illustrative. Multiply the replacements by current part prices, and add the purchase price, to compare your own five-year totals. Installation is not included.*
 
-The cheapest line is the Eddy, and it is also the one with the weakest evidence. The NuvoH2O costs the most over five years because its cartridge is a consumable that dissolves as it works. The Watts sits between them on price and at the top on evidence, which is why it is the default pick for heater scale. And the RO unit's running cost is for a few gallons a day at one tap, not for the house.
+The budget line is the Eddy, and it is also the one with the weakest evidence. The NuvoH2O costs the most over five years because its cartridge is a consumable that dissolves as it works. The Watts sits between them on price and at the top on evidence, which is why it is the default pick for heater scale. And the RO unit's running cost is for a few gallons a day at one tap, not for the house.
 
 ## Why No Alternative Fixes Spotting or Soap Scum
 

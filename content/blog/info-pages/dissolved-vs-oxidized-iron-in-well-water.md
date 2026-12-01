@@ -140,4 +140,4 @@ If your glass does either of these things, go no further with the ferrous and fe
 - **Any oxidized iron, or a mix.** Filtration comes first. The order of stages and the backwash conflicts are in [should an iron filter go before a water softener](/blog/iron-filter-before-water-softener/), and [choosing an iron filter for your iron level and pH](/blog/best-iron-filters-for-well-water/) sorts the media by test result.
 - **Choosing between them, or deciding you need both.** The decision matrix and costs are in [water softener vs iron filter](/blog/water-softener-vs-iron-filter/).
 
-Photograph the glass before you phone anyone for a quote. It is the cheapest test in water treatment, and it narrows the choice of equipment more than any other single test.
+Photograph the glass before you phone anyone for a quote. It is the simplest test in water treatment, and it narrows the choice of equipment more than any other single test.

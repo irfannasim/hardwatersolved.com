@@ -63,7 +63,7 @@ The thresholds are rounded down on purpose. A repaired old softener still has ot
 
 The mineral tank is a fibreglass-wrapped pressure vessel. On clean water it often outlasts two control valves. If the tank is dry, straight and firm, a failed valve is a valve problem, not a softener problem.
 
-Start with the cheapest fix. Worn seals, spacers and pistons cause most valve faults, and a rebuild kit costs far less than a new head. If the valve body is cracked, the board is obsolete, or parts are unavailable, a whole new valve head goes onto the old tank. Choose a metered, demand-initiated valve if the old one was a timer, and [confirm the tank thread and riser fit before choosing a replacement valve head](/blog/best-water-softener-replacement-valves/). That repair also fixes the efficiency problem described below.
+Start with the simplest fix. Worn seals, spacers and pistons cause most valve faults, and a rebuild kit costs far less than a new head. If the valve body is cracked, the board is obsolete, or parts are unavailable, a whole new valve head goes onto the old tank. Choose a metered, demand-initiated valve if the old one was a timer, and [confirm the tank thread and riser fit before choosing a replacement valve head](/blog/best-water-softener-replacement-valves/). That repair also fixes the efficiency problem described below.
 
 ### Failed tank: replace
 
@@ -75,7 +75,7 @@ Resin wears out, especially on chlorinated city water. On a young softener with 
 
 ### Brine tank, float or safety valve: repair
 
-These are the cheapest parts of a softener and the easiest to replace. A cracked brine tank is not a reason to replace the whole system. Only on a unit past fifteen years does it become borderline, and then mainly because something else is likely to fail soon.
+These are the easiest parts of a softener to replace. A cracked brine tank is not a reason to replace the whole system. Only on a unit past fifteen years does it become borderline, and then mainly because something else is likely to fail soon.
 
 ## The Efficiency Argument: When a Working Softener Costs Too Much to Run
 

@@ -23,7 +23,7 @@ faqs:
 
 The **best replacement water softener resin** is the grade your water calls for, bought in the volume your tank already holds. For most homes on chlorinated city water that means a 10 percent crosslink resin, such as ResinTech CG10 or AFWFilters' 1.5 cubic foot 10 percent refill kit. Clean, chlorine-free wells do just as well on standard 8 percent resin. Wells with dissolved iron suit fine mesh. On chloramine, no resin grade is enough without carbon in front of it.
 
-The usual mistakes are buying by grain rating instead of cubic feet, and buying the cheapest grade for water that will wear it out in a few years. This page fixes both.
+The usual mistakes are buying by grain rating instead of cubic feet, and buying a budget grade for water that will wear it out in a few years. This page fixes both.
 
 ## How We Chose
 

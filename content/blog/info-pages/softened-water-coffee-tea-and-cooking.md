@@ -85,7 +85,7 @@ What does not work is running fully softened water through the machine and accep
 
 **A bypassed kitchen tap** is the most common starting point, especially if the house already has one for drinking. The trade-offs of a hard kitchen tap, including scale in the kettle, are in [should a kitchen tap bypass the softener](/blog/should-a-kitchen-tap-bypass-the-softener/).
 
-**Blending at the softener** is the cheapest whole-house answer, but it gives up some scale protection everywhere, not just at the coffee maker. [Can household water be too soft](/blog/can-water-be-too-soft/) explains what a blending valve buys and what it costs, and why they usually end up set wrong.
+**Blending at the softener** is the simplest whole-house answer, but it gives up some scale protection everywhere, not just at the coffee maker. [Can household water be too soft](/blog/can-water-be-too-soft/) explains what a blending valve buys and what it costs, and why they usually end up set wrong.
 
 **Reverse osmosis with remineralisation** is where dedicated home baristas end up. RO water on its own fails the SCA-102 hardness range just as softened water does, so the mineral step is not optional.
 

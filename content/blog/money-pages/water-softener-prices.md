@@ -67,7 +67,7 @@ It is not an argument for buying the biggest. An oversized bed on a household th
 
 ### Cabinet softeners
 
-Online, cabinets run about $500 to $750 for the equipment. A cabinet puts the resin tank inside the salt bin. It is the cheapest way into a whole-house softener and the easiest to fit in a closet, but salt storage is small and most use proprietary valves.
+Online, cabinets run about $500 to $750 for the equipment. A cabinet puts the resin tank inside the salt bin. It is the budget way into a whole-house softener and the easiest to fit in a closet, but salt storage is small and most use proprietary valves.
 
 **GE GXSH35W Smart, 35,000 grain.** One cubic foot of resin, Wi-Fi alerts, NSF/ANSI 44 certified by IAPMO R&T per its manual. On price per usable grain it lands close to a 32,000-grain two-tank unit.
 
@@ -171,7 +171,7 @@ The third is running cost: salt, regeneration water, electricity, upkeep and an 
 4. **Get the dealer price in writing, as a cash price.** A monthly payment is not a price. Ask for the model number, resin volume, salt setting and warranty terms on the same page.
 5. **Date the price.** Online softener prices move with sales. A screenshot with the date is the only price you can hold a seller to.
 
-## When the Cheapest Price Is the Wrong Buy
+## When the Budget Option Is the Wrong Buy
 
 - **City water with chlorine or chloramine.** Pay the $10 to $25 extra for 10% crosslink resin. Standard resin degrades faster, and replacing it costs far more than the upgrade.
 - **Well water with iron above the softener's rating, sulfur smell or low pH.** Treat those first. A cheap softener fouled by iron is not cheap.

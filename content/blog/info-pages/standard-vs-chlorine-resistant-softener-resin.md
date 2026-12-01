@@ -95,7 +95,7 @@ If the 10 percent grade only lasts one and a half times as long, the break-even 
 
 ## Where Carbon Pretreatment Beats Upgraded Resin
 
-![Line chart of yearly cost against chlorine residual for 8 percent resin, 10 percent resin and a carbon filter protecting 8 percent resin, with crossover points marked](/diagrams/chlorine-resistant-resin-annual-cost-by-chlorine-residual.svg "10% resin is cheapest across most city water. Above about 3 mg/L, carbon wins.")
+![Line chart of yearly cost against chlorine residual for 8 percent resin, 10 percent resin and a carbon filter protecting 8 percent resin, with crossover points marked](/diagrams/chlorine-resistant-resin-annual-cost-by-chlorine-residual.svg "10% resin is the most economical choice across most city water. Above about 3 mg/L, carbon wins.")
 
 Upgraded resin slows chlorine damage. **A carbon filter ahead of the softener stops it**, by removing the chlorine before it reaches the bed. The resin then lives as if it were on chlorine-free water. The question is whether that protection costs less per year than the re-beds it saves.
 
@@ -105,7 +105,7 @@ Against that flat line:
 
 - **Carbon beats unprotected 8 percent resin above about 2.2 mg/L.**
 - **Carbon beats unprotected 10 percent resin above about 3 mg/L.**
-- Between about 0.2 and 3 mg/L, **10 percent resin with no carbon is the cheapest way to keep a bed working.**
+- Between about 0.2 and 3 mg/L, **10 percent resin with no carbon is the most economical way to keep a bed working.**
 
 **The sums move with your assumptions.** Try these variations:
 

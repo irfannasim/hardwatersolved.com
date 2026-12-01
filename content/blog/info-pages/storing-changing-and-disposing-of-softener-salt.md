@@ -93,7 +93,7 @@ There are good reasons to switch: pellets that keep mushing in your tank, a move
 
 **1. Run the old salt down.** Stop buying the old grade and let the level fall until only a few inches remain above the water. At normal use that takes a few weeks. Keep checking that the water stays soft while the level is low.
 
-**2. Check the floor while it is nearly empty.** Push a broom handle to the bottom. If it stops in soft grey paste more than an inch deep, this is the cheapest moment you will ever have to clean the tank. There is almost no salt to scoop out. The full procedure is in [how to clean a water softener brine tank](/blog/how-to-clean-a-water-softener-brine-tank/).
+**2. Check the floor while it is nearly empty.** Push a broom handle to the bottom. If it stops in soft grey paste more than an inch deep, this is the easiest moment you will ever have to clean the tank. There is almost no salt to scoop out. The full procedure is in [how to clean a water softener brine tank](/blog/how-to-clean-a-water-softener-brine-tank/).
 
 **3. Add the new type on top of the last few inches.** A few inches of the old grade at the bottom will be used up in the next regenerations. What you are avoiding is a thick band of it under the new salt. Fill to no more than two thirds.
 

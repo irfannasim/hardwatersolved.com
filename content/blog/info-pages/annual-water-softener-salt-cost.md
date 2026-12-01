@@ -109,13 +109,13 @@ Using the family of four at the 10 lb dose, 546 lb a year, and **illustrative** 
 | Dealer delivery, carried in and poured | $15 per 40 lb | 37.5¢ | about $205 |
 | Potassium chloride, 40 lb bag | $30 per 40 lb | 75¢ | about $459 (612 lb needed) |
 
-**The gap is wider than the gap between salt grades.** Pellets and crystals usually differ by a dollar or so a bag. The spread between the cheapest per-pound route and delivered salt here is almost three times. None of these prices come from a survey. They show the arithmetic, so write in what your stores and dealer actually charge.
+**The gap is wider than the gap between salt grades.** Pellets and crystals usually differ by a dollar or so a bag. The spread between the budget per-pound route and delivered salt here is almost three times. None of these prices come from a survey. They show the arithmetic, so write in what your stores and dealer actually charge.
 
 **When delivery is still worth it.** If lifting 40 lb bags down basement stairs is not safe for you, delivery is buying labor, not salt. Just price it as labor, and ask for it per pound.
 
 **When bulk is not worth it.** A pallet of salt stored in a damp garage cakes into blocks. Lumpy salt poured into a brine tank is one of the starting points for a salt bridge. Buy only as much as you can keep dry and sealed.
 
-**What about rock salt?** It is the cheapest per bag, but it carries the most insoluble grit, which means more brine tank cleanouts. Once the cleaning is counted, it usually costs more a year than pellets.
+**What about rock salt?** It is the budget option per bag, but it carries the most insoluble grit, which means more brine tank cleanouts. Once the cleaning is counted, it usually costs more a year than pellets.
 
 ## Potassium Chloride: Rerun the Numbers, Don't Scale Them
 

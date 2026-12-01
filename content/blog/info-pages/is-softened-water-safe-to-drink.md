@@ -131,4 +131,4 @@ Water that tastes clearly salty is a different matter. It usually means brine is
 1. **Find your raw hardness** in gpg, and the sodium figure on your water report if there is one.
 2. **Ask who drinks the water.** If it is healthy adults and older children only, you are done. Softened water is fine to drink.
 3. **If anyone falls into an exception**, read your row in the table, write down the numbers, and take them to the person's doctor or pediatrician.
-4. **If the answer is "keep the sodium off the drinking water"**, choose between a bypassed cold tap, an RO faucet and potassium chloride. For most houses with a baby or a low-sodium diet, the separate tap is the cheapest and clearest option.
+4. **If the answer is "keep the sodium off the drinking water"**, choose between a bypassed cold tap, an RO faucet and potassium chloride. For most houses with a baby or a low-sodium diet, the separate tap is the simplest and clearest option.

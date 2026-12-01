@@ -66,7 +66,7 @@ The plumbing-code method, which counts fixture units rather than timing fixtures
 
 ![Automatic lawn sprinkler watering a green lawn, an outdoor load that should be plumbed ahead of a large home's water softener](https://images.pexels.com/photos/32974053/pexels-photo-32974053.jpeg)
 
-Sprinkler zones and hose bibbs are the biggest single flows in most large properties, and the water does not need softening. If they are on the softened loop, a single irrigation zone can push the busiest moment past anything a residential bed carries, and it spends salt on the lawn. Plumbing them ahead of the softener is usually the cheapest flow upgrade available. If a bathroom was added after the softener went in, [resizing a softener after adding a bathroom](/blog/resizing-a-softener-after-adding-a-bathroom/) shows how to rerun the numbers.
+Sprinkler zones and hose bibbs are the biggest single flows in most large properties, and the water does not need softening. If they are on the softened loop, a single irrigation zone can push the busiest moment past anything a residential bed carries, and it spends salt on the lawn. Plumbing them ahead of the softener is usually the simplest flow upgrade available. If a bathroom was added after the softener went in, [resizing a softener after adding a bathroom](/blog/resizing-a-softener-after-adding-a-bathroom/) shows how to rerun the numbers.
 
 ## Step Two: Match the Busiest Moment to a Tank and Valve
 

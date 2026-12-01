@@ -111,7 +111,7 @@ A softener can run a full regeneration cycle â€” noises, drain flow, the works â
 
 **The check.** Fill the brine well to a level you can mark. Start a manual regeneration and advance the valve to the brine draw stage (the manual will name it; it is usually the second stage). Watch the level in the brine well. Within a few minutes it should visibly fall. If it does not move, the unit is not drawing.
 
-The usual causes, cheapest first:
+The usual causes, simplest first:
 
 - **A blocked injector or venturi.** A small nozzle that creates the suction. Salt fines, iron and grit block it. It unscrews, cleans in warm water with a soft brush, and goes back. This is a common fix and costs nothing but care with the small parts.
 - **Low incoming water pressure.** The injector needs pressure to generate suction. A well pump on a low cut-in setting, a partly closed inlet valve or a clogged whole-house sediment filter can starve it. Check pressure at a nearby tap.

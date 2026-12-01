@@ -129,7 +129,7 @@ The Amazon listing uses Aquasana's older EQ-1000 model name, so check that what 
 - **Flow:** 15 gpm with 1-inch ports
 - **Cartridge life:** up to 12 months or 250,000 gallons, per the listing
 
-**Why it is here.** It is the cheapest way to add a scale stage to a whole-house filter that also removes sediment and chlorine. The housings take standard-size cartridges, so they stay useful if you change media later.
+**Why it is here.** It is a budget way to add a scale stage to a whole-house filter that also removes sediment and chlorine. The housings take standard-size cartridges, so they stay useful if you change media later.
 
 **What polyphosphate is good at.** It works on cold-water fixtures, washing machines and pipes at moderate hardness. It is generally less dependable inside a water heater. Heat breaks polyphosphate down to orthophosphate, which does not hold calcium the same way, so tank heaters and tankless heat exchangers get less protection than the label suggests.
 

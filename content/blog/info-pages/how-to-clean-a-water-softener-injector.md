@@ -158,4 +158,4 @@ A cleaned injector that goes back in wrong fails the first time it is used. Thes
 - **Pressure below the valve's minimum.** No injector draws well on a weak supply.
 - **An upstream problem that keeps sending debris.** Iron and sediment will clog a clean injector again. Deal with the source.
 
-Cleaning a water softener injector is the cheapest repair on the whole system, and it fixes a large share of "not using salt" faults. Do it gently, put everything back exactly where it came from, and read the debris before you rinse it away.
+Cleaning a water softener injector is the simplest repair on the whole system, and it fixes a large share of "not using salt" faults. Do it gently, put everything back exactly where it came from, and read the debris before you rinse it away.

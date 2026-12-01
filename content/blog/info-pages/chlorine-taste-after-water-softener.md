@@ -175,4 +175,4 @@ Anyone selling a softener on the promise of "better tasting water" is selling yo
 7. **Consider higher cross-link resin** at the next resin change if your residual is high. It is insurance, not a replacement for carbon.
 8. **Set a replacement schedule for the carbon media** and keep to it regardless of taste. Media exhausts silently, and by the time you taste it the resin has been unprotected for months.
 
-The taste is the cheapest problem in this article to fix. The expensive one is the bed quietly losing capacity behind it, and that one does not announce itself until a hardness test comes back positive years earlier than it should have.
+The taste is the easiest problem in this article to fix. The expensive one is the bed quietly losing capacity behind it, and that one does not announce itself until a hardness test comes back positive years earlier than it should have.

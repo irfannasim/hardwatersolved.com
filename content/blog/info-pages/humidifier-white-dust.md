@@ -129,5 +129,5 @@ Separately and more definitely: keep the tank clean. Standing water plus mineral
 1. **Identify your humidifier type.** If it is evaporative or warm-mist, whatever is dusting your furniture is not coming from it and you are chasing the wrong source.
 2. **Run the on/off confirmation** — two days running, two days off, wiping clean at each changeover. Do this before spending anything.
 3. **Do not buy a softener for this.** It will not help. If you are considering one, decide on [whether your hardness level justifies it](/blog/what-hardness-level-is-too-hard/) for scale and appliances, which is a genuine case, and treat the humidifier as a separate problem.
-4. **Try distilled for one week.** It is the cheapest way to confirm the diagnosis before committing to RO or a new humidifier.
+4. **Try distilled for one week.** It is the simplest way to confirm the diagnosis before committing to RO or a new humidifier.
 5. **Descale the tank and plate fortnightly** with white vinegar regardless of which water you settle on. That part is not optional, and it matters more than the dust does.

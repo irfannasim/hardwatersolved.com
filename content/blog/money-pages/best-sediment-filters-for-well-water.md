@@ -132,7 +132,7 @@ It earns its place in two situations:
 | Backwashing Filter-Ag | Nothing routine | Valve backwashes on its schedule | no routine parts | Drain, outlet, backwash flow |
 | 5 µm cartridge | Shut off, open housing, swap | 1 to 6 months on a well | Two to twelve cartridges a year | Spare cartridges on hand |
 
-The trade-off is plain: the fine stage is the cheapest to buy and the most expensive to keep. Every coarse stage you put ahead of it cuts that cost.
+The trade-off is plain: the fine stage costs least to buy and most to keep. Every coarse stage you put ahead of it cuts that cost.
 
 ### A worked example: one cartridge, or a spin-down plus a cartridge
 
@@ -148,7 +148,7 @@ Take a well that sheds sand and a little fine silt, feeding a UV system that nee
 
 On these assumptions the spin-down cuts cartridge purchases from twelve a year to two, which is how it pays for itself and keeps saving after that. The bigger benefit is harder to price. A cartridge that is loading up fast drops pressure at the taps and at the UV between changes. A cartridge that only sees fine silt holds steady.
 
-The same logic applies ahead of a softener. Sand that reaches a control valve wears its seals and pistons, and a repair costs more than any filter on this page. A coarse screen is the cheapest protection a well system can have.
+The same logic applies ahead of a softener. Sand that reaches a control valve wears its seals and pistons, and a repair costs more than any filter on this page. A coarse screen is the simplest protection a well system can have.
 
 ## Which Sediment Filter for Your Well
 

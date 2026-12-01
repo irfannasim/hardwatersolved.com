@@ -121,7 +121,7 @@ A combo makes sense when you need both jobs and own neither. Separate units win 
 
 A combo arrives as two or three tanks, and the installer's job is to put them in the right order and make each one serviceable.
 
-1. **Sediment first, if there is one.** It protects everything downstream, and a cartridge housing is the cheapest stage to service.
+1. **Sediment first, if there is one.** It protects everything downstream, and a cartridge housing is the simplest stage to service.
 2. **Carbon next.** It takes chlorine out before the water reaches the resin.
 3. **Softener last,** then the house. Leave outdoor taps on hard, unfiltered water if you can. Watering the lawn with softened, carbon-filtered water spends media and salt for nothing.
 4. **A bypass on every tank.** You will service the carbon on a different day from the softener. A single bypass for the whole train means the house loses water each time.

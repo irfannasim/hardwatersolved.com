@@ -25,7 +25,7 @@ faqs:
 
 Should softened water be used for baby formula? No. The published guidance generally advises against making up baby formula with water from a salt-based softener, because the softener adds sodium. The UK's [NHS guidance on making up formula](https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/) says it plainly: "Do not use artificially softened water." Use an unsoftened cold tap, or water your pediatrician recommends.
 
-That answer is conservative on purpose, and it is also the cheapest one to follow. The rest of this page explains the reasoning, works out how much sodium is involved, and shows how to make sure the house has a tap you can use.
+That answer is conservative on purpose, and it is also the easiest one to follow. The rest of this page explains the reasoning, works out how much sodium is involved, and shows how to make sure the house has a tap you can use.
 
 ## Softened Water and Baby Formula: What the Guidance Actually Says
 
