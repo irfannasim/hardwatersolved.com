@@ -23,7 +23,7 @@ faqs:
     answer: "It stops disinfecting. Water passing through an unpowered UV is untreated. VIQUA tells owners not to use water for at least 5 minutes after power returns, and to disinfect the plumbing after the UV whenever it has been off. A solenoid valve on a monitored system can stop flow when UV output is too low."
 ---
 
-The **best UV systems for well water** are the VIQUA VH410M, with a UV sensor, and the VIQUA VH410, the same chamber and lamp without it. Both treat 14 gpm at the 40 mJ/cm² dose NSF and EPA use. The iSpring UVF55FS, a 12 gpm unit, is a budget option with no published dose. Any of them only works on water that is already clear. VIQUA's manual sets the limits at the UV: iron under 0.3 ppm, manganese under 0.05 ppm, hardness under 7 gpg, turbidity under 1 NTU and UV transmittance above 75%. It also requires a 5 micron filter in front. On most wells that means the UV comes last, after an iron filter, a softener and a sediment filter.
+The **best UV systems for well water** are the VIQUA VH410M, with a UV sensor, and the VIQUA VH410, the same chamber and lamp without it. Both treat 14 gpm at the 40 mJ/cm² dose NSF and EPA use. The iSpring UVF55FS, a 12 gpm unit, is an option with no published dose. Any of them only works on water that is already clear. VIQUA's manual sets the limits at the UV: iron under 0.3 ppm, manganese under 0.05 ppm, hardness under 7 gpg, turbidity under 1 NTU and UV transmittance above 75%. It also requires a 5 micron filter in front. On most wells that means the UV comes last, after an iron filter, a softener and a sediment filter.
 
 ## Best UV Systems for Well Water at a Glance
 
@@ -128,7 +128,7 @@ It is the same disinfection hardware without the sensor. You give up the warning
 
 **Wrong for:** owners who will not keep a maintenance calendar. Without a sensor, a coated sleeve gives no sign until a bacteria test comes back positive.
 
-### iSpring UVF55FS: budget option, with caveats
+### iSpring UVF55FS: no published dose, with caveats
 
 - **Listed specs:** 12 gpm, 55 W lamp, 1-inch MNPT connections, with a flow sensor and automatic on/off switch, per its Amazon listing
 - **Dose:** no UV dose or transmittance basis that we could find
@@ -136,7 +136,7 @@ It is the same disinfection hardware without the sensor. You give up the warning
 
 [Check price on Amazon](https://www.amazon.com/dp/B08HW1VRJC)
 
-It costs far less than the VH410, and for a small household on a well with no bacteria history it may be all that is wanted. The trade is information. Without a stated dose, there is no way to know what 12 gpm delivers, or what it delivers at your water's transmittance.
+For a small household on a well with no bacteria history it may be all that is wanted. The trade is information. Without a stated dose, there is no way to know what 12 gpm delivers, or what it delivers at your water's transmittance.
 
 **One question to ask before buying:** how long the lamp takes to reach full output after the flow switch turns it on. VIQUA tells owners not to pass water through its systems for at least 5 minutes after power is applied. A lamp that switches on only when water starts to flow may treat the first draw at reduced output. iSpring's answer decides whether the feature suits you.
 

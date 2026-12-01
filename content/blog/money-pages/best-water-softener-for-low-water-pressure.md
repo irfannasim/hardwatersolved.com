@@ -21,7 +21,7 @@ faqs:
     answer: "Fix the pressure first. On a well, raising a 20/40 pressure switch to 30/50 or 40/60, if the pump and tank are rated for it, is often enough. Other fixes are a larger pressure tank, a constant-pressure pump or a booster pump. On city water, check the pressure-reducing valve and the main shutoff before blaming the supply. A softener cannot work below its minimum inlet pressure."
 ---
 
-**The best water softener for low water pressure** is the SoftPro Elite 48k, with 1 inch ports throughout and a 20 psi minimum inlet pressure. A Fleck 5600SXT 48k on a 1 inch yoke is the budget choice, with a valve that loses about 5 psi at a 12 gpm peak on its own. The Aquasure Harmony 32k works on city water above about 40 psi, but its 25 psi minimum rules it out on a well with a 20/40 pressure switch.
+**The best water softener for low water pressure** is the SoftPro Elite 48k, with 1 inch ports throughout and a 20 psi minimum inlet pressure. A Fleck 5600SXT 48k on a 1 inch yoke is the second choice, with a valve that loses about 5 psi at a 12 gpm peak on its own. The Aquasure Harmony 32k works on city water above about 40 psi, but its 25 psi minimum rules it out on a well with a 20/40 pressure switch.
 
 Two numbers decide whether a softener works in a low-pressure house: how much pressure it loses at your peak flow, and the minimum inlet pressure its valve needs. This page puts every published figure on one chart, so you can see which units simply will not work for you.
 
@@ -40,7 +40,7 @@ Some well-known high-flow and low-loss units are not ranked:
 | Situation | Pick | Why it fits | Amazon |
 |---|---|---|---|
 | Most low-pressure homes, including wells | SoftPro Elite 48k | 1 inch ports throughout and a 20 psi minimum inlet pressure | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
-| Budget pick | AFWFilters Fleck 5600SXT 48k, 1 inch yoke | The valve alone loses about 5 psi at a 12 gpm peak | [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162) |
+| Standard Fleck valve | AFWFilters Fleck 5600SXT 48k, 1 inch yoke | The valve alone loses about 5 psi at a 12 gpm peak | [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162) |
 | City water above about 40 psi only | Aquasure Harmony 32k | Its 25 psi minimum rules it out on a well with a 20/40 pressure switch | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
 
 Measure your pressure at the busiest moment before you choose. The chart below shows how much each unit loses.

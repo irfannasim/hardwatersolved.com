@@ -37,7 +37,7 @@ The **best 64,000 grain water softener** for most large households is a metered 
 |---|---|---|---|
 | Most large households | AFWFilters Fleck 5600SXT 64k | 2 cu ft of resin in a 12×48 tank on a Fleck 5600SXT, one of the most widely serviced valves | [Check price on Amazon](https://www.amazon.com/dp/B004GET6Z6) |
 | Well water with dissolved iron | AFWFilters Iron Pro 2 64k | Fine-mesh resin on the same valve, listed for iron and manganese up to 6 ppm | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
-| Budget pick | Aquasure Harmony 64k | Aquasure's own metered head. Confirm the tank size with the seller before buying for a well | [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD) |
+| On Aquasure's own valve | Aquasure Harmony 64k | Aquasure's own metered head. Confirm the tank size with the seller before buying for a well | [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD) |
 | Very hard water and low salt use | SoftPro Elite 64k | Upflow brining and 10% crosslink resin | [Check price on Amazon](https://www.amazon.com/dp/B07KY521BT) |
 
 A 64k only pays off for the right household. The next section shows the hardness and household size that justify one.
@@ -92,7 +92,7 @@ On city water this is a non-issue. On a well, the pump has to deliver it for the
 
 The listing pairs the Fleck 5600SXT metered valve with 2 cubic feet of resin in a 12×48 tank, a round 18×33 brine tank and a bypass. Warranty is 5 years on the valve head and 10 on the tank. The 5600SXT is one of the most widely serviced residential valves in the US, which matters over a 15-year life. AFW also sells the same size with 10% crosslink resin, the better choice on chlorinated city water.
 
-- **Good:** serviceable valve, 12-inch bed for big-house flow, good value for the size.
+- **Good:** serviceable valve, 12-inch bed for big-house flow.
 - **Watch:** the listing's "up to 16 gpm" is above what design guidance allows for a 12-inch bed continuously. Program capacity from about 40,000 grains, not 64,000.
 
 [Check price on Amazon](https://www.amazon.com/dp/B004GET6Z6)
@@ -108,7 +108,7 @@ The Iron Pro 2 uses fine-mesh resin with the same Fleck 5600SXT valve. The listi
 
 [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4)
 
-### 3. Aquasure Harmony 64k: Best Budget Pick
+### 3. Aquasure Harmony 64k: On Aquasure's Own Valve
 
 **Justified for:** the same thresholds. **Well must hold:** about 3.5 gpm for a 12-inch tank, or 4 to 5 gpm if yours is 13-inch.
 
@@ -116,7 +116,7 @@ The Harmony uses Aquasure's own metered control head, and the listing sizes it f
 
 The warranty is 5 years on the valve, electronics and resin if you register within 60 days, and 2 years without registration. Tanks are covered for 10 years. Resin and internal valve parts are not covered when the softener is used to remove iron or manganese.
 
-- **Good:** budget pick, metered, 10-year tank warranty.
+- **Good:** complete system, metered, 10-year tank warranty.
 - **Watch:** proprietary valve, tank size to confirm, and the full warranty depends on registration.
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD)

@@ -115,7 +115,7 @@ These are the closest equivalents on Amazon. Check Amazon for current availabili
 
 **Instead of the salt-based Pelican:**
 
-1. **Aquasure Harmony 48,000-grain softener.** A two-tank metered softener with 1.5 cubic feet of resin. Budget-priced, with a proprietary valve and a five-year warranty once registered. [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
+1. **Aquasure Harmony 48,000-grain softener.** A two-tank metered softener with 1.5 cubic feet of resin. It has a proprietary valve and a five-year warranty once registered. [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
 2. **DuraWater 48,000-grain Fleck 5600SXT system.** 1.5 cubic feet of resin preloaded, a widely serviced Fleck valve, and a brine tank with a safety float. [Check price on Amazon](https://www.amazon.com/dp/B010MR6T2I)
 
 **Instead of NaturSoft:**

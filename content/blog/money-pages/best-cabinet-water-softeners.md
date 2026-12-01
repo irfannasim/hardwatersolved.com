@@ -98,7 +98,7 @@ The case for it is the valve and the shape. It uses a digital metered valve with
 
 **What we could not confirm.** Tier1 does not publish the cabinet's salt storage in the materials we found, and we could not source the warranty terms for this model. Ask the seller for both before you buy. Tier1's two-tank softeners carry a 1-year valve warranty, extendable to 5 years with registration, and the cabinet may follow the same structure, but treat that as unconfirmed.
 
-**Value warning.** When we checked, it cost more than the larger EP42 and much more than the Harmony Lite. You are paying for the narrow cabinet and the meter, not for capacity. If neither of those matters, the Harmony Lite does the same job for less.
+**Check what you are paying for.** It is the narrow cabinet and the meter, not capacity. If neither of those matters, the larger EP42 or the Harmony Lite does the same job; compare current prices before you choose.
 
 ## How to Work Out Your Own Refill Interval
 

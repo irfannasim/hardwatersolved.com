@@ -161,7 +161,7 @@ This is the profile where shortcuts fail. Chlorine oxidises the iron and sulfide
 
 **A UV lamp does not fix the well.** A positive coliform result also calls for a wellhead inspection and shock chlorination. Bacteria usually get in through a defect, and the treatment train manages the water rather than closing the gap.
 
-**The cheaper starter, and why it rarely fits this profile.** iSpring sells its WGB32BM cartridge filter with its UVF55FS 12 gpm UV as one bundle. It is not ranked, because it suits only a well with light bacteria, iron under 3 ppm and no sulfur smell. Even then, water harder than 7 gpg still needs a softener before the UV, which the bundle does not include.
+**A simpler starter, and why it rarely fits this profile.** iSpring sells its WGB32BM cartridge filter with its UVF55FS 12 gpm UV as one bundle. It is not ranked, because it suits only a well with light bacteria, iron under 3 ppm and no sulfur smell. Even then, water harder than 7 gpg still needs a softener before the UV, which the bundle does not include.
 
 ## What the All-in-One Well Filters Leave Out
 

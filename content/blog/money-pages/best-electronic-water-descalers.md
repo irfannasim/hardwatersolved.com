@@ -23,7 +23,7 @@ faqs:
     answer: "On the independent evidence, no. The same study that measured about 50 percent for electronic devices measured more than 88 percent for template-assisted crystallization media. A descaler's advantages are price and installation: it clamps onto the pipe with no plumbing work, which suits renters and homes where the main line cannot be cut."
 ---
 
-The **best electronic water descalers** are the ones that let you get your money back if they do nothing, because the evidence that they work in a given house is thin and mixed. On that basis, the Eddy ED6002P-US ranks first, with a 12-month money-back window on its retail listings, and it is usually the least expensive of the three. The HydroFLOW Pearl Plus is second, with the longest warranty at five years. The ScaleBlaster SB-75 is third: its 90-day refund ends before its own "long-term results" timeline does. None of them softens water. Independent testing found devices like these cut scale by about half, so buy one only to test it, and run the kettle test below before the window closes.
+The **best electronic water descalers** are the ones that let you get your money back if they do nothing, because the evidence that they work in a given house is thin and mixed. On that basis, the Eddy ED6002P-US ranks first, with a 12-month money-back window on its retail listings. The HydroFLOW Pearl Plus is second, with the longest warranty at five years. The ScaleBlaster SB-75 is third: its 90-day refund ends before its own "long-term results" timeline does. None of them softens water. Independent testing found devices like these cut scale by about half, so buy one only to test it, and run the kettle test below before the window closes.
 
 ## The Best Electronic Water Descalers at a Glance
 

@@ -23,7 +23,7 @@ faqs:
     answer: "Yes, if the well test shows no iron, manganese or sediment problem. Hardness alone is fine. If the test finds iron or manganese, choose a fine-mesh resin unit or treat the iron first, because standard resin fouls. Some warranties, including Aquasure's, exclude resin and valve parts when the softener is used to remove iron or manganese."
 ---
 
-The **best 32,000 grain water softener** for most small homes is a metered unit with about 1 cubic foot of resin, a reputable valve and a resin suited to your water. For chlorinated city water, our pick is the AFWFilters Fleck 5600SXT with 10% crosslink resin. On a tight budget, the Aquasure Harmony 32k is the budget pick here. Size it from the right number, though. At an efficient salt setting a "32,000 grain" softener delivers about 20,000 grains per cycle. That suits two or three people on moderate water. It is a false economy for four people on hard water.
+The **best 32,000 grain water softener** for most small homes is a metered unit with about 1 cubic foot of resin, a reputable valve and a resin suited to your water. For chlorinated city water, our pick is the AFWFilters Fleck 5600SXT with 10% crosslink resin. The Aquasure Harmony 32k is the runner-up, on Aquasure's own valve. Size it from the right number, though. At an efficient salt setting a "32,000 grain" softener delivers about 20,000 grains per cycle. That suits two or three people on moderate water. It is a false economy for four people on hard water.
 
 > **How we chose.** Every pick is a complete whole-house system sold on Amazon.com, with metered (demand-initiated) regeneration and a stated resin volume or tank size. We compared them on capacity at the same efficient salt dose, the flow their tank can handle, resin type, valve and published warranty. We excluded timer-only units, units with no stated resin volume or tank size, and cabinet models we could not confirm on Amazon. Evidence comes from Amazon listings, brand stores, owner's manuals and warranty documents. Nothing was physically tested.
 >
@@ -36,7 +36,7 @@ The **best 32,000 grain water softener** for most small homes is a metered unit 
 | Pick | Best for | Valve | Resin | Amazon |
 |---|---|---|---|---|
 | AFWFilters Fleck 5600SXT 32k, 10% resin | Chlorinated city water | Fleck 5600SXT | 1.0 cu ft, 10% crosslink | [Check price on Amazon](https://www.amazon.com/dp/B071JCX9NK) |
-| Aquasure Harmony 32k | Budget pick | Aquasure "Aquatrol" metered | About 1.0 cu ft in an 8×44 tank | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
+| Aquasure Harmony 32k | Runner-up, Aquasure's own valve | Aquasure "Aquatrol" metered | About 1.0 cu ft in an 8×44 tank | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
 | SoftPro Elite 32k | Lowest salt use, septic | Upflow metered | 10% crosslink | [Check price on Amazon](https://www.amazon.com/dp/B07KY432XV) |
 | DuraWater Fleck 5600SXT 32k | Clean well water, no chlorine | Fleck 5600SXT | 1.0 cu ft high-capacity (standard) | [Check price on Amazon](https://www.amazon.com/dp/B010E88YBE) |
 | Oceanic Fleck 5800SXT 32k | Newer Fleck valve | Fleck 5800SXT | 1.0 cu ft, 10% crosslink | [Check price on Amazon](https://www.amazon.com/dp/B077BNRG9B) |
@@ -96,13 +96,13 @@ The Fleck 5600SXT is one of the most widely serviced residential valves in the U
 
 [Check price on Amazon](https://www.amazon.com/dp/B071JCX9NK)
 
-### 2. Aquasure Harmony 32k: Best Budget Pick
+### 2. Aquasure Harmony 32k: Runner-Up on Aquasure's Own Valve
 
-The Harmony is usually the least expensive complete 32k system here. It uses Aquasure's own metered control head, not a Fleck or Clack valve. Aquasure sells the 32k resin tank as 1 cubic foot in an 8×44 tank, and its 2019 owner's manual lists the same tank size.
+The Harmony is a complete 32k system on Aquasure's own metered control head, not a Fleck or Clack valve. Aquasure sells the 32k resin tank as 1 cubic foot in an 8×44 tank, and its 2019 owner's manual lists the same tank size.
 
 Two details from the [Harmony owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf) matter. First, its worked programming example divides the full 32,000 grains by your hardness, so following it literally overstates the capacity unless you run the higher salt setting. Program from about 20,000 instead. Second, the warranty runs 5 years on the valve, electronics and resin only if you register within 60 days. Without registration it is 2 years. Resin and internal valve parts are not covered when the softener is used to remove iron or manganese, or on water with very high chlorine.
 
-- **Good:** budget pick, metered, 10-year tank warranty.
+- **Good:** complete system, metered, 10-year tank warranty.
 - **Watch:** narrower 8-inch tank means less flow, and the proprietary valve means parts come from Aquasure only.
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L)
@@ -156,4 +156,4 @@ This unit uses the Fleck 5800SXT, a newer valve in the same family, with 1 cubic
 
 ## The Bottom Line
 
-A 32,000 grain softener is the right size for two or three people on moderate water, and the wrong size for one person on soft-ish water or four people on hard water. Size it from 20,000 usable grains, not 32,000. For most city homes, the best 32,000 grain water softener is the AFWFilters Fleck 5600SXT with 10% resin, the best balance of serviceability, resin and price. The Aquasure Harmony is the budget pick if you register it, and the SoftPro Elite is worth its premium only where low salt use matters for its own sake.
+A 32,000 grain softener is the right size for two or three people on moderate water, and the wrong size for one person on soft-ish water or four people on hard water. Size it from 20,000 usable grains, not 32,000. For most city homes, the best 32,000 grain water softener is the AFWFilters Fleck 5600SXT with 10% resin, the best balance of serviceability and resin. The Aquasure Harmony is the runner-up if you register it, and the SoftPro Elite earns its place only where low salt use matters for its own sake.

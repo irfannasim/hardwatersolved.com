@@ -138,7 +138,7 @@ If hard water is a problem across the house, not just in the drinking glass, the
 
 ## RCC7AK or RCC7AK-UV?
 
-The RCC7AK-UV adds a seventh stage, an ultraviolet light after the alkaline filter. It costs more than the standard model, its 1-year filter pack costs more too, and it needs an outlet for the lamp.
+The RCC7AK-UV adds a seventh stage, an ultraviolet light after the alkaline filter. It has its own 1-year filter pack and needs an outlet for the lamp.
 
 [Check price on Amazon](https://www.amazon.com/dp/B006T3HYQ0)
 

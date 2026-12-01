@@ -2,7 +2,7 @@
 title: "Best Water Softeners for Whole-House Use, Picked by Situation"
 seoTitle: "Best Water Softeners: 5 Honest Picks by Water Type and Home"
 seoDescription: "The best water softener depends on your water type, household size and budget. Picks ranked on capacity at a real salt setting, not the box rating."
-excerpt: "There is no single best water softener, only the best one for your water, your house and your budget. These five picks are grouped by situation: chlorinated city water, a tight budget, a well with some iron, a large house and low salt use. Every one is re-stated at the same salt dose and judged on flow by its tank size, so you can see what the number on the box actually buys. The page also says when to buy none of them."
+excerpt: "There is no single best water softener, only the best one for your water, your house and your budget. These five picks are grouped by situation: chlorinated city water, a complete kit on Aquasure's own valve, a well with some iron, a large house and low salt use. Every one is re-stated at the same salt dose and judged on flow by its tank size, so you can see what the number on the box actually buys. The page also says when to buy none of them."
 date: "2026-10-01"
 author: "Irfan Nasim"
 category: "Best Picks"
@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/8925980/pexels-photo-8925980.jp
 ogImageAlt: "White bathtub with a chrome faucet running water in a tiled bathroom, one of the fixtures a whole-house water softener has to supply"
 faqs:
   - question: "What is the best water softener for most homes?"
-    answer: "For most homes on chlorinated city water with moderate hardness and one or two bathrooms, a 1.5 cubic foot softener with 10 percent crosslink resin on a metered valve is the safest choice. In this guide that is the AFWFilters Fleck 5600SXT 48,000-grain unit with 10 percent resin. It is not the best choice on a well with iron, in a house with a high peak flow, or where a budget upfront price matters most."
+    answer: "For most homes on chlorinated city water with moderate hardness and one or two bathrooms, a 1.5 cubic foot softener with 10 percent crosslink resin on a metered valve is the safest choice. In this guide that is the AFWFilters Fleck 5600SXT 48,000-grain unit with 10 percent resin. It is not the best choice on a well with iron or in a house with a high peak flow."
   - question: "Is a 48,000-grain softener really 48,000 grains?"
     answer: "Only at a heavy salt dose of around 15 lb per cubic foot of resin. A 48,000-grain softener normally holds 1.5 cubic feet of resin, and at an efficient 6 lb per cubic foot it removes about 31,500 grains per regeneration. That is the number to size from. Two units sold as 48,000 grains can only be compared once you know how much resin each actually contains."
   - question: "Are Amazon water softeners as good as dealer softeners?"
@@ -99,11 +99,11 @@ This is the default pick for a city home with one to three bathrooms. It is 1.5 
 
 **Wrong for:** a well with iron (no fine-mesh resin), a house whose busiest moment regularly passes 8 gpm, and a chloramine supply where you were hoping the resin alone would cope. On chloramine, 10 percent resin slows the damage but does not stop it.
 
-### Best on a Budget: Aquasure Harmony 48k
+### On Aquasure's Own Valve: Aquasure Harmony 48k
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
 
-The Harmony is the budget complete 48k system here. It uses Aquasure's own Aquatrol digital metered head rather than a Fleck or Clack valve, in a 10x54 resin tank according to the owner's manual.
+The Harmony is a complete 48k system. It uses Aquasure's own Aquatrol digital metered head rather than a Fleck or Clack valve, in a 10x54 resin tank according to the owner's manual.
 
 **What the manual says.** The [Harmony Series owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf) gives a 5-year guarantee on the valve, electronics and resin, but only if you register the system. Without registration it is 2 years. The resin and brine tanks carry 10 years. Two lines in it matter before you buy:
 

@@ -23,7 +23,7 @@ faqs:
     answer: "Check the manual first. Waterdrop lists municipal tap water as the feed requirement for the G3P600 and G3P800 and says well water needs pre-treatment. iSpring's manual for the RO500 series lists municipal water as the applicable water quality. Iron, sediment and bacteria need treating ahead of any RO unit."
 ---
 
-The **best tankless reverse osmosis system** for a hard-water home is the Waterdrop G3P600 for most kitchens. It is certified by IAPMO to NSF/ANSI 42, 53, 58 and 372, sends one gallon to drain for every two it makes, and has a moderate yearly filter cost. The Waterdrop G3P800 wastes less and adds UV, at a higher price. The iSpring RO500 is the simplest unit to maintain. The Waterdrop X12 is for households that draw a lot of water.
+The **best tankless reverse osmosis system** for a hard-water home is the Waterdrop G3P600 for most kitchens. It is certified by IAPMO to NSF/ANSI 42, 53, 58 and 372, sends one gallon to drain for every two it makes, and has a moderate yearly filter cost. The Waterdrop G3P800 wastes less and adds UV. The iSpring RO500 is the simplest unit to maintain. The Waterdrop X12 is for households that draw a lot of water.
 
 On hard water, the choice matters less than the feed. Waterdrop's manuals set a feed limit of 7 grains per gallon, and the rated membrane life assumes you stay under it. A softener upstream keeps you there.
 

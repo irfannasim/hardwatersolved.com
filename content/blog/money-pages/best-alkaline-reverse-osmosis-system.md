@@ -91,13 +91,13 @@ On hard water, the feed limit matters as much as the price. Every maker that pub
 
 [Check price on Amazon](https://www.amazon.com/dp/B005LJ8EXU)
 
-A 6-stage, 75 GPD tank system with a 3.2-gallon tank and iSpring's top-mounted faucet. It is the least expensive system here with a performance listing: NSF/ANSI 58 for TDS reduction. It needs no electricity. A directory record of the maker's schedule gives the sediment filter 6 months, the other filters a year, and the membrane about 3 years. iSpring's RO manual makes feed hardness of 7 gpg or less a warranty condition.
+A 6-stage, 75 GPD tank system with a 3.2-gallon tank and iSpring's top-mounted faucet. It has a performance listing: NSF/ANSI 58 for TDS reduction. It needs no electricity. A directory record of the maker's schedule gives the sediment filter 6 months, the other filters a year, and the membrane about 3 years. iSpring's RO manual makes feed hardness of 7 gpg or less a warranty condition.
 
 **The mineral stage.** A single alkaline cartridge after the membrane. iSpring sells it as raising pH, but the minerals and dose were not specified on the pages we could read.
 
 **What it skimps on.** Its certification covers TDS only. The marketing lists far more, including fluoride, lead and PFAS, without a listing to back those claims.
 
-**Buy it if** you want certified RO with a taste-improving mineral stage on a budget, on softened or moderately hard city water.
+**Buy it if** you want certified RO with a taste-improving mineral stage, on softened or moderately hard city water.
 
 ## 2. Home Master TMAFC: Most Remineralization, No System Listing
 
@@ -133,7 +133,7 @@ Waterdrop's [X12 page](https://www.waterdropfilter.com/products/reverse-osmosis-
 
 **What it skimps on.** Price. It costs several times as much as the RCC7AK for a tankless format and faster flow.
 
-**Buy it if** you want no tank, a certified RO and a mineral stage, and you have an outlet under the sink and the budget.
+**Buy it if** you want no tank, a certified RO and a mineral stage, and you have an outlet under the sink.
 
 ## Who Should Buy None of These
 

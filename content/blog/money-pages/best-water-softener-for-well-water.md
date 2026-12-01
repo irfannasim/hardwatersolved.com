@@ -44,7 +44,7 @@ How softeners behave on wells in general, including the full test panel and trea
 | Dissolved iron | What to buy | Pick | Amazon |
 |---|---|---|---|
 | Under 1 ppm | Fine-mesh softener, 1.5 cu ft for most homes | AFWFilters Iron Pro 48k | [Check price on Amazon](https://www.amazon.com/dp/B075ZFYTNH) |
-| Under 1 ppm, budget option | Softener with sediment pre-filter (resin grade not confirmed) | Aquasure Harmony 48k + pleated sediment pre-filter | [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH) |
+| Under 1 ppm, with sediment | Softener with sediment pre-filter (resin grade not confirmed) | Aquasure Harmony 48k + pleated sediment pre-filter | [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH) |
 | 1 to 3 ppm | Fine-mesh softener, larger bed, shorter cycles | AFWFilters Iron Pro 2 64k | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
 | 1 to 3 ppm, large household | Same, 2.5 cu ft in a 13 in tank | AFWFilters Iron Pro 2 80k | [Check price on Amazon](https://www.amazon.com/dp/B075ZH2TDR) |
 | Over 3 ppm, or rusty water | Iron filter first, then a softener sized on hardness | None of these alone | – |
@@ -99,7 +99,7 @@ The Amazon bundle pairs the Harmony 48k with a pleated sediment pre-filter. The 
 - **Stated iron rating:** none that we could find for this listing.
 - **The warranty problem:** the [Harmony Series owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf), which covers the Harmony range, says resin and internal control valve parts "will not be covered for systems used to remove iron, manganese." The 5-year term on the valve, electronics and resin also requires registration (2 years without).
 
-**Who it suits:** a well with only trace iron, where the main appeal is the price and the included pre-filter, and where the buyer accepts the warranty exclusion. **Wrong for:** anyone counting on warranty cover for an iron-related failure.
+**Who it suits:** a well with only trace iron, where the main appeal is the included pre-filter, and where the buyer accepts the warranty exclusion. **Wrong for:** anyone counting on warranty cover for an iron-related failure.
 
 ## 1 to 3 ppm: Bigger Bed, Shorter Cycles
 

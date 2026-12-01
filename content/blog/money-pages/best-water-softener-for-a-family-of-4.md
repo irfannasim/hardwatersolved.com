@@ -112,7 +112,7 @@ Oversizing is not a disaster, but it has costs. A bigger unit costs more up fron
 
 | Unit | Why it is not a headline pick here | Amazon |
 |---|---|---|
-| Aquasure Harmony 48k | A low-cost 48k with a 10x54 tank, but the resin volume is not stated and the valve is proprietary. Its manual's programming worksheet uses 75 gallons per person. A fair budget alternative at 15 gpg | [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R) |
+| Aquasure Harmony 48k | A 48k with a 10x54 tank, but the resin volume is not stated and the valve is proprietary. Its manual's programming worksheet uses 75 gallons per person. A fair alternative at 15 gpg | [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R) |
 | SoftPro Elite 48k | 10% resin and upflow brining, but resin volume and tank size are not published, so it cannot be sized from the table above | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
 | DuraWater Fleck 5600SXT 48k | Listing confirmed, but we could not check its details outside Amazon | [Check price on Amazon](https://www.amazon.com/dp/B00MYEV6VC) |
 | Clack WS1 48k with brine tank | The Amazon listing showed "currently unavailable" on 1 October 2026, and we could not verify its resin volume or tank size elsewhere | Unavailable |

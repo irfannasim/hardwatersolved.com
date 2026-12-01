@@ -83,7 +83,7 @@ This is the pick for most private wells and any supply that is hard but not chlo
 - **Resin:** 10% crosslink.
 - **Warranty, per SoftPro's warranty page:** lifetime on tanks and valve, 7 years on electronics, a 10-year prorated resin warranty on city-water systems only, and 5 years on the piston, seals and spacers for city water.
 
-**Why it is here.** Upflow brining gets usable capacity from a low salt dose. On a well where the softener is the only treatment, that keeps salt use down for the same soft water at the shower. Any correctly sized softener removes hardness equally well for hair and skin. The Elite's case is the warranty and low salt use, not a different kind of soft water. If you want the same result for less money, look at an AFWFilters Fleck 5600SXT 48k with 10% resin.
+**Why it is here.** Upflow brining gets usable capacity from a low salt dose. On a well where the softener is the only treatment, that keeps salt use down for the same soft water at the shower. Any correctly sized softener removes hardness equally well for hair and skin. The Elite's case is the warranty and low salt use, not a different kind of soft water. If the warranty and low salt use matter less to you, look at an AFWFilters Fleck 5600SXT 48k with 10% resin.
 
 [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG)
 

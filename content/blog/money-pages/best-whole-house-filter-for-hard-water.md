@@ -98,7 +98,7 @@ The Amazon listing uses Aquasana's older EQ-1000 model name, so check that what 
 
 **Why not first.** Its scale ceiling is half the Watts figure. At 15 gpg it rules out many hard-water homes. The scale claim is also thinner. Aquasana says the conditioner is independently tested, but names no standard, laboratory or result.
 
-**Watch for:** the price. You are paying mainly for a long-life carbon tank. If your water is 15 to 30 gpg, the Watts unit fits the hardness better at a much lower price.
+**Watch for:** what you are paying for, which is mainly a long-life carbon tank. If your water is 15 to 30 gpg, the Watts unit fits the hardness better.
 
 ![Chrome bath mixer with white hot and cold cross handles and a hand shower on a white tub, the kind of hot-water outlet where hard water scale builds first](https://images.pexels.com/photos/8266857/pexels-photo-8266857.jpeg)
 
@@ -129,7 +129,7 @@ The Amazon listing uses Aquasana's older EQ-1000 model name, so check that what 
 - **Flow:** 15 gpm with 1-inch ports
 - **Cartridge life:** up to 12 months or 250,000 gallons, per the listing
 
-**Why it is here.** It is a budget way to add a scale stage to a whole-house filter that also removes sediment and chlorine. The housings take standard-size cartridges, so they stay useful if you change media later.
+**Why it is here.** It is a simple way to add a scale stage to a whole-house filter that also removes sediment and chlorine. The housings take standard-size cartridges, so they stay useful if you change media later.
 
 **What polyphosphate is good at.** It works on cold-water fixtures, washing machines and pipes at moderate hardness. It is generally less dependable inside a water heater. Heat breaks polyphosphate down to orthophosphate, which does not hold calcium the same way, so tank heaters and tankless heat exchangers get less protection than the label suggests.
 
@@ -148,7 +148,7 @@ The Amazon page did not load for our check, so confirm that the listing shows mo
 - **Needs:** 40 to 80 psi, 40 to 100°F
 - **Warranty:** 1-year limited
 
-**How it compares with the iSpring.** The same mechanism and a similar layout, at a slightly higher price. Its cartridge rating is lower, 100,000 gallons against iSpring's 250,000, so a large household will change cartridges more often. Buy it if you prefer Express Water's store and support, or the iSpring is out of stock.
+**How it compares with the iSpring.** The same mechanism and a similar layout. Its cartridge rating is lower, 100,000 gallons against iSpring's 250,000, so a large household will change cartridges more often. Buy it if you prefer Express Water's store and support.
 
 **Watch for:** the same limits as any polyphosphate unit. There is no published hardness ceiling, and hot-water protection is weaker than cold.
 

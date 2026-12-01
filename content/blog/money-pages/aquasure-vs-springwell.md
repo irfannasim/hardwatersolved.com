@@ -125,7 +125,7 @@ Neither softener uses a Fleck or Clack valve, the two families most plumbers and
 - **Aquasure's Aquatrol** is Aquasure's own design. Parts come from Aquasure, and it programs from the keypad. Aquasure advertises free US-based technical support for registered products.
 - **SpringWell's head** is an app-programmed Bluetooth valve. SpringWell does not name its maker; a dealer review identifies it as a Chandler Systems Connected Series valve. Bypass and parts come from SpringWell, and there is no keypad programming in the guide.
 
-So with either, the brand's support line is part of the product. SpringWell's higher price buys phone support and a longer warranty behind that line. Aquasure's buys you the same dependence on one supplier for much less.
+So with either, the brand's support line is part of the product. With SpringWell you get phone support and a longer warranty behind that line. With Aquasure you get the same dependence on one supplier.
 
 ## Warranty and Returns, Quoted
 

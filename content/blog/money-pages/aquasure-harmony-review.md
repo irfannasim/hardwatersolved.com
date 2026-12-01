@@ -1,8 +1,8 @@
 ---
 title: "Aquasure Harmony Review: What's in the Box and What It Really Costs Installed"
-seoTitle: "Aquasure Harmony Review: Budget Softener, 4 Real Limits"
+seoTitle: "Aquasure Harmony Review: What's in the Box, 4 Real Limits"
 seoDescription: "This Aquasure Harmony review audits what ships in the box, restates capacity at real salt settings and totals what you add to install it."
-excerpt: "The Aquasure Harmony is a budget complete two-tank softener sold online. This review audits the box against the owner's manual, lists the parts you still have to buy, restates the grain rating at realistic salt settings, settles the conflicting warranty claims and works out what installation adds once it is plumbed in."
+excerpt: "The Aquasure Harmony is a complete two-tank softener sold online. This review audits the box against the owner's manual, lists the parts you still have to buy, restates the grain rating at realistic salt settings, settles the conflicting warranty claims and works out what installation adds once it is plumbed in."
 date: "2026-10-01"
 author: "Irfan Nasim"
 category: "Reviews"
@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/4440780/pexels-photo-4440780.jp
 ogImageAlt: "Person lifting a stack of shipped cardboard boxes at a front door, the way a direct-to-consumer softener like the Aquasure Harmony arrives for self-installation"
 faqs:
   - question: "Is the Aquasure Harmony a good water softener?"
-    answer: "It is a sound budget choice for a homeowner who can install and program it. The box includes the valve, resin tank, resin, brine tank, bypass, drain line and brine line, at a budget price. Its limits are a proprietary valve that only Aquasure supplies parts for, no NSF/ANSI 44 softener listing, a warranty that needs registration within 60 days, and a box rating you should not program from directly."
+    answer: "It is a sound choice for a homeowner who can install and program it. The box includes the valve, resin tank, resin, brine tank, bypass, drain line and brine line. Its limits are a proprietary valve that only Aquasure supplies parts for, no NSF/ANSI 44 softener listing, a warranty that needs registration within 60 days, and a box rating you should not program from directly."
   - question: "What is the warranty on the Aquasure Harmony?"
     answer: "Aquasure's current warranty page gives one year without registration, or five years from purchase on the valve, electronics and resin if you register within 60 days. The resin tank and brine tank carry a separate ten-year provision. Labor and freight are not covered, and resin and internal valve parts are excluded on systems used to remove iron, manganese or chlorine above the suggested level. An older manual said two years without registration, so register and keep a copy of the terms on the day you buy."
   - question: "Does the Aquasure Harmony come with resin?"
@@ -23,7 +23,7 @@ faqs:
     answer: "Fine-mesh resin handles some dissolved iron better than standard resin, and Aquasure sells fine-mesh versions for that purpose. But Aquasure's warranty excludes the resin and internal valve parts on systems used to remove iron or manganese. If iron is the main problem, an iron filter ahead of the softener is the safer plan."
 ---
 
-This **Aquasure Harmony review** comes down to what the box price covers and what it does not. For a budget price, the 48,000-grain model buys a complete two-tank system, with valve, resin tank, resin, brine tank, bypass, drain line and brine line. It does not buy the shutoffs and fittings that connect it, the air gap the drain needs, or the salt to start it. It is a sound budget softener for a homeowner who will install and program it carefully. It is a poor one for anyone who needs a plumber, a certified product or iron removal under warranty.
+This **Aquasure Harmony review** comes down to what the box price covers and what it does not. For its box price, the 48,000-grain model buys a complete two-tank system, with valve, resin tank, resin, brine tank, bypass, drain line and brine line. It does not buy the shutoffs and fittings that connect it, the air gap the drain needs, or the salt to start it. It is a sound softener for a homeowner who will install and program it carefully. It is a poor one for anyone who needs a plumber, a certified product or iron removal under warranty.
 
 ## Aquasure Harmony Review at a Glance
 
@@ -89,9 +89,9 @@ Add the extras to the box price and the Harmony's advantage over a mid-priced co
 - **Installed yourself, loop in place:** the box price plus about $110 to $215 in salt, fittings, air gap and grounding jumper.
 - **Hired, loop in place:** the same, plus labor. The labor range of $150 to $1,000 comes from Fixr's national figures, as set out in our [water softener installation cost](/blog/water-softener-installation-cost/) breakdown.
 - **Hired, with a new loop, drain run and outlet:** the site work can cost more than the softener itself.
-- **The Fleck 5600SXT competitor:** needs the same extras, added to a higher box price.
+- **The Fleck 5600SXT competitor:** needs the same extras on top of its own box price.
 
-Installed yourself, the Harmony usually costs less than the Fleck system, because the extras are the same for both. If you pay a plumber, the plumbing costs the same whichever box sits on the floor, and the saving shrinks to a small share of the total. The Harmony is the budget pick for the buyer who installs it.
+Installed yourself, the extras are the same for the Harmony and a Fleck system, so the difference between them is the box price on the day. If you pay a plumber, the plumbing costs the same whichever box sits on the floor, so any box-price difference becomes a small share of the total. Compare current prices before you choose.
 
 ## Capacity at Real Salt Settings
 

@@ -175,7 +175,7 @@ So compare the seller's written warranty, not the valve brand. Our checklist for
 
 | If you | Choose |
 |---|---|
-| Want a budget system with parts everywhere | Fleck 5600SXT |
+| Want a system with parts everywhere | Fleck 5600SXT |
 | Have a 1 to 3 bathroom home on a 1.5 cu ft tank | Either; buy the better seller |
 | Need a tank wider than 12 inches or a backwashing filter | Clack WS1 |
 | Want to rebuild the valve yourself with the fewest parts | Clack WS1 |

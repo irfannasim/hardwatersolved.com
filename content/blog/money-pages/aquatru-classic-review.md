@@ -86,7 +86,7 @@ This is the number that decides whether a countertop RO makes sense for you. Her
 
 Add the purchase price to those filters and divide by the gallons. Because the filter count barely changes between one light drinker and a family, a household drinking 2 gallons a day pays roughly a quarter as much per gallon as one person drinking half a gallon.
 
-**Set against an under-sink RO.** A certified under-sink tank system such as the iSpring RCC7AK costs less to buy, and its yearly filter set and occasional membrane cost less than the AquaTru's filters. When we compared the two over the same three years, the under-sink system came to a little over half the AquaTru's cost per gallon at every level.
+**Set against an under-sink RO.** With a certified under-sink tank system such as the iSpring RCC7AK, the yearly filter set and occasional membrane cost less than the AquaTru's filters. When we compared the two over the same three years, the under-sink system came to a little over half the AquaTru's cost per gallon at every level.
 
 Two things narrow the gap:
 

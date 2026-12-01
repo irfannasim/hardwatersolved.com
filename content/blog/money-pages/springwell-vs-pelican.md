@@ -154,7 +154,7 @@ These are the closest equivalents on Amazon. Check Amazon for current availabili
 ## Which to Choose
 
 - **You want soft water, on city water, and value phone support:** the SpringWell SS4, bought direct. Confirm the resin grade and the electronics warranty in writing, and reprogram the capacity to the usable figure.
-- **You want soft water at a lower price, or a valve any technician can fix:** one of the Amazon alternatives above. Both softeners cost less than the SS4, and the DuraWater uses a Fleck valve.
+- **You want to order on Amazon, or a valve any technician can fix:** one of the Amazon alternatives above. The DuraWater uses a Fleck valve.
 - **You want less scale with no salt, on city water within the limits:** FutureSoft is the salt-free unit you can actually order. Budget for a media change around year five.
 - **You were set on Pelican:** wait for written confirmation of warranty and media supply from Pentair or a dealer. Until then, buy on the function, salt-based or salt-free, not the brand. The first decision is covered in [salt-based vs salt-free water treatment](/blog/salt-based-vs-salt-free-water-treatment/).
 

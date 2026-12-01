@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/6625810/pexels-photo-6625810.jp
 ogImageAlt: "Country house standing on open land in a rural area, a private well home where one package often has to remove both iron and hardness"
 faqs:
   - question: "Is a water softener and iron filter combo worth it?"
-    answer: "It is worth it when both halves fit your water. A single-tank fine-mesh unit such as the AFWFilters Iron Pro 2 is the budget way to handle dissolved iron up to its rating along with hardness. A true two-stage package, with a separate iron filter ahead of the softener, costs much more but also handles rusty water, sulfur and higher iron. Neither is worth it if one half is too small for your household."
+    answer: "It is worth it when both halves fit your water. A single-tank fine-mesh unit such as the AFWFilters Iron Pro 2 is the simpler way to handle dissolved iron up to its rating along with hardness. A true two-stage package, with a separate iron filter ahead of the softener, also handles rusty water, sulfur and higher iron. Neither is worth it if one half is too small for your household."
   - question: "Can one tank remove both iron and hardness?"
     answer: "Yes, if the iron is dissolved (clear when drawn) and within the unit's rating. Fine-mesh resin exchanges ferrous iron the same way it exchanges calcium. AFWFilters rates its Iron Pro range for up to 6 ppm of ferrous iron. Penn State Extension recommends softening for iron only below 5 mg/L, with pH above 6.7 and hardness between 3 and 20 gpg. Rusty water, iron bacteria and sulfur need a separate filter."
   - question: "Should the iron filter go before or after the softener?"
@@ -149,11 +149,11 @@ This is the package to buy when the iron half of a single tank fails your water:
 
 **Half that is short:** check the pairing. In the Pro package, a 20 gpm iron filter feeds a 13 gpm softener, so the softener sets the flow limit. SpringWell's Core softener is the 32k for up to 3 bathrooms, and it drops to 2.3 days in Home B. The iron half's 1 ppm manganese rating is also low.
 
-**Wrong for:** clear-water iron under 5 ppm with no smell, where an Iron Pro does the job for far less money.
+**Wrong for:** clear-water iron under 5 ppm with no smell, where an Iron Pro does the job on its own.
 
 ## Flagged: Where One Half Is Undersized for the Price
 
-**AFWFilters Iron Pro 32k on a Fleck 2510 AiQ.** AFW sells this with 1 cubic foot of fine-mesh resin in a 9x48 tank on its larger 2510 valve, rated for iron up to 6 ppm. It costs more than the Iron Pro 2 64k but holds half the resin. The larger valve suits higher flow, but the softener half lasts only 2.9 days in Home A and 1.5 days in Home B. Unless you specifically need the 2510 valve in a home with light hardness and few people, the 64k is the better buy. Its Amazon listing did not load for our check.
+**AFWFilters Iron Pro 32k on a Fleck 2510 AiQ.** AFW sells this with 1 cubic foot of fine-mesh resin in a 9x48 tank on its larger 2510 valve, rated for iron up to 6 ppm. It holds half the resin of the Iron Pro 2 64k. The larger valve suits higher flow, but the softener half lasts only 2.9 days in Home A and 1.5 days in Home B. Unless you specifically need the 2510 valve in a home with light hardness and few people, the 64k is the better buy. Its Amazon listing did not load for our check.
 
 [Check price on Amazon](https://www.amazon.com/dp/B00JGWYRHA)
 

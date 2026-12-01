@@ -113,7 +113,7 @@ This is the only pick here made for chloramine, and catalytic carbon is what mak
 
 **Wrong for:** houses with a peak flow well above 3 gpm on chloramine, and homes with no drain or outlet near the softener. It also needs its regeneration scheduled apart from the softener's.
 
-### Aquasure Fortitude Pro: lower price, shorter rated life
+### Aquasure Fortitude Pro: shorter rated life
 
 - **What it is:** a 1.5 cubic foot KDF and GAC whole-house system with a 20 inch pleated sediment filter, per the Amazon listing title.
 - **Capacity:** up to 1,000,000 gallons or 6 years, per Aquasure's product page. Aquasure says its media removes chlorine and chloramine.

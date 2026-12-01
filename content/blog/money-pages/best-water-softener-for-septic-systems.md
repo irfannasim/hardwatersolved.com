@@ -97,7 +97,7 @@ It also regenerates with soft water from the tank in service, and it can regener
 
 **Skip it if** your household is four people or fewer. The saving over a single metered tank is small for the extra cost.
 
-## 4. AFWFilters Fleck 5600SXT 48k: Best Budget Pick
+## 4. AFWFilters Fleck 5600SXT 48k: Best Standard Fleck Pick
 
 [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162)
 

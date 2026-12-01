@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/5532838/pexels-photo-5532838.jp
 ogImageAlt: "Three pressure gauges on stainless water pipes, a reminder that a Fleck 9100SXT twin-tank softener's flow is limited by the one tank in service"
 faqs:
   - question: "Is a Fleck 9100SXT better than a 5600SXT?"
-    answer: "It is better at one thing: supplying soft water around the clock without holding back a day of reserve. Its two tanks alternate, so one is always in service, and each bed is run to exhaustion before it regenerates. For a typical family on moderately hard water, a single 5600SXT of the same resin volume costs less up front and less over ten years. The 9100SXT earns its price on heavy daily loads, very hard water or round-the-clock use."
+    answer: "It is better at one thing: supplying soft water around the clock without holding back a day of reserve. Its two tanks alternate, so one is always in service, and each bed is run to exhaustion before it regenerates. For a typical family on moderately hard water, a single 5600SXT of the same resin volume costs less over ten years. The 9100SXT earns its price on heavy daily loads, very hard water or round-the-clock use."
   - question: "Does a twin-tank softener need a reserve setting?"
     answer: "Only a small one. A twin-tank valve switches to the standby tank the moment the in-service tank's capacity is used, so it does not need to hold back a day's supply. But it regenerates the exhausted tank with soft water from the tank now in service. Pentair's SXT controller manual says that in twin-tank systems with soft-water regeneration, the reserve should be set to the volume of water used during regeneration, to prevent hard water break-through."
   - question: "Does a twin-tank softener double the flow rate?"
@@ -23,7 +23,7 @@ faqs:
     answer: "The point of a twin-tank valve is metered alternation, switching tanks when one is used up. Run on a timer, it loses that advantage. Every 9100SXT system reviewed here ships with the metered SXT control."
 ---
 
-**The Fleck 9100SXT is a twin-tank softener valve that keeps one resin tank in service while the other regenerates or waits. That gives soft water around the clock and lets each tank run to exhaustion, with no day of reserve held back.** It does not double flow, because only one tank is in service at a time. On a typical family's water, a single Fleck 5600SXT of the same resin volume costs less up front and less over ten years. The 9100SXT pays for itself only when the daily hardness load is heavy, as in a large household on very hard water, or when water is used around the clock.
+**The Fleck 9100SXT is a twin-tank softener valve that keeps one resin tank in service while the other regenerates or waits. That gives soft water around the clock and lets each tank run to exhaustion, with no day of reserve held back.** It does not double flow, because only one tank is in service at a time. On a typical family's water, a single Fleck 5600SXT of the same resin volume costs less over ten years. The 9100SXT pays for itself only when the daily hardness load is heavy, as in a large household on very hard water, or when water is used around the clock.
 
 This Fleck 9100SXT review works from Pentair's technical sheet and SXT manual, the sellers' Amazon listings and the AFWFilters store. The capacity and cost figures are worked examples. Nothing here comes from physical testing.
 

@@ -62,7 +62,7 @@ You will still see EcoPure described as Ecodyne's retail brand. That was true of
 
 Three conclusions follow.
 
-**The small cabinets are the same softener.** The EP31 and WHES30 differ by 0.01 cubic feet of resin and 400 grains. The EcoPure is rated for harder water, 110 against 95 gpg, and the Whirlpool for slightly more flow. Buy whichever is cheaper and in stock.
+**The small cabinets are the same softener.** The EP31 and WHES30 differ by 0.01 cubic feet of resin and 400 grains. The EcoPure is rated for harder water, 110 against 95 gpg, and the Whirlpool for slightly more flow. Choose on hardness and flow; the rest is the same.
 
 **The large cabinets trade resin for nothing obvious.** The WHES44 holds about 13 percent more resin, but at the middle salt dose the two are within 500 grains, and the EP42 is rated at 5,090 grains per pound at its minimum dose, the same figure Whirlpool quotes for its larger models. On paper the WHES44's extra resin shows up only at the heaviest salt setting.
 

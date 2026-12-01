@@ -21,7 +21,7 @@ faqs:
     answer: "It depends on what the well needs and what you want from the water. If an iron filter is needed either way, the two cost about the same to set up, and the choice comes down to whether you want soft water. A softener changes how soap behaves and stops spotting; a conditioner does neither. If a softener alone could handle your iron, it is usually the cheaper route."
 ---
 
-**The best salt free water softener for well water** is really a treatment train, because no mainstream salt-free conditioner is rated for raw well water with iron, manganese or sulfur. For most wells, that train is the SpringWell WSSF combo: an air-injection iron filter ahead of the FutureSoft conditioner. For iron up to 10 ppm, an AFWFilters AIS10 ahead of a FutureSoft costs less. For a well that is already clean but needs disinfection, the Aquasana Rhino well system with UV fits.
+**The best salt free water softener for well water** is really a treatment train, because no mainstream salt-free conditioner is rated for raw well water with iron, manganese or sulfur. For most wells, that train is the SpringWell WSSF combo: an air-injection iron filter ahead of the FutureSoft conditioner. For iron up to 10 ppm, an AFWFilters AIS10 ahead of a FutureSoft is the alternative, if you do the checking yourself. For a well that is already clean but needs disinfection, the Aquasana Rhino well system with UV fits.
 
 The conditioner is the cheaper half of every one of these. On a well, most of the money goes on the filter in front of it.
 
@@ -109,7 +109,7 @@ The two units have separate Amazon listings. Check the current price and availab
 - **Flow:** 10 gpm recommended peak
 - **Conditioner:** FutureSoft FS1, the same media as the SpringWell combo
 
-**Why it ranks second.** It handles more iron and manganese than the SpringWell filter, and usually costs less than the WSSF-1, even before you add a water test. For a well with 7 to 10 ppm of iron and little sulfur, it is the only pick here rated for the job.
+**Why it ranks second.** It handles more iron and manganese than the SpringWell filter. For a well with 7 to 10 ppm of iron and little sulfur, it is the only pick here rated for the job.
 
 **What you take on.** Two makers, two warranties, and nobody checking that the units suit each other. SpringWell's instructions say to contact it before installing FutureSoft on well water. Do that, with your lab results and the AIS10 specification in hand. You also arrange your own lab test and sediment filter.
 
@@ -159,4 +159,4 @@ This page answers which salt-free setup to buy. Before buying any of them, price
 - **Untested wells.** Do not buy any of these without a lab panel. The limits are too tight to guess.
 - **Very hard wells where spotting matters.** Conditioned water still spots, more so the harder it is, and only a softener prevents that.
 
-On a well, buy the filter first and treat the conditioner as the last, easy step. For most wells with iron or sulfur, the SpringWell WSSF combo is the best salt-free water softener for well water, because it arrives as a matched train after a required test. For higher iron at a lower price, the AFWFilters AIS10 ahead of a FutureSoft does the same job, if you do the checking. And if your well is already clean, the Aquasana Rhino well system adds disinfection to the scale control.
+On a well, buy the filter first and treat the conditioner as the last, easy step. For most wells with iron or sulfur, the SpringWell WSSF combo is the best salt-free water softener for well water, because it arrives as a matched train after a required test. For higher iron, the AFWFilters AIS10 ahead of a FutureSoft does the same job, if you do the checking. And if your well is already clean, the Aquasana Rhino well system adds disinfection to the scale control.
