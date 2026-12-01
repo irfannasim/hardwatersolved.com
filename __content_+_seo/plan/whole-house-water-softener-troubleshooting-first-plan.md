@@ -3368,6 +3368,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Measurement method from the USGS National Field Manual: CO2 degassing raises a standing sample's pH, the 15-minute pH holding time, low-mineral water, and a ±0.1 too-close-to-the-line check, in two SVGs
 - **Links:** up H5 (water-softener-for-well-water); across low-ph-well-water-treatment, interpreting-ph-and-hardness-together, home-water-test-vs-lab-test, does-a-water-softener-change-ph, how-to-test-well-water-hardness; commercial best-acid-neutralizers-for-well-water
 
+### 378. Water Softener Tripping a Breaker or GFCI: What It Means and What to Check ✅ Published — 2026-12-01 — /blog/water-softener-tripping-breaker-or-gfci/
+- **Publish in:** Batch 3
+- **Hub:** H4
+- **Funnel role:** Safety-first troubleshooting spoke; clears or implicates the softener with one test and hands electrical faults to an electrician
+- **Search intent:** The softener keeps tripping a GFCI outlet or breaker; is the softener the cause and what can the owner safely check
+- **Focus keyword:** `water softener tripping breaker`
+- **Meta title:** `Water Softener Tripping a Breaker or GFCI? 2 Safe Tests`
+- **Slug:** `/blog/water-softener-tripping-breaker-or-gfci/`
+- **Meta description:** `Water softener tripping a breaker or GFCI? One unplug test shows if the softener is the cause; the timing of the trip points to the part. Safe checks only.`
+- **Source:** Search Console proposal item 8
+- **Unique angle:** From the Pentair and Clack manuals, only the plug-in transformer sees household voltage; an unplug-and-reset test and trip timing decide the next step, with owner-safe checks only and a sourced owner/technician/electrician table, in two SVGs
+- **Links:** up H4 (water-softener-not-using-salt); across water-softener-error-code-or-blank-display, water-softener-keeps-losing-settings, water-softener-plumbing-bonding-and-grounding, water-softener-after-basement-flooding, softener-in-basement-garage-crawl-space-or-closet, when-to-call-a-water-softener-technician
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

@@ -137,7 +137,7 @@ If you want to do the manual regeneration properly and use it as a check at the 
 
 ## Keeping It From Happening Again
 
-**Use an uninterrupted outlet.** Both the Fleck and Clack installation sections tell installers to be certain the outlet is uninterrupted. A softener plugged into a switched outlet, or sharing a circuit with something that trips often, gets far more outages than the house does.
+**Use an uninterrupted outlet.** Both the Fleck and Clack installation sections tell installers to be certain the outlet is uninterrupted. A softener plugged into a switched outlet, or sharing a circuit with something that trips often, gets far more outages than the house does. If it is the softener's own GFCI or breaker that keeps going, [find out why it is tripping](/blog/water-softener-tripping-breaker-or-gfci/) first.
 
 **Consider a surge protector or small UPS where outages are frequent.** A softener control draws very little power, so a small unit can carry it through the short blips that cause most clock resets. This is a convenience, not a requirement, and it does not replace a dead internal backup.
 

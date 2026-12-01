@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="wtb-title wtb-desc">
+<title id="wtb-title">Water softener tripping a GFCI or breaker: decision chart of what to check</title>
+<desc id="wtb-desc">Decision chart for a water softener that keeps tripping a GFCI outlet or circuit breaker. Unplug the softener and reset once; if it still trips, the softener is not the cause. If it holds, when it trips after plugging back in (at plug-in, during regeneration or randomly) points to the transformer, water reaching the plug, another load, or moisture and cord damage.</desc>
+<defs>
+<marker id="wtb-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#52697a"/></marker>
+</defs>
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Softener tripping a GFCI or breaker: what to check</text>
+
+<!-- Step 1 -->
+<rect class="box" x="30" y="60" width="440" height="76" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="250" y="84" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Step 1: unplug the softener's transformer</text>
+<text x="250" y="105" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Reset the GFCI or breaker once, nothing else changed.</text>
+<text x="250" y="125" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Does it trip again anyway?</text>
+
+<!-- Not the softener -->
+<rect class="box" x="530" y="60" width="200" height="76" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="630" y="84" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Not the softener</text>
+<text x="630" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Outlet, wiring or another</text>
+<text x="630" y="124" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">load: call an electrician</text>
+<path class="ln" d="M470,98 H528" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<text x="499" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Yes</text>
+
+<!-- Step 2 -->
+<path class="ln" d="M250,136 H250 V178" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<text x="262" y="163" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No, it holds</text>
+<rect class="box" x="30" y="180" width="700" height="44" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="380" y="208" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Step 2: plug the softener back in. When does it trip?</text>
+
+<path class="ln" d="M140,224 V252" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<path class="ln" d="M380,224 V252" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<path class="ln" d="M620,224 V252" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+
+<!-- Column headers -->
+<rect class="box" x="30" y="254" width="220" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="140" y="275" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">At plug-in</text>
+<text x="140" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">trips straight away</text>
+<rect class="box" x="270" y="254" width="220" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="380" y="275" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">During regeneration</text>
+<text x="380" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">while water is moving</text>
+<rect class="box" x="510" y="254" width="220" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="620" y="275" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Randomly</text>
+<text x="620" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">damp days, after rain</text>
+
+<path class="ln" d="M140,304 V326" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<path class="ln" d="M380,304 V326" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<path class="ln" d="M620,304 V326" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+
+<!-- Likely cause -->
+<rect class="box" x="30" y="328" width="220" height="84" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="140" y="349" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">LIKELY CAUSE</text>
+<text x="140" y="369" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Failed transformer, or a</text>
+<text x="140" y="387" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">wet or damaged plug,</text>
+<text x="140" y="405" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">cord or receptacle</text>
+<rect class="box" x="270" y="328" width="220" height="84" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="380" y="349" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">LIKELY CAUSE</text>
+<text x="380" y="369" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Drain splash or brine</text>
+<text x="380" y="387" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">overflow reaching the plug,</text>
+<text x="380" y="405" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">or a pump on the same circuit</text>
+<rect class="box" x="510" y="328" width="220" height="84" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="620" y="349" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">LIKELY CAUSE</text>
+<text x="620" y="369" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Damp or condensation at</text>
+<text x="620" y="387" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">the outlet, or a cord that</text>
+<text x="620" y="405" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">is pinched or chewed</text>
+
+<path class="ln" d="M140,412 V434" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<path class="ln" d="M380,412 V434" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+<path class="ln" d="M620,412 V434" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wtb-ah)"/>
+
+<!-- Owner-safe check -->
+<rect class="box" x="30" y="436" width="220" height="84" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="140" y="457" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">SAFE CHECK</text>
+<text x="140" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Look for water and scorch</text>
+<text x="140" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">marks; try a transformer</text>
+<text x="140" y="513" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">of the same rating</text>
+<rect class="box" x="270" y="436" width="220" height="84" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="380" y="457" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">SAFE CHECK</text>
+<text x="380" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Watch a manual regeneration</text>
+<text x="380" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">from a dry spot; find the</text>
+<text x="380" y="513" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">water or the other load</text>
+<rect class="box" x="510" y="436" width="220" height="84" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="620" y="457" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">SAFE CHECK</text>
+<text x="620" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Inspect the cord; keep plug</text>
+<text x="620" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">and transformer dry and</text>
+<text x="620" y="513" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">clear of the floor</text>
+
+<!-- Key -->
+<rect class="box" x="30" y="544" width="340" height="50" rx="8" fill="#ffffff" stroke="#0b2f4a" stroke-width="1.5"/>
+<text x="200" y="565" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">GFCI tripped = leakage to ground</text>
+<text x="200" y="584" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">think water or damaged insulation</text>
+<rect class="box" x="390" y="544" width="340" height="50" rx="8" fill="#ffffff" stroke="#0b2f4a" stroke-width="1.5"/>
+<text x="560" y="565" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Breaker tripped = too much current</text>
+<text x="560" y="584" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">think other loads, a short or a failed part</text>
+
+<text x="380" y="622" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">Burning smell, scorch marks, a shock or water at the outlet: stop and call an electrician</text>
+</svg>

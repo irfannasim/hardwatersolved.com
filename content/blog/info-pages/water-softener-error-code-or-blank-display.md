@@ -94,7 +94,7 @@ A dark display is not a code. It means the board is not powered or cannot drive 
 **Work outward from the wall:**
 
 1. **The breaker or fuse.** Softeners share circuits with basement and garage equipment. Whirlpool's WHES40 troubleshooting lists blown fuses and tripped circuit breakers among the causes of a blank display.
-2. **A GFCI outlet upstream** that has tripped and taken the softener outlet with it.
+2. **A GFCI outlet upstream** that has tripped and taken the softener outlet with it. If it trips again as soon as you reset it, work out [why the softener keeps tripping a breaker or GFCI](/blog/water-softener-tripping-breaker-or-gfci/) before going further.
 3. **A switched outlet.** Culligan's guides specifically tell owners to make sure the outlet is not controlled by a wall switch that has been turned off.
 4. **The transformer.** Most controls run on low voltage from a plug-in transformer. A lamp working in the outlet does not prove the transformer is delivering power; if you have a meter, check its output against the rating printed on it.
 5. **The cable and plug at the board.** A cable pulled half out of its socket gives exactly the same blank screen as a dead board.

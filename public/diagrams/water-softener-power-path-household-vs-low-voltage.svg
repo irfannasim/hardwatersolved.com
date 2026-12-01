@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="wpv-title wpv-desc">
+<title id="wpv-title">Water softener power path: household-voltage side vs low-voltage side</title>
+<desc id="wpv-desc">Power path of an electric water softener from the breaker, through house wiring and the receptacle, to the plug-in transformer and then by a low-voltage cord to the control board and motor. The breaker and any GFCI sit on the household-voltage side; owner checks stop at the receptacle face, and the panel and wiring are electrician work.</desc>
+<defs>
+<marker id="wpv-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b2f4a"/></marker>
+</defs>
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Where the softener meets household voltage</text>
+
+<!-- Voltage bands -->
+<rect class="box" x="30" y="58" width="480" height="62" rx="6" fill="#f8fafc" stroke="#0b2f4a" stroke-width="1.5"/>
+<text x="270" y="83" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Household voltage (120 V AC)</text>
+<text x="270" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">The breaker and any GFCI can only see current on this side</text>
+<rect class="box" x="530" y="58" width="200" height="62" rx="6" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="630" y="78" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3a5a72">Low voltage</text>
+<text x="630" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">24 V AC: Fleck SXT, Pentair</text>
+<text x="630" y="113" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">15 V DC: Clack WS1</text>
+
+<!-- Chain -->
+<rect class="box" x="30" y="150" width="100" height="84" rx="8" fill="#f1f5f9" stroke="#3a5a72" stroke-width="2"/>
+<text x="80" y="178" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Breaker</text>
+<text x="80" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(may be a</text>
+<text x="80" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">GFCI breaker)</text>
+<rect class="box" x="160" y="150" width="100" height="84" rx="8" fill="#f1f5f9" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="187" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">House</text>
+<text x="210" y="206" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">wiring</text>
+<rect class="box" x="290" y="150" width="100" height="84" rx="8" fill="#f1f5f9" stroke="#3a5a72" stroke-width="2"/>
+<text x="340" y="178" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Receptacle</text>
+<text x="340" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(may be a</text>
+<text x="340" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">GFCI outlet)</text>
+<rect class="box" x="420" y="150" width="100" height="84" rx="8" fill="#f1f5f9" stroke="#3a5a72" stroke-width="2"/>
+<text x="470" y="187" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Plug-in</text>
+<text x="470" y="206" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">transformer</text>
+<rect class="box" x="630" y="150" width="100" height="84" rx="8" fill="#f1f5f9" stroke="#3a5a72" stroke-width="2"/>
+<text x="680" y="178" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Board and</text>
+<text x="680" y="197" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">motor</text>
+<text x="680" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">in the valve</text>
+
+<path class="ln" d="M130,192 H158" fill="none" stroke="#0b2f4a" stroke-width="3" marker-end="url(#wpv-ah)"/>
+<path class="ln" d="M260,192 H288" fill="none" stroke="#0b2f4a" stroke-width="3" marker-end="url(#wpv-ah)"/>
+<path class="ln" d="M390,192 H418" fill="none" stroke="#0b2f4a" stroke-width="3" marker-end="url(#wpv-ah)"/>
+<path class="ln" d="M520,207 H628" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#wpv-ah)"/>
+<text x="575" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">low-voltage</text>
+<text x="575" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">cord</text>
+
+<!-- Who does what -->
+<rect class="box" x="30" y="262" width="230" height="70" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="145" y="287" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">Electrician only</text>
+<text x="145" y="307" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Panel, wiring, and the</text>
+<text x="145" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">inside of any outlet box</text>
+<rect class="box" x="290" y="262" width="440" height="70" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="510" y="287" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#15803d">Owner checks</text>
+<text x="510" y="307" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">TEST and RESET buttons, unplug, look for water or damage,</text>
+<text x="510" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">keep everything dry, swap in a transformer of the same rating</text>
+
+<text x="30" y="365" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Voltages from the Pentair Fleck 5600SXT, Pentair whole-house and Clack WS1 manuals.</text>
+<text x="30" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Check the rating label on your own transformer; other valves differ.</text>
+</svg>
