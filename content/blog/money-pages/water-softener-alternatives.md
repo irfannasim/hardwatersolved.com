@@ -61,7 +61,6 @@ Read it row by row. If your main complaint sits on a row with no "Yes", no alter
 - **Does not fix:** spotting, lather, laundry, skin feel
 - **Limits:** up to 30 gpg; pH 6.5 to 8.5; iron 0.3 ppm and manganese 0.05 ppm maximum; free chlorine under 2 ppm
 - **Upkeep:** scale cartridge every 3 years or 250,000 gallons; carbon block about yearly
-- **Seller:** sold on Amazon by Amazon.com on 1 October 2026
 
 [Check price on Amazon](https://www.amazon.com/dp/B01H273O4M)
 

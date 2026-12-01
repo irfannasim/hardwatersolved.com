@@ -124,7 +124,7 @@ This is where the comparison is hardest to price. Prices are not listed here bec
 
 | Item | 5600SXT | 7000SXT |
 |---|---|---|
-| Complete system on Amazon, 2 Oct 2026 | 48,000 and 64,000-grain listings active | Listings unavailable |
+| Complete system linked on this page | 48,000 and 64,000-grain | None |
 | Brine piston | Part 60032 | Part 60016-01, the dearer part |
 | Seal and spacer kit | Kit 60125 | Kit 61438 |
 | Plumbing | Usually 3/4 or 1 in | 1-1/4 in fittings and bypass to use the flow |
@@ -138,21 +138,21 @@ The hidden costs are around the valve, not in it:
 
 For context, a complete 5600SXT 64,000-grain system costs somewhat more than the 48,000-grain one from the same seller. Budget for a 7000SXT system on a 13 or 14 inch tank to cost meaningfully more than that, and get a written quote that names the tank size, resin volume and piston type.
 
-## Amazon Listings Checked on 2 October 2026
+## Amazon Listings
 
-| Product | Amazon status | Amazon |
-|---|---|---|
-| AFWFilters Fleck 5600SXT 48,000-grain, 10 x 54 in | Listing active | [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162) |
-| Fleck 5600SXT 64,000-grain "high flow", 12 x 48 in | Listing active | [Check price on Amazon](https://www.amazon.com/dp/B004GET6Z6) |
-| Fleck 7000SXT 48,000-grain, 10 x 54 in | Currently unavailable | Dropped |
-| Fleck 7000SXT 64,000-grain, 12 x 52 in | Currently unavailable | Dropped |
-| Fleck 7000 80,000-grain, 1.25 in, 2.5 cu ft | Currently unavailable | Dropped |
+| Product | Amazon |
+|---|---|
+| AFWFilters Fleck 5600SXT 48,000-grain, 10 x 54 in | [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162) |
+| Fleck 5600SXT 64,000-grain "high flow", 12 x 48 in | [Check price on Amazon](https://www.amazon.com/dp/B004GET6Z6) |
+| Fleck 7000SXT 48,000-grain, 10 x 54 in | Not linked |
+| Fleck 7000SXT 64,000-grain, 12 x 52 in | Not linked |
+| Fleck 7000 80,000-grain, 1.25 in, 2.5 cu ft | Not linked |
 
 **AFWFilters Fleck 5600SXT 48k.** The pick for most homes under about 10 gpm at their busiest. 1.5 cubic feet of resin in a 10 x 54 inch Pentair tank, a bypass with a 1-inch yoke, and AFWFilters' standard 5-year valve and 10-year tank terms. AFWFilters also sells a 10% crosslink resin version for chlorinated water.
 
 **Fleck 5600SXT 64k on a 12 inch tank.** The largest tank a 5600SXT is rated to serve, so the most flow the smaller valve can deliver. The listing's "up to 16 gpm" claim runs ahead of what a 12-inch bed carries at its peak design rate; plan on about 12.
 
-**The 7000SXT listings.** All three showed as unavailable with no restock date. Two of them paired the big valve with tanks a 5600SXT already serves. If you need a 7000SXT, buy it from a water treatment dealer or specialist who will size the tank to it, and ask for the piston type, tank diameter and drain line flow control in writing.
+**The 7000SXT listings.** None of the three is linked here. Two of them paired the big valve with tanks a 5600SXT already serves. If you need a 7000SXT, buy it from a water treatment dealer or specialist who will size the tank to it, and ask for the piston type, tank diameter and drain line flow control in writing.
 
 ## Which Valve for Your House
 

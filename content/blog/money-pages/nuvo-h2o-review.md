@@ -27,7 +27,7 @@ faqs:
 
 ## The Nuvo H2O Range
 
-The Home, Manor and Home Duo are listed on Amazon. We could not confirm on 1 October 2026 that the Manor Trio is available on Amazon, so it is not linked. It was seen at Lowe's in late September (see below).
+The Home, Manor and Home Duo are linked in the table below. The Manor Trio is not linked. It was seen at Lowe's in late September (see below).
 
 | System | For | Cartridge life (product page) | Amazon |
 |---|---|---|---|

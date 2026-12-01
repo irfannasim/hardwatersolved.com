@@ -2,7 +2,7 @@
 title: "Whirlpool Water Softener Review: Who Makes It, What the Warranty Covers, and Where to Buy It Now"
 seoTitle: "Whirlpool Water Softener Review: 5 Big-Box Facts Checked"
 seoDescription: "This Whirlpool water softener review covers what you get at the big-box price, who makes it under licence, parts availability and typical lifespan."
-excerpt: "Whirlpool doesn't build its water softeners. Water Channel Partners of Eagan, Minnesota makes and warrants them under licence, and the same company sells EcoPure softeners under its own name. This review traces the licence, compares the warranty tiers from the current warranty documents, restates each model's capacity at a realistic salt dose, and checks parts supply and Amazon availability on 1 October 2026."
+excerpt: "Whirlpool doesn't build its water softeners. Water Channel Partners of Eagan, Minnesota makes and warrants them under licence, and the same company sells EcoPure softeners under its own name. This review traces the licence, compares the warranty tiers from the current warranty documents, restates each model's capacity at a realistic salt dose, and checks parts supply and the closest alternatives on Amazon."
 date: "2026-10-01"
 author: "Irfan Nasim"
 category: "Reviews"
@@ -20,14 +20,14 @@ faqs:
   - question: "Do I have to buy Whirlpool cleanser to keep the warranty?"
     answer: "Not for the base warranty. You need it only for the extension. The current WHES30 and WHES33 manual extends the 1-year full warranty to 5 years if you use one bottle of Whirlpool WHE-WSC cleanser every four months and keep proof of purchase. PRO models extend from 2 years to as much as 10 years on the same basis. Any other additive does not count."
   - question: "Is a Whirlpool water softener available on Amazon?"
-    answer: "Not on 1 October 2026. The WHES18, WHES30, WHES33 and WHES48 listings showed as currently unavailable, and the WHES40E listing no longer existed. The closest Amazon alternative from the same maker is Water Channel Partners' own EcoPure EPH130; check Amazon for current availability."
+    answer: "Check Amazon for current availability; Whirlpool softeners are also sold through home-improvement stores. The closest Amazon alternative from the same maker is Water Channel Partners' own EcoPure EPH130; check Amazon for current availability."
 ---
 
-This **Whirlpool water softener review** answers the question the box does not: Whirlpool doesn't make it. **Water Channel Partners** of Eagan, Minnesota manufactures and warrants Whirlpool softeners under licence, and sells the same kind of single-tank cabinet softener under its own **EcoPure** brand. What you get at the big-box price is an NSF-certified, very salt-efficient cabinet unit. Its full warranty is short unless you keep buying Whirlpool's cleanser, and parts are sold under Whirlpool part numbers. One more thing changed this year: on 1 October 2026 none of the Whirlpool softener listings on Amazon had an active offer.
+This **Whirlpool water softener review** answers the question the box does not: Whirlpool doesn't make it. **Water Channel Partners** of Eagan, Minnesota manufactures and warrants Whirlpool softeners under licence, and sells the same kind of single-tank cabinet softener under its own **EcoPure** brand. What you get at the big-box price is an NSF-certified, very salt-efficient cabinet unit. Its full warranty is short unless you keep buying Whirlpool's cleanser, and parts are sold under Whirlpool part numbers.
 
 **Who it suits:** a small to mid-sized household on city or low-iron well water that wants a certified, efficient, compact cabinet. **Who should look elsewhere:** households that regularly draw more than about 8 gpm (unless they buy the WHES48 or WHEC46), and owners who won't keep the cleanser schedule the long warranty depends on.
 
-**Alternatives you can buy online.** These are not Whirlpool products. More options are under [Amazon status and three alternatives](#amazon-status-and-three-alternatives).
+**Alternatives you can buy online.** These are not Whirlpool products. More options are under [three alternatives on Amazon](#three-alternatives-on-amazon).
 
 | Alternative | How it compares | Amazon |
 |---|---|---|
@@ -40,7 +40,7 @@ This **Whirlpool water softener review** answers the question the box does not: 
 2. **Certification:** eight current models listed to NSF/ANSI 44.
 3. **Capacity:** each model's number is its capacity at the **maximum** salt dose. At a middle dose expect 15 to 20 percent less.
 4. **Warranty:** 1 or 2 years of full cover, extendable to 5 or 10 years only with registration and regular cleanser purchases. Aftermarket parts void it.
-5. **Availability:** no active Whirlpool softener offer on Amazon on 1 October 2026.
+5. **Parts and labor:** the warrantor ships replacement parts to your home; labor after the first year is not covered under the standard terms.
 
 > **How this review was built.** It is built from documents rather than a unit on a bench. The sources are Whirlpool's product pages, the current WHES30 and WHES33 owner's manual (revision H, January 2025), Whirlpool's extended-warranty page, NSF's public listings and the Amazon listings. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
@@ -146,15 +146,7 @@ The compromises are the cabinet's. Most models are certified at about 8 gpm. Res
 
 Prices are not quoted here because they change often. Check the price at your local home-improvement store against the alternatives below.
 
-## Amazon Status and Three Alternatives
-
-| Listing | Status, 1 Oct 2026 |
-|---|---|
-| Whirlpool WHES18 | Currently unavailable |
-| Whirlpool WHES30 | Currently unavailable |
-| Whirlpool WHES33 | Currently unavailable |
-| Whirlpool WHES40E | Listing no longer exists |
-| Whirlpool WHES48 | Currently unavailable |
+## Three Alternatives on Amazon
 
 These three are the closest alternatives on Amazon. Check Amazon for current availability:
 
@@ -176,6 +168,5 @@ These three are the closest alternatives on Amazon. Check Amazon for current ava
 - **Owners who won't keep the cleanser schedule** but expect the long warranty printed on the box.
 - **Anyone planning to repair with cheap third-party parts** while the unit is under warranty.
 - **Wells with iron above the model's rating,** or any iron with the WHES18 or WHESFC.
-- **Buyers who want to order on Amazon this month.**
 
 For a small to mid-sized household on city or low-iron well water, a Whirlpool cabinet softener is a certified, efficient and compact choice. Just know who you are buying from and what the warranty actually requires. If you are still deciding whether to soften at all, start with [salt-based vs salt-free water treatment](/blog/salt-based-vs-salt-free-water-treatment/).

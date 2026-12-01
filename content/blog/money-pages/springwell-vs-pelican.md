@@ -145,7 +145,7 @@ A softener with a widely stocked valve can be serviced by any water treatment te
 
 ## Amazon Alternatives to Pelican
 
-None of the four systems had an active Amazon offer. These are the closest equivalents we could confirm on 2 October 2026:
+These are the closest equivalents on Amazon. Check Amazon for current availability:
 
 1. **Aquasure Harmony 48,000-grain softener.** Also sold at Aquasure's own store. A two-tank metered softener with 1.5 cubic feet of resin and a proprietary valve. [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
 2. **DuraWater 48,000-grain Fleck 5600SXT system.** 1.5 cubic feet of resin on a Fleck valve that most technicians can service, which neither brand's softener offers. [Check price on Amazon](https://www.amazon.com/dp/B010MR6T2I)

@@ -18,9 +18,9 @@ faqs:
   - question: "Is the Pelican water softener NSF certified?"
     answer: "We found no NSF/ANSI 44 listing under the Pelican trade name in NSF's public listings, current as of 30 September 2026. NSF/ANSI 44 covers ion-exchange softeners, so it would apply to the salt-based unit, not to NaturSoft. NaturSoft's listings cite a 99.6 percent result attributed to DVGW, but the wording does not identify a W 512 certificate we could check."
   - question: "What is a good alternative to the Pelican salt-based softener?"
-    answer: "On Amazon, the Aquasure Harmony 48,000-grain softener and the DuraWater 48,000-grain Fleck 5600SXT system were both available on 1 October 2026. Both are two-tank, metered, salt-based systems of similar size to the Pentair 35921. Check resin volume, valve and warranty against your water test before choosing."
+    answer: "On Amazon, the closest equivalents are the Aquasure Harmony 48,000-grain softener and the DuraWater 48,000-grain Fleck 5600SXT system; check Amazon for current availability. Both are two-tank, metered, salt-based systems of similar size to the Pentair 35921. Check resin volume, valve and warranty against your water test before choosing."
   - question: "What is a good alternative to Pelican NaturSoft?"
-    answer: "The Watts Premier OneFlow Plus, sold on Amazon by Amazon.com, was the closest equivalent we could confirm on 1 October 2026. It pairs a scale-prevention cartridge rated for 250,000 gallons or three years with a 20-micron carbon block. Like NaturSoft, it reduces scale without softening, and it needs the same clean, iron-free water."
+    answer: "The Watts Premier OneFlow Plus is the closest equivalent on Amazon. It pairs a scale-prevention cartridge rated for 250,000 gallons or three years with a 20-micron carbon block. Like NaturSoft, it reduces scale without softening, and it needs the same clean, iron-free water."
 ---
 
 This **Pelican water softener review** has to start with availability, because the answer to "which Pelican should I buy?" changed this year. On 1 October 2026, every Pelican and Pentair-branded softener and NaturSoft listing we checked on Amazon showed "Currently unavailable", and pelicanwater.com was refusing connections. On paper the two lines were good at different jobs. The salt-based unit, sold on Amazon as the Pentair 35921, is a 48,600-grain softener that removes hardness. NaturSoft is a salt-free conditioner that leaves hardness in and aims to stop scale. Pick the line your water test points to, then buy the equivalent that is actually for sale.
@@ -111,7 +111,7 @@ The running cost is low but not zero: a prefilter cartridge roughly twice a year
 
 ## Three Verified Alternatives on Amazon
 
-Because no Pelican product had an active Amazon offer, these are the closest equivalents we could confirm on 1 October 2026.
+These are the closest equivalents on Amazon. Check Amazon for current availability.
 
 **Instead of the salt-based Pelican:**
 
