@@ -84,7 +84,7 @@ Run those limits against three realistic usage levels:
 
 Waterdrop's own comparison table quotes an average annual filter cost that matches the time-limit schedule above, so the brand's figure is honest for most homes. It does not cover heavy use.
 
-**Two things move these numbers.** Subscription pricing on Waterdrop's store takes about 5% off. The bigger risk is the RO filter wearing out early. It is the dearest of the three cartridges, so every year it falls short of 24 months adds noticeably to the bill. Hard water is the usual reason.
+**What moves these numbers most** is the RO filter wearing out early. It is the dearest of the three cartridges, so every year it falls short of 24 months adds noticeably to the bill. Hard water is the usual reason.
 
 ## Reading the TDS Faucet: What a Rising Number Means
 

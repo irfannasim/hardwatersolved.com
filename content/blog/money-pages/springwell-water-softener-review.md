@@ -178,8 +178,6 @@ Resin is not named among the lifetime "covered items" for the salt-based softene
 | Bypass valve | Sold separately; recommended |
 | Filter + salt softener combo (CSS1 / CSS4 / CSS+), direct | Adds a SpringWell whole-house carbon filter |
 
-SpringWell's prices show a permanent-looking discount from list, so treat the sale price as the real price.
-
 For context, a generic online 48,000-grain softener on a Fleck 5600SXT valve from the larger online sellers costs considerably less than the SpringWell SS4. The extra buys a newer app-based head, a longer stated warranty on tanks and valves, SpringWell's phone support, and a larger service flow rating. It does not buy more resin. Whether that premium is worth it comes down to how much the warranty and support matter to you against having a valve any local technician can service.
 
 ### Installing it yourself

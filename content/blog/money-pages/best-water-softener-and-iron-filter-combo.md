@@ -23,7 +23,7 @@ faqs:
 
 The **best water softener and iron filter combo** depends on which half has to work harder. For dissolved, clear-water iron up to about 5 ppm, a single-tank fine-mesh unit does both jobs: the AFWFilters Iron Pro 2 64k for most families, the Iron Pro 48k for smaller homes and the Iron Pro 80k for big or very hard ones. For rusty water, sulfur or heavier iron, a true two-stage package such as SpringWell's well filter and softener combo puts a separate iron filter ahead of the softener.
 
-Every package has two halves, and both have to suit your water. Below, each one is checked twice: is the iron half right for your iron form, and is the softener half sized for hardness plus the iron it carries? Two of the packages on sale have a half that is smaller than the price suggests.
+Every package has two halves, and both have to suit your water. Below, each one is checked twice: is the iron half right for your iron form, and is the softener half sized for hardness plus the iron it carries? Two of the packages sold online have a half that is smaller than the package suggests.
 
 ## Best Water Softener and Iron Filter Combos at a Glance
 

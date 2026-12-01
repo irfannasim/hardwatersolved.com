@@ -97,7 +97,7 @@ A 6-stage, 75 GPD tank system with a 3.2-gallon tank and iSpring's top-mounted f
 
 **What it skimps on.** Its certification covers TDS only. The marketing lists far more, including fluoride, lead and PFAS, without a listing to back those claims.
 
-**Buy it if** you want certified RO with a taste-improving mineral stage at the lowest price, on softened or moderately hard city water.
+**Buy it if** you want certified RO with a taste-improving mineral stage on a budget, on softened or moderately hard city water.
 
 ## 2. Home Master TMAFC: Most Remineralization, No System Listing
 

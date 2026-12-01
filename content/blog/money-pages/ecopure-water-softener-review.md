@@ -137,8 +137,6 @@ Things that shorten an EcoPure's life:
 - **Iron near the rating,** which fouls the resin and the valve faster.
 - **Pressure above 125 psi or freezing,** both of which void the warranty.
 
-On Amazon, the EP31 averaged 4.1 out of 5 from 100 ratings and the EPHS 4.0 from 131 on 2 October 2026.
-
 ## Who an EcoPure Softener Is Wrong For
 
 - **Households that regularly draw more than about 8 gpm.** All three are cabinet units with flow to match. Our comparison of [single-tank and twin-tank softeners](/blog/single-tank-vs-twin-tank-water-softeners/) covers the alternatives.

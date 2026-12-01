@@ -44,7 +44,7 @@ How softeners behave on wells in general, including the full test panel and trea
 | Dissolved iron | What to buy | Pick | Amazon |
 |---|---|---|---|
 | Under 1 ppm | Fine-mesh softener, 1.5 cu ft for most homes | AFWFilters Iron Pro 48k | [Check price on Amazon](https://www.amazon.com/dp/B075ZFYTNH) |
-| Under 1 ppm, lowest cost | Fine-mesh softener with sediment pre-filter | Aquasure Harmony 48k fine mesh + pre-filter | [Check price on Amazon](https://www.amazon.com/dp/B0855SBJ7D) |
+| Under 1 ppm, budget option | Fine-mesh softener with sediment pre-filter | Aquasure Harmony 48k fine mesh + pre-filter | [Check price on Amazon](https://www.amazon.com/dp/B0855SBJ7D) |
 | 1 to 3 ppm | Fine-mesh softener, larger bed, shorter cycles | AFWFilters Iron Pro 2 64k | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
 | 1 to 3 ppm, large household | Same, 2.5 cu ft in a 13 in tank | AFWFilters Iron Pro 2 80k | [Check price on Amazon](https://www.amazon.com/dp/B075ZH2TDR) |
 | Over 3 ppm, or rusty water | Iron filter first, then a softener sized on hardness | None of these alone | – |

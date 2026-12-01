@@ -96,7 +96,7 @@ The Amazon listing is the SpringWell well water filter + FutureSoft combo. The A
 
 **Watch for:** the drain and power. SpringWell's iron filter page describes an automated nightly backwash. Plan for a drain line and an outlet, even though the conditioner half needs neither. On a low-yield well, ask how much water each backwash uses.
 
-## 2. AFWFilters AIS10 + FutureSoft: Best for Higher Iron, at the Lowest Cost
+## 2. AFWFilters AIS10 + FutureSoft: Best for Higher Iron, as Two Separate Units
 
 The two units have separate Amazon listings. Check the current price and availability of each before you order:
 

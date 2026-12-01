@@ -147,7 +147,7 @@ If you travel solo with limited storage, On The Go's 8,000-grain standard model 
 
 The other name RVers compare is the Flow-Pur RV-Pro 10,000 (M7002). It is a 10,000-grain unit, 20.25 inches tall and 24 lb, with garden-hose connections and a multi-port drain valve, and it also regenerates with table salt. On 2 October 2026 one outdoor retailer listed it but was sold out, and we could not confirm current stock elsewhere.
 
-On paper the comparison is short. The On The Go double holds 16,000 grains against 10,000, so it goes about 60 percent longer between regenerations, and it cost less at its maker's sale price when we checked. The RV-Pro is lighter and slightly shorter. Unless storage is the deciding factor, the double is the better buy, and that is before availability.
+On paper the comparison is short. The On The Go double holds 16,000 grains against 10,000, so it goes about 60 percent longer between regenerations. The RV-Pro is lighter and slightly shorter. Unless storage is the deciding factor, the double is the better buy, and that is before availability.
 
 ## Who the On The Go Softener Is Wrong For
 

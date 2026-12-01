@@ -36,7 +36,7 @@ The **best 32,000 grain water softener** for most small homes is a metered unit 
 | Pick | Best for | Valve | Resin | Amazon |
 |---|---|---|---|---|
 | AFWFilters Fleck 5600SXT 32k, 10% resin | Chlorinated city water | Fleck 5600SXT | 1.0 cu ft, 10% crosslink | [Check price on Amazon](https://www.amazon.com/dp/B071JCX9NK) |
-| Aquasure Harmony 32k | Lowest price | Aquasure "Aquatrol" metered | About 1.0 cu ft in an 8×44 tank | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
+| Aquasure Harmony 32k | Budget pick | Aquasure "Aquatrol" metered | About 1.0 cu ft in an 8×44 tank | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
 | SoftPro Elite 32k | Lowest salt use, septic | Upflow metered | 10% crosslink | [Check price on Amazon](https://www.amazon.com/dp/B07KY432XV) |
 | DuraWater Fleck 5600SXT 32k | Clean well water, no chlorine | Fleck 5600SXT | 1.0 cu ft high-capacity (standard) | [Check price on Amazon](https://www.amazon.com/dp/B010E88YBE) |
 | Oceanic Fleck 5800SXT 32k | Newer Fleck valve | Fleck 5800SXT | 1.0 cu ft, 10% crosslink | [Check price on Amazon](https://www.amazon.com/dp/B077BNRG9B) |
@@ -102,7 +102,7 @@ The Harmony is usually the least expensive complete 32k system here. It uses Aqu
 
 Two details from the [Harmony owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf) matter. First, its worked programming example divides the full 32,000 grains by your hardness, so following it literally overstates the capacity unless you run the higher salt setting. Program from about 20,000 instead. Second, the warranty runs 5 years on the valve, electronics and resin only if you register within 60 days. Without registration it is 2 years. Resin and internal valve parts are not covered when the softener is used to remove iron or manganese, or on water with very high chlorine.
 
-- **Good:** lowest price, metered, 10-year tank warranty.
+- **Good:** budget pick, metered, 10-year tank warranty.
 - **Watch:** narrower 8-inch tank means less flow, and the proprietary valve means parts come from Aquasure only.
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L)

@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/7019305/pexels-photo-7019305.jp
 ogImageAlt: "Shopper with a cart reading the labels on a long run of warehouse shelves, comparing products the way a budget water softener buyer compares boxes"
 faqs:
   - question: "What is the cheapest water softener worth buying?"
-    answer: "Among units currently listed on Amazon, the Aquasure Harmony Lite cabinet and the Aquasure Harmony 32,000-grain two-tank are the lowest-cost softeners we would buy. Both are metered, both carry five years of valve and resin cover once registered, and Aquasure lists every major replacement part with a price. A cheaper unit is only cheaper if you can still repair it in year six."
+    answer: "Among the units we could fully cost, the Aquasure Harmony Lite cabinet and the Aquasure Harmony 32,000-grain two-tank are the budget softeners we would buy. Both are metered, both carry five years of valve and resin cover once registered, and Aquasure lists every major replacement part with a price. A cheaper unit is only cheaper if you can still repair it in year six."
   - question: "Is a cheap water softener a waste of money?"
     answer: "Not usually. Over ten years, salt, regeneration water and power cost a family of four on 15 gpg water about $1,830, far more than a budget softener costs to buy. A cheap metered unit uses about the same salt as an expensive one of the same resin volume. The risk with cheap units is not the running cost. It is a proprietary valve whose parts stop being sold."
   - question: "How much should I spend on a water softener?"
@@ -21,7 +21,7 @@ faqs:
     answer: "Typically eight to fifteen years, depending on chlorine, iron and maintenance. The tanks usually carry ten-year warranties. The valve, electronics and resin are where budget units differ. Aquasure covers them for five years if you register, and AFWFilters covers the Fleck valve for five years. After that, life depends on whether parts are still available at a sensible price."
 ---
 
-**The best budget water softeners** are the Aquasure Harmony Lite and Aquasure Harmony 32k, the lowest ten-year cost of the units we could fully cost, with every major part priced. A Fleck 5600SXT 32k costs more to buy but uses standard parts and tougher resin. The WaterBoss 22k is usually the cheapest at the till, but we could not find a published parts price list, so its ten-year cost stays an open question.
+**The best budget water softeners** are the Aquasure Harmony Lite and Aquasure Harmony 32k, the lowest ten-year cost of the units we could fully cost, with every major part priced. A Fleck 5600SXT 32k costs more to buy but uses standard parts and tougher resin. The WaterBoss 22k is the smallest unit here, but we could not find a published parts price list, so its ten-year cost stays an open question.
 
 That is the point of ranking on ownership cost. Over a decade, salt, regeneration water and power cost a family of four on 15 gpg water about $1,830, far more than the box costs. Two budget softeners with the same resin use the same salt. What separates them is what happens when the warranty ends.
 
@@ -33,7 +33,7 @@ That is the point of ranking on ownership cost. Over a decade, salt, regeneratio
 
 Three cheap units that turn up on other lists did not make it:
 
-- **Whirlpool WHES18.** It would be the lowest-cost pick, but Amazon showed it as unavailable when we checked.
+- **Whirlpool WHES18.** It would be a natural budget pick, but Amazon showed it as unavailable when we checked.
 - **GE GXSF30V.** GE lists it as no longer manufactured, and Amazon showed it as unavailable when we checked. A discontinued valve is exactly the risk this page is about.
 - **Tier1 24,000-grain compact.** Its ceramic-disc valve, which has no seals to wear, is interesting, and the Amazon listing is live. We could not confirm the valve warranty terms today, so it is not ranked.
 
@@ -84,7 +84,7 @@ The Harmony Lite is the same Aquatrol valve in a 43 in tall cabinet that holds t
 
 **Skip it if** your household is more than four people. Aquasure sizes it for up to four.
 
-## 3. WaterBoss 22k: Lowest Price, Least Certain Decade
+## 3. WaterBoss 22k: Smallest Budget Pick, Least Certain Decade
 
 The 22,000-grain WaterBoss (item 74011) is also sold at Ace Hardware and Do it Best.
 

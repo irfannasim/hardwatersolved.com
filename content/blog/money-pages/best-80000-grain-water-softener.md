@@ -102,7 +102,7 @@ If the sustained test fails at 4.6 gpm but holds at 2.7, the twin is the answer.
 
 AFW's store lists this as 2.5 cubic feet of fine-mesh resin in a 13×54 tank on a Fleck 5600SXT metered valve, rated for iron up to 6 ppm, with a 5-year warranty on the control head and 10 years on the tank. The Amazon listing goes further, claiming hardness up to 85 gpg, iron of 6 to 8 ppm, manganese up to 6 ppm and 18 gpm. Treat the store's 6 ppm iron figure as the safer planning number. Fine mesh costs little extra here and covers the iron that many very hard wells also carry. That is why it tops a list aimed at big rural homes.
 
-- **Good:** lowest cost per usable grain of our picks, handles clear-water iron, common valve.
+- **Good:** fine-mesh resin at this size, handles clear-water iron, common valve.
 - **Watch:** 4.6 gpm of backwash, plus more if an iron filter regenerates the same night. Program it from about 50,000 grains, less any iron allowance.
 
 [Check price on Amazon](https://www.amazon.com/dp/B075ZH2TDR)
@@ -154,4 +154,4 @@ Choose a **twin** if any one of them fails. Choose nothing at this size if your 
 
 ## The Bottom Line
 
-An 80,000 grain single is the cheapest way to buy a lot of softening. The best 80,000 grain water softener for most homes, the AFWFilters Iron Pro 2 80k, gives the lowest cost per usable grain and handles clear-water iron. Buy it, or the DuraWater standard-resin equivalent, when your load is 5,600 to 12,500 grains a day and your well can hold about 4.6 gpm of backwash. Choose the Fleck 2510 version for very high peak flow. When the well falls short, the load runs higher, or you want soft water at 2 am, the 9100SXT twin costs more per grain and is the right buy anyway.
+An 80,000 grain single is the cheapest way to buy a lot of softening. The best 80,000 grain water softener for most homes, the AFWFilters Iron Pro 2 80k, adds fine-mesh resin and handles clear-water iron. Buy it, or the DuraWater standard-resin equivalent, when your load is 5,600 to 12,500 grains a day and your well can hold about 4.6 gpm of backwash. Choose the Fleck 2510 version for very high peak flow. When the well falls short, the load runs higher, or you want soft water at 2 am, the 9100SXT twin costs more per grain and is the right buy anyway.

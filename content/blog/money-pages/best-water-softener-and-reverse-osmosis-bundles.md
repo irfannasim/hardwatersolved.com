@@ -26,7 +26,7 @@ faqs:
 A **water softener and reverse osmosis bundle** saves a little over buying the same softener and RO unit separately, judging by the three bundles compared for this page. That saving is the only real argument for a bundle. The best one is the bundle whose two halves you would have chosen anyway: a softener with enough resin for your hardness load, and an RO unit certified for what it claims to remove.
 
 - **Best balanced bundle:** APEC Hydro Express 30 + ROES-PH75. A 1.0 cu ft softener and an RO unit APEC describes as WQA Gold Seal certified.
-- **Lowest price:** Aquasure Harmony 32k + Premier 75 GPD. A sound softener with a cheaper RO whose product page names no system certification.
+- **Budget pick:** Aquasure Harmony 32k + Premier 75 GPD. A sound softener with a cheaper RO whose product page names no system certification.
 - **For higher hardness loads:** APEC Hydro Express 45 + ROES-PH75. The same RO with 1.5 cu ft of resin.
 
 ## How These Bundles Were Chosen
@@ -67,7 +67,7 @@ Three things follow from that:
 
 1. **The saving is real but small.** It is less than a tenth of the price, and not large enough to justify a softener that is too small for your water, or an RO unit you would not otherwise have picked.
 2. **The cheapest bundle has the cheapest RO.** The Aquasure Premier costs less than the APEC ROES-PH75 when each is bought alone, and most of the price gap between the two smaller bundles is the RO half.
-3. **Watch the sale price on single units.** Home Depot has listed the Aquasure Premier with a brushed nickel faucet on sale, low enough that buying the two halves separately cost about the same as the bundle. Check both ways on the day you buy.
+3. **Price both ways.** Buying the softener and the RO unit separately can come close to the bundle. Check the current price of the bundle and of each half on the day you buy.
 
 Aquasure also sells a version that adds a sediment, carbon and zinc pre-filter (Signature Pro, AS-WHF32D) at a higher price. The extra money buys one whole-house cartridge filter. It is worth it only if your water carries sediment or chlorine you want out of every tap.
 
@@ -87,7 +87,7 @@ One cubic foot of resin yields about 21,000 grains at an efficient 6 lb salt dos
 
 **Buy it if** your household's hardness load is under about 2,600 grains a day (worked out below), and you want the RO half to carry a third-party certification.
 
-## 2. Aquasure Harmony 32k + Premier 75 GPD: Lowest Price, Thinner Paperwork
+## 2. Aquasure Harmony 32k + Premier 75 GPD: Budget Pick, Thinner Paperwork
 
 **1–3 bathrooms, up to 4 people**
 

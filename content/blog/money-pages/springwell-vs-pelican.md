@@ -64,8 +64,6 @@ Both brands sold the same way: direct to the homeowner, shipped to the door, ins
 | Pentair 35921 (Pelican salt-based) | Currently unavailable | pelicanwater.com not responding |
 | Pentair Pelican NaturSoft NS3-P | Currently unavailable | pelicanwater.com not responding |
 
-Each SpringWell model showed as in stock. SpringWell's prices sit permanently below a crossed-out list price, so treat the sale price as the real price.
-
 Pelican is harder to call. Pentair still operates, but its residential water softening page leads with "Find a Local Pro" and a dealer locator rather than an online store. We cannot tell from public documents whether Pelican is being retired, renamed or moved to dealers only. We can say you should not buy a Pelican unit from anyone without written confirmation of who honours the warranty and supplies replacement media.
 
 ## Salt-Based: SpringWell SS vs the Pelican Softener

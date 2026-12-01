@@ -176,4 +176,4 @@ Size from your hardness and household instead. Multiply people by 75 gallons by 
 - **Owners who want local, multi-brand parts supply.** The Aquatrol valve is serviced through Aquasure.
 - **Homes with chloramine and no budget for carbon.** The resin will not last.
 
-For a confident DIY installer on city water, who registers it on day one and programs it from a realistic capacity, the Aquasure Harmony is a fair deal. If you have not yet settled whether salt-based softening is the right fix at all, read [salt-based vs salt-free water treatment](/blog/salt-based-vs-salt-free-water-treatment/) first.
+For a confident DIY installer on city water, who registers it on day one and programs it from a realistic capacity, the Aquasure Harmony is a sound buy. If you have not yet settled whether salt-based softening is the right fix at all, read [salt-based vs salt-free water treatment](/blog/salt-based-vs-salt-free-water-treatment/) first.
