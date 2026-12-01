@@ -21,7 +21,7 @@ faqs:
     answer: "Yes. NSF International lists the RCC7AK-BN and RCC7AK-BLK under NSF/ANSI 58 for asbestos, barium, cadmium, trivalent chromium, copper, fluoride, lead, selenium and TDS reduction, and they are certified to NSF/ANSI 372 for lead-free materials. Check the listing for the exact model you buy, because the plain RCC7AK listing from iSpring's Taiwan facility covers TDS reduction only."
 ---
 
-This **iSpring RCC7AK review** comes down to a format decision more than a brand one. The RCC7AK is a six-stage tank RO with an alkaline remineralization filter. It is certified to NSF/ANSI 58 by NSF International and needs no electricity. Over five years it costs less to own than a popular tankless system. In return, you wait 1 to 3 hours for the tank to refill after it runs dry, and iSpring publishes no waste-water ratio. If those trade-offs suit your kitchen, it is one of the best-value RO systems you can buy.
+This **iSpring RCC7AK review** comes down to a format decision more than a brand one. The RCC7AK is a six-stage tank RO with an alkaline remineralization filter. It is certified to NSF/ANSI 58 by NSF International and needs no electricity. Over five years it costs less to own than a popular tankless system. In return, you wait 1 to 3 hours for the tank to refill after it runs dry, and iSpring publishes no waste-water ratio. If those trade-offs suit your kitchen, it is a strong pick among certified tank RO systems.
 
 ## The iSpring RCC7AK in One Table
 

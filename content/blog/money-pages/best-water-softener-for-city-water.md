@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/13041176/pexels-photo-13041176.
 ogImageAlt: "Tall concrete municipal water tower against a clear blue sky, storing chlorinated city water before it reaches household softeners"
 faqs:
   - question: "What is the best water softener for city water?"
-    answer: "For most city homes with a free chlorine residual of about 1 mg/L or less, a 1.5 cubic foot softener with 10 percent crosslink resin is the best overall pick, such as the AFWFilters Fleck 5600SXT 48k with 10 percent resin. Where the residual runs near 2 mg/L or higher, a softener with a carbon stage in front, such as AFWFilters' 48k softener with upflow carbon, becomes the cheaper choice over ten years."
+    answer: "For most city homes with a free chlorine residual of about 1 mg/L or less, a 1.5 cubic foot softener with 10 percent crosslink resin is the best overall pick, such as the AFWFilters Fleck 5600SXT 48k with 10 percent resin. Where the residual runs near 2 mg/L or higher, a softener with a carbon stage in front, such as AFWFilters' 48k softener with upflow carbon, becomes the better long-term choice, because the carbon keeps chlorine off the resin and the bed lasts longer."
   - question: "Does chlorine in city water damage a water softener?"
     answer: "It damages the resin, slowly. Chlorine breaks the cross-links that hold each resin bead together, so beads swell, lose capacity and eventually break up. The industry rule of thumb, from resin maker Purolite, is that each 1 mg/L of chlorine roughly halves resin life. The valve and tanks are not the concern. The resin is."
   - question: "Is 10 percent crosslink resin worth it on city water?"

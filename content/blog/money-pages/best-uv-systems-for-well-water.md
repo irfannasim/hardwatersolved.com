@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/36854312/pexels-photo-36854312.
 ogImageAlt: "Gloved hand filling a glass test tube with a clear water sample, a lab bacteria test that should come before choosing a UV system for a private well"
 faqs:
   - question: "What is the best UV system for well water?"
-    answer: "For most homes, the VIQUA VH410M. It treats 14 gpm at 40 mJ/cm² and adds a UV intensity sensor that warns when the sleeve or lamp needs attention. The VH410 is the same chamber and lamp without the sensor, for less money. Either needs prepared water: VIQUA's manual asks for iron under 0.3 ppm, hardness under 7 gpg and turbidity under 1 NTU, with a 5 micron filter ahead of the chamber."
+    answer: "For most homes, the VIQUA VH410M. It treats 14 gpm at 40 mJ/cm² and adds a UV intensity sensor that warns when the sleeve or lamp needs attention. The VH410 is the same chamber and lamp without the sensor. Either needs prepared water: VIQUA's manual asks for iron under 0.3 ppm, hardness under 7 gpg and turbidity under 1 NTU, with a 5 micron filter ahead of the chamber."
   - question: "Does a UV system go before or after a water softener?"
     answer: "After. UV should be the last whole-house stage. VIQUA's manual says that if hardness is over 7 gpg the water should be softened, and that the UV should be the final piece of treatment equipment. Scale on the quartz sleeve blocks the light, and media beds after a UV can grow bacteria again."
   - question: "How often do you replace a UV lamp on a well system?"
@@ -23,7 +23,7 @@ faqs:
     answer: "It stops disinfecting. Water passing through an unpowered UV is untreated. VIQUA tells owners not to use water for at least 5 minutes after power returns, and to disinfect the plumbing after the UV whenever it has been off. A solenoid valve on a monitored system can stop flow when UV output is too low."
 ---
 
-The **best UV systems for well water** are the VIQUA VH410M, with a UV sensor, and the lower-cost VIQUA VH410 without it. Both treat 14 gpm at the 40 mJ/cm² dose NSF and EPA use. The iSpring UVF55FS, a 12 gpm unit, is a budget option with no published dose. Any of them only works on water that is already clear. VIQUA's manual sets the limits at the UV: iron under 0.3 ppm, manganese under 0.05 ppm, hardness under 7 gpg, turbidity under 1 NTU and UV transmittance above 75%. It also requires a 5 micron filter in front. On most wells that means the UV comes last, after an iron filter, a softener and a sediment filter.
+The **best UV systems for well water** are the VIQUA VH410M, with a UV sensor, and the VIQUA VH410, the same chamber and lamp without it. Both treat 14 gpm at the 40 mJ/cm² dose NSF and EPA use. The iSpring UVF55FS, a 12 gpm unit, is a budget option with no published dose. Any of them only works on water that is already clear. VIQUA's manual sets the limits at the UV: iron under 0.3 ppm, manganese under 0.05 ppm, hardness under 7 gpg, turbidity under 1 NTU and UV transmittance above 75%. It also requires a 5 micron filter in front. On most wells that means the UV comes last, after an iron filter, a softener and a sediment filter.
 
 ## Best UV Systems for Well Water at a Glance
 
@@ -124,7 +124,7 @@ The sensor is the reason to pay more. A lamp timer tells you when a year has pas
 
 [Check price on Amazon](https://www.amazon.com/dp/B0054RB5HG)
 
-It is the same disinfection hardware for less money. You give up the warning when output falls, so the routine matters more: replace the lamp every year, inspect and clean the sleeve, and keep the pretreatment maintained.
+It is the same disinfection hardware without the sensor. You give up the warning when output falls, so the routine matters more: replace the lamp every year, inspect and clean the sleeve, and keep the pretreatment maintained.
 
 **Wrong for:** owners who will not keep a maintenance calendar. Without a sensor, a coated sleeve gives no sign until a bacteria test comes back positive.
 
