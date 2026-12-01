@@ -21,7 +21,7 @@ faqs:
     answer: "Typically eight to fifteen years, depending on chlorine, iron and maintenance. The tanks usually carry ten-year warranties. The valve, electronics and resin are where budget units differ. Aquasure covers them for five years if you register, and AFWFilters covers the Fleck valve for five years. After that, life depends on whether parts are still available at a sensible price."
 ---
 
-**The best budget water softeners** are the Aquasure Harmony Lite and Aquasure Harmony 32k, the lowest ten-year cost of the units we could fully cost, with every major part priced. A Fleck 5600SXT 32k costs more to buy but uses standard parts and tougher resin. The WaterBoss 22k is the smallest unit here, but we could not find a published parts price list, so its ten-year cost stays an open question.
+**The best budget water softeners** are the Aquasure Harmony Lite and Aquasure Harmony 32k: metered units we could fully cost over ten years, with every major part priced. A Fleck 5600SXT 32k uses standard parts and tougher resin. The WaterBoss 22k is the smallest unit here, but we could not find a published parts price list, so its ten-year cost stays an open question.
 
 That is the point of ranking on ownership cost. Over a decade, salt, regeneration water and power cost a family of four on 15 gpg water about $1,830, far more than the box costs. Two budget softeners with the same resin use the same salt. What separates them is what happens when the warranty ends.
 
@@ -110,7 +110,7 @@ This is the unit the budget picks have to beat. It is the same 1 cu ft of resin 
 - **The resin is 10% crosslink,** which resists chlorine better than standard resin. On city water it is more likely to last ten years. The difference is set out in [standard vs chlorine-resistant softener resin](/blog/standard-vs-chlorine-resistant-softener-resin/). If it does need replacing, AFWFilters sells a 1 cu ft 10% refill kit.
 - **AFWFilters' standard terms** are five years on the Fleck valve and ten on the tank.
 
-It costs more than the Harmony 32k up front. Over ten years the gap shrinks, and almost disappears if the resin outlasts the decade. That is the honest verdict: a mid-priced Fleck is not cheaper to own than a well-supported budget unit, but it is the safer bet if you plan to keep the softener for fifteen years.
+Over ten years, what separates it from the Harmony 32k is what lasts and what can be repaired, not salt or water. It is the safer bet if you plan to keep the softener for fifteen years, because its valve parts come from many suppliers and its resin resists chlorine.
 
 ![Decision chart for the best budget water softeners: long ownership on chlorinated water points to the Fleck 5600SXT, tight space to Harmony Lite, two tanks to Harmony 32k, small households to WaterBoss](/diagrams/budget-water-softener-which-pick-decision-chart.svg "Plan length and space decide the budget pick before price does")
 

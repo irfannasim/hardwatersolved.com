@@ -14,7 +14,7 @@ faqs:
   - question: "Who makes Rheem water softeners?"
     answer: "The Rheem Preferred softener manuals name Water Channel Partners of Eagan, Minnesota as the warrantor, and NSF's certification listing for the Rheem RHS18, RHS32, RHS42 and RHW42 names the same company. It also appears behind Whirlpool, Morton and EcoPure softeners on NSF's register, which is why several of these models share near-identical specifications."
   - question: "Can I buy a Rheem water softener on Amazon?"
-    answer: "No. Rheem Preferred whole-house softeners are not sold on Amazon; only third-party parts such as power adapters and cleaners appear there. Rheem softeners are sold through Home Depot. The Whirlpool WHES33, the closest match to the Rheem RHS32, showed as currently unavailable on Amazon on 1 October 2026. The closest Amazon alternatives are the EcoPure EP42 and EPH130, from the same maker, and the GE GXSH35W, a cabinet softener from a different maker."
+    answer: "No. Rheem Preferred whole-house softeners are not sold on Amazon; only third-party parts such as power adapters and cleaners appear there. Rheem softeners are sold through Home Depot. The Whirlpool WHES33, the closest match to the Rheem RHS32, showed as currently unavailable on Amazon on 1 October 2026. The closest Amazon alternatives are the EcoPure EP42 and EPH130, from a brand NSF lists under the same company as Rheem's softeners, and the GE GXSH35W, a cabinet softener from a different maker."
   - question: "What is the warranty on a Rheem water softener?"
     answer: "The RHS32, RHS42 and RHW42 manuals give a one-year full warranty on parts and labour, three years on the electronic control board, and ten years on the salt storage tank and resin tank. The one-year parts and labour period can be extended to five years if you use one bottle of Rheem RHWSC softener cleaner every four months and keep the receipts."
   - question: "Is softened water bad for a Rheem water heater?"
@@ -92,7 +92,7 @@ Three findings:
 
 Rheem sells no whole-house softeners on Amazon; only third-party adapters and cleaners turn up there. These are the closest equivalents on Amazon. Check the current price and availability before you order:
 
-**EcoPure EPH130: the current cabinet from Rheem's maker.** This is not the RHS32's twin, and its specification is not published alongside the Rheem's. The listing describes a 2-in-1 cabinet that adds filtration media to the softening resin for better-tasting water, AutoSense demand regeneration with up to 40% less salt than traditional systems, and sizing for households of up to five people. The listing title gives no grain rating, so check the spec label against the table above before you choose it over an RHS32.
+**EcoPure EPH130: an EcoPure-brand cabinet.** This is not the RHS32's twin, and its specification is not published alongside the Rheem's. The listing describes a 2-in-1 cabinet that adds filtration media to the softening resin for better-tasting water, AutoSense demand regeneration with up to 40% less salt than traditional systems, and sizing for households of up to five people. The listing title gives no grain rating, so check the spec label against the table above before you choose it over an RHS32.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 
@@ -100,7 +100,7 @@ Rheem sells no whole-house softeners on Amazon; only third-party adapters and cl
 
 [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK)
 
-**GE GXSH35W: a different maker's cabinet in the RHS32's size class.** Sold by GE; check Amazon for current availability. It is not a Rheem twin: GE Appliances is the warrantor, not Water Channel Partners, and its 2025 models are certified to NSF/ANSI 44 by IAPMO R&T. Its [owner's manual](https://images.salsify.com/image/upload/s--Lr_Ft1_A--/8741b1cfc8b24187902fc0ad02b4a930fc751a27.pdf) gives 1 cubic foot of resin, 13,311 grains at 2.6 lb, 32,636 grains at 9.8 lb and 37,065 at 17.1 lb, with 5,120 grains per pound at its minimum dose and up to 165 gpg of hardness. It adds built-in Wi-Fi alerts, but its clear-water iron rating is only 3 to 5 ppm (GE's specification page and manual differ), well below the RHS32's 8 ppm, and GE's full warranty is one year.
+**GE GXSH35W: a different maker's cabinet in the RHS32's size class.** Sold by GE; check Amazon for current availability. It is not a Rheem twin: its manual names GE Appliances as the warrantor, not Water Channel Partners (check the listing for warranty terms), and its 2025 models are certified to NSF/ANSI 44 by IAPMO R&T. Its [owner's manual](https://images.salsify.com/image/upload/s--Lr_Ft1_A--/8741b1cfc8b24187902fc0ad02b4a930fc751a27.pdf) gives 1 cubic foot of resin, 13,311 grains at 2.6 lb, 32,636 grains at 9.8 lb and 37,065 at 17.1 lb, with 5,120 grains per pound at its minimum dose and up to 165 gpg of hardness. It adds built-in Wi-Fi alerts, but its clear-water iron rating is only 3 to 5 ppm (GE's specification page and manual differ), well below the RHS32's 8 ppm, and GE's full warranty is one year.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6)
 

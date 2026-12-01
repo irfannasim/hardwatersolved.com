@@ -16,7 +16,7 @@ faqs:
   - question: "Are GE water softeners discontinued?"
     answer: "The older GE models are. GE's product data flags the GXSF30V, GXSH40V, GXSH45V, GXSHC40N and GXMH31H as obsolete, and their Amazon listings showed as unavailable. GE launched a replacement range in October 2025: the GXSH35W and GXSH45W smart softeners and the GXMD30W softener with a carbon filter stage. Check Amazon for current availability of the GXSH35W and GXMD30W."
   - question: "Can I buy a Whirlpool water softener on Amazon?"
-    answer: "Not on 2 October 2026. The Whirlpool WHES33 listing showed as currently unavailable and the WHES40E listing returned a page-not-found error. Whirlpool's own product pages direct buyers to retailers such as Fleet Farm and Lowe's. The closest Amazon option from the same maker is the EcoPure EPH130, made by Water Channel Partners."
+    answer: "Not on 2 October 2026. The Whirlpool WHES33 listing showed as currently unavailable and the WHES40E listing returned a page-not-found error. Whirlpool's own product pages direct buyers to retailers such as Fleet Farm and Lowe's. The closest Amazon option is the EcoPure EPH130, from the EcoPure brand that NSF lists under Water Channel Partners."
   - question: "What warranty do Whirlpool and GE water softeners have?"
     answer: "GE gives 1 year on any defective part with labor included through its factory service, 3 years on the electronic monitor and 10 years on the resin tank. Whirlpool's WHES30 and WHES33 get 1 year full parts and labor, 3 years on the control board and 10 years on the tanks, with the full warranty extendable to 5 years if you use one bottle of Whirlpool WHE-WSC cleanser every four months. PRO models start at 2 years and extend to 10."
 ---
@@ -154,7 +154,7 @@ Because Whirlpool's softeners had no active Amazon offer, the picks below are th
 
 [Check price on Amazon](https://www.amazon.com/dp/B0FWTY3PT8)
 
-**3. EcoPure EPH130 softener and filtration system.** Made by Water Channel Partners, the company that makes and warrants Whirlpool's softeners. It is the nearest thing to a Whirlpool you can order on Amazon.
+**3. EcoPure EPH130 softener and filtration system.** From the EcoPure brand, which NSF lists under Water Channel Partners, the company that makes and warrants Whirlpool's softeners. Check the listing for this model's manufacturer and warranty terms. It is the nearest thing to a Whirlpool on Amazon.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 

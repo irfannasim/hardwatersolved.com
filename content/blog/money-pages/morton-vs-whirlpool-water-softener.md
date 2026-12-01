@@ -147,7 +147,7 @@ On 2 October 2026 neither twin could be bought on Amazon:
 | Whirlpool WHES33 | Currently unavailable |
 | Whirlpool WHES40E | Listing removed (checked 1 October) |
 
-If you want to order online, these two come from the same maker. Check Amazon for current availability:
+If you want to order online, these two are sold under the EcoPure brand, which NSF lists under the same company as both twins. Check each listing for the model's manufacturer, and check Amazon for current availability:
 
 - **EcoPure EPH130.** A softener-and-filter cabinet with AutoSense demand regeneration, sized for up to five people. The listing gives no grains-per-pound figure, so read the spec label before comparing it with the table above. [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 - **EcoPure EP42.** Retailer listings give 42,000 grains, up to 110 gpg and 11 ppm of iron, and NSF lists it at 8.2 gpm. That makes it the better fit for a busier house than either twin. [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK)

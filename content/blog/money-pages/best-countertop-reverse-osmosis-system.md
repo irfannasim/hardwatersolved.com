@@ -14,16 +14,16 @@ faqs:
   - question: "Will a countertop RO system fix hard water in an apartment?"
     answer: "Only for the water you pour from it. It removes hardness from drinking and cooking water, so a kettle or coffee maker filled from it stops scaling. It does nothing for the shower, the water heater, the dishwasher or the faucets. Those need a softener, which in a rental is usually the landlord's decision."
   - question: "Are countertop reverse osmosis systems certified?"
-    answer: "Some are, and the scope varies. AquaTru's Classic is certified by IAPMO to NSF/ANSI 42, 53, 58 and 401, covering 84 contaminants by AquaTru's count. APEC's store lists the ROCT-C1's replacement filter as NSF 372 and 58 certified, but we could not confirm the certifying body or its claim list, and APEC states no certification for the ROCT-PLUS. Some countertop units carry only NSF/ANSI 372, which covers lead content in the parts, not what the unit removes."
+    answer: "Some are, and the scope varies. AquaTru's Classic is certified by IAPMO to NSF/ANSI 42, 53, 58 and 401, covering 84 contaminants by AquaTru's count. For both APEC units, we could not confirm a certification listing, so check each Amazon listing for any certification claim and look the model up on NSF, IAPMO or WQA before relying on it. Some countertop units carry only NSF/ANSI 372, which covers lead content in the parts, not what the unit removes."
   - question: "How often do you refill a countertop RO unit?"
     answer: "It depends on tank size and how much you drink. AquaTru's Classic holds about half a gallon of clean water, so a family drinking and cooking with 2 gallons a day refills it about four times. APEC's ROCT-PLUS has a 5-liter tap-water tank that makes about 1 gallon of treated water per fill at its 3:1 ratio, so the same family fills it about twice a day."
   - question: "How much do countertop RO filters cost?"
-    answer: "It depends on how many filters a unit uses and how often they are changed. The AquaTru Classic uses three: a pre/carbon filter every 6 months, an RO filter up to every 2 years and a VOC filter every year. Either APEC unit, the ROCT-PLUS or the ROCT-C1, uses one combined cartridge changed about every 12 months. Filters expire on the calendar, so light users pay the most per gallon. Prices change often, so check the current filter price before buying the unit."
+    answer: "It depends on how many filters a unit uses and how often they are changed. The AquaTru Classic uses three: a pre/carbon filter every 6 months, an RO filter up to every 2 years and a VOC filter every year. The APEC ROCT-PLUS uses one combined cartridge changed about every 12 months, and APEC gives the same interval for its chilled unit. Filters expire on the calendar, so light users pay the most per gallon. Prices change often, so check the current filter price before buying the unit."
   - question: "Does a countertop RO system work with very hard water?"
     answer: "It works, but it scales up faster. As summarized from its manual by a third-party directory, AquaTru's Classic is not meant for hardness above about 10 grains per gallon without pre-softening. AquaTru also sells a descaling kit for units used in hard-water areas. APEC limits the ROCT-PLUS to city water under 500 ppm TDS. Expect to descale more often, and to replace the membrane on its performance rather than its date."
 ---
 
-The **best countertop reverse osmosis system** for most renters is the AquaTru Classic. It needs no plumbing, and it is certified by IAPMO to NSF/ANSI 42, 53, 58 and 401, covering what AquaTru counts as 84 contaminants. That is the widest certification on any unit we checked. APEC's ROCT-PLUS needs one filter a year instead of three, makes about twice as much water per fill and dispenses it hot, but APEC states no certification for it. APEC's ROCT-C1 also uses a single yearly filter and chills the water. Any of them fixes the water you drink. None does anything about the scale on your shower.
+The **best countertop reverse osmosis system** for most renters is the AquaTru Classic. It needs no plumbing, and it is certified by IAPMO to NSF/ANSI 42, 53, 58 and 401, covering what AquaTru counts as 84 contaminants. That is the widest certification on any unit we checked. APEC's ROCT-PLUS needs one filter a year instead of three, makes about twice as much water per fill and dispenses it hot, but we could not confirm a certification for it. APEC's countertop RO with chiller also uses a single yearly filter and chills the water. Any of them fixes the water you drink. None does anything about the scale on your shower.
 
 ## How We Chose: Certification Scope, Refills and Filter Changes
 
@@ -39,18 +39,18 @@ Who should buy none: renters whose landlord will allow an under-sink unit, house
 
 ## Best Countertop Reverse Osmosis Systems Compared
 
-| | AquaTru Classic | APEC ROCT-PLUS | APEC ROCT-C1 |
+| | AquaTru Classic | APEC ROCT-PLUS | APEC countertop RO with chiller |
 |---|---|---|---|
 | **Amazon** | [Check price on Amazon](https://www.amazon.com/dp/B0CQS3HQ8F) | [Check price on Amazon](https://www.amazon.com/dp/B0CLHP2LRC) | [Check price on Amazon](https://www.amazon.com/dp/B0FHTNW69T) |
 | **Water per fill** | about 0.5 gal clean-water tank | 5 L (about 1.3 gal) tap-water tank, about 1 gal treated at 3:1 | Tank size not published by APEC; 27 oz chilled reservoir |
-| **Certification found** | IAPMO: NSF/ANSI 42, 53, 58, 401 | None stated by APEC | Replacement filter listed by APEC as "NSF 372 & 58"; certifier not named |
+| **Certification found** | IAPMO: NSF/ANSI 42, 53, 58, 401 | None confirmed; check the listing | None confirmed; check the listing |
 | **Filters** | Pre/carbon 6 months, RO 2 years, VOC carbon 1 year | One 3-in-1 cartridge, about 12 months, 1,056 gal rated | One 3-in-1 cartridge, every 12 months |
 | **Filters to buy a year** | two pre/carbon, one VOC, and an RO filter every other year | one cartridge | one cartridge |
 | **Extras** | None | UV stage; instant hot water up to 203°F | UV stage; chilled water at 40°F |
 | **Warranty stated** | 1 year | Not stated on the product page | Not stated on the product page |
 | **Size** | 12 × 14 × 14 in, about 17 lb | 7⅞ × 14¼ × 15⅝ in, 15 lb shipping weight | 18.1 × 8.3 × 15.8 in |
 
-*Filter counts follow the makers' time-based schedules. Heavy use can bring a change forward if a gallon limit is reached first.*
+*Filter counts follow the makers' time-based schedules. Heavy use can bring a change forward if a gallon limit is reached first. The chiller column uses APEC's own page for its chilled countertop unit, the ROCT-C1; the Amazon listing linked here does not show a model number, so check it before relying on these details.*
 
 ## What the Certification Covers, and Who Issued It
 
@@ -59,8 +59,8 @@ The word "certified" on a countertop RO box can mean three quite different thing
 | Unit | Who certified it | Standards | What the listing covers |
 |---|---|---|---|
 | AquaTru Classic | IAPMO R&T | NSF/ANSI 42, 53, 58, 401 | AquaTru counts 84 contaminants. The certified claims include lead, fluoride, PFOA/PFOS and microplastics. A directory check found chlorine marketed but not among the certified claims |
-| APEC ROCT-C1 | Not named | APEC's store titles the replacement filter "NSF 372 & 58 Certified" | We could not find which body certified it or which contaminant claims are listed |
-| APEC ROCT-PLUS | None stated | None on APEC's product page or the Amazon listing | APEC lists more than 50 contaminants it says the unit removes. None is tied to a certification |
+| APEC countertop RO with chiller | Not confirmed | Check the listing for any certification claim | We could not confirm a model number or a certification listing for the linked unit |
+| APEC ROCT-PLUS | Not confirmed | None on APEC's product page; check the Amazon listing for any claim | APEC lists more than 50 contaminants it says the unit removes. None is tied to a certification |
 | Waterdrop K19-H *(not ranked)* | — | Listing title claims NSF/ANSI 372 only | Lead content of the parts. Says nothing about what the unit removes |
 
 Read them like this. **NSF/ANSI 58** is the reverse osmosis standard. It covers TDS reduction and any contaminants listed one by one. **42** and **53** cover the carbon stages, for taste and odour and for health contaminants respectively. **401** covers emerging contaminants such as some pharmaceuticals. **372** is a materials standard for lead content and nothing more.
@@ -73,7 +73,7 @@ Countertop RO is manual. You fill a tap-water tank at the sink, and the unit tur
 
 ![Bar chart of daily refills for the AquaTru Classic and APEC ROCT-PLUS countertop reverse osmosis systems at half, one and two gallons of daily drinking and cooking water](/diagrams/countertop-ro-refills-per-day-by-household.svg "A family of four refills an AquaTru four times a day; the ROCT-PLUS's bigger tank halves that")
 
-The daily volumes are illustrative. Count the water your household drinks, plus coffee, tea, rice and pasta, and any pet bowls you fill from it. A family that cooks with RO water reaches 2 gallons a day quickly. At four fills a day, the AquaTru is still workable, but it becomes a chore. The ROCT-PLUS's 5-liter tank is its strongest practical advantage. The ROCT-C1 is not charted, because APEC does not publish its tank size.
+The daily volumes are illustrative. Count the water your household drinks, plus coffee, tea, rice and pasta, and any pet bowls you fill from it. A family that cooks with RO water reaches 2 gallons a day quickly. At four fills a day, the AquaTru is still workable, but it becomes a chore. The ROCT-PLUS's 5-liter tank is its strongest practical advantage. APEC's chilled unit is not charted, because APEC does not publish its tank size.
 
 ## Filter Changes at Your Household's Volume
 
@@ -83,7 +83,7 @@ Filters run out on the calendar, on a gallon limit, or both, so how much water y
 |---|---|---|
 | AquaTru Classic | Pre/carbon filter every 6 months, RO filter up to every 2 years, VOC filter every year | Three filters on three schedules; heavy use can bring a change forward if a gallon limit is reached first |
 | APEC ROCT-PLUS | One 3-in-1 cartridge (FI-CT-PLUS) about every 12 months | Rated for 1,056 gallons, so 2 gallons a day stays inside it |
-| APEC ROCT-C1 | One 3-in-1 cartridge (FI-ROCTC1) every 12 months | APEC does not publish a gallon rating for this cartridge |
+| APEC countertop RO with chiller | One 3-in-1 cartridge every 12 months, per APEC's page | APEC does not publish a gallon rating for this cartridge |
 
 Light users pay the most per gallon, because filters expire on the calendar whether or not they were used. A single person drinking half a gallon a day still replaces every filter on schedule. Keep that in mind when you compare the running cost with bottled water at your local store.
 
@@ -109,19 +109,19 @@ APEC's [ROCT-PLUS page](https://www.freedrinkingwater.com/products/roct-plus-cou
 
 **Feed limits.** APEC limits it to city water under 500 ppm TDS, between 5 and 38°C (41 to 100°F).
 
-**Certification.** None is stated on APEC's product page or on the Amazon listing. APEC lists more than 50 contaminants it says the unit removes, from lead and arsenic to PFAS. No certification listing backs those claims.
+**Certification.** None is stated on APEC's product page, and we could not confirm one. Check the Amazon listing for any certification claim and look the model up before relying on it. APEC lists more than 50 contaminants it says the unit removes, from lead and arsenic to PFAS. We found no certification listing behind those claims.
 
 **What it skimps on.** Paperwork, and the warranty term, which the product page does not state. There is no mineral stage.
 
 **Buy it if** you are a couple or a family who want fewer refills, a single yearly filter and hot water for tea or formula from the same unit, and your reason for RO is taste and TDS rather than one named contaminant.
 
-## 3. APEC ROCT-C1: Chilled Water, One Filter a Year
+## 3. APEC Countertop RO With Chiller: Chilled Water, One Filter a Year
 
 [Check price on Amazon](https://www.amazon.com/dp/B0FHTNW69T)
 
-APEC's [ROCT-C1 page](https://www.freedrinkingwater.com/products/roct-c1-countertop-uv-reverse-osmosis-water-filter-chilled-water-with-removable-water-pitcher) describes a countertop RO unit with a built-in refrigerator-style compressor that keeps a 27 oz reservoir at 40°F. It comes with a removable water pitcher. Filtration is one 3-in-1 cartridge (pre-filter, RO membrane and post-carbon) followed by UV. APEC calls the design 5-stage on its own page and 4-stage on Amazon. The cartridge is replaced every 12 months. APEC gives a 3:1 ratio, a 75 GPD rating, municipal tap water as the source, a feed temperature of 41 to 100°F, and a size of 18.1 × 8.3 × 15.8 inches.
+The Amazon listing linked here does not show a model number. The details below come from APEC's own [ROCT-C1 page](https://www.freedrinkingwater.com/products/roct-c1-countertop-uv-reverse-osmosis-water-filter-chilled-water-with-removable-water-pitcher), its chilled countertop unit, so check the listing for the model before relying on them. That page describes a countertop RO unit with a built-in refrigerator-style compressor that keeps a 27 oz reservoir at 40°F. It comes with a removable water pitcher. Filtration is one 3-in-1 cartridge (pre-filter, RO membrane and post-carbon) followed by UV. The cartridge is replaced every 12 months. APEC gives a 3:1 ratio, a 75 GPD rating, municipal tap water as the source, a feed temperature of 41 to 100°F, and a size of 18.1 × 8.3 × 15.8 inches.
 
-**Certification.** APEC's store titles the replacement cartridge "NSF 372 & 58 Certified", but names no certifying body. We could not confirm which claims a listing covers.
+**Certification.** Not confirmed. Check the listing for any certification claim and look the model up on NSF, IAPMO or WQA before relying on it.
 
 **What it skimps on.** Published detail. APEC does not give the tap-water tank size or a gallon rating for the cartridge, so its refill rate cannot be worked out from APEC's own figures. The warranty term is not on the product page.
 
@@ -152,4 +152,4 @@ Those are whole-house problems, and in a rental the answer runs through the land
 - **Untreated well water or a boil-water notice.** AquaTru's limits call for microbiologically safe feed water. RO is not a disinfection system.
 - **Anyone with no counter space** near an outlet. The AquaTru alone takes a 12 × 14 inch footprint.
 
-For a renter with hard tap water, a countertop RO unit is the most complete drinking-water fix that needs no permission. Pick the AquaTru Classic if certification matters most. Pick the APEC ROCT-PLUS if refills and filter upkeep matter more, or the ROCT-C1 if you want the water cold.
+For a renter with hard tap water, a countertop RO unit is the most complete drinking-water fix that needs no permission. Pick the AquaTru Classic if certification matters most. Pick the APEC ROCT-PLUS if refills and filter upkeep matter more, or APEC's countertop RO with chiller if you want the water cold.

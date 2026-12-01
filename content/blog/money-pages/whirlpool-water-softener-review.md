@@ -20,7 +20,7 @@ faqs:
   - question: "Do I have to buy Whirlpool cleanser to keep the warranty?"
     answer: "Not for the base warranty. You need it only for the extension. The current WHES30 and WHES33 manual extends the 1-year full warranty to 5 years if you use one bottle of Whirlpool WHE-WSC cleanser every four months and keep proof of purchase. PRO models extend from 2 years to as much as 10 years on the same basis. Any other additive does not count."
   - question: "Is a Whirlpool water softener available on Amazon?"
-    answer: "Check Amazon for current availability; Whirlpool softeners are also sold through home-improvement stores. The closest Amazon alternative from the same maker is Water Channel Partners' own EcoPure EPH130; check Amazon for current availability."
+    answer: "Check Amazon for current availability; Whirlpool softeners are also sold through home-improvement stores. The closest Amazon alternative is the EcoPure EPH130, from the EcoPure brand that NSF lists under Water Channel Partners; check Amazon for current availability."
 ---
 
 This **Whirlpool water softener review** answers the question the box does not: Whirlpool doesn't make it. **Water Channel Partners** of Eagan, Minnesota manufactures and warrants Whirlpool softeners under licence, and sells the same kind of single-tank cabinet softener under its own **EcoPure** brand. What you get at the big-box price is an NSF-certified, very salt-efficient cabinet unit. Its full warranty is short unless you keep buying Whirlpool's cleanser, and parts are sold under Whirlpool part numbers.
@@ -54,7 +54,7 @@ Older Whirlpool water documents, including a 2014 warranty sheet still hosted on
 
 Two practical consequences follow:
 
-- **The same maker sells EcoPure.** Amazon lists the EcoPure EP31, EP42 and EPH130 softeners with Water Channel Partners as the manufacturer. They are the closest thing to a Whirlpool on Amazon.
+- **The same maker sells EcoPure.** NSF lists EcoPure softeners, including the EP31 and EP42, under Water Channel Partners. They are the closest thing to a Whirlpool on Amazon.
 - **Whirlpool appliance technicians are not the service network.** Support runs through the softener maker's phone line and the parts it ships.
 
 ## The Lineup, With Capacity Restated
@@ -150,7 +150,7 @@ Prices are not quoted here because they change often. Check the price at your lo
 
 These three are the closest alternatives on Amazon. Check Amazon for current availability:
 
-**1. EcoPure EPH130 softener and filtration system.** Made by Water Channel Partners, the Whirlpool licensee. A cabinet softener with integrated filtration, sized for up to five people, with a 1-year parts and labor warranty on the listing.
+**1. EcoPure EPH130 softener and filtration system.** An EcoPure-brand cabinet softener with integrated filtration, sized for up to five people per its listing. NSF lists EcoPure softeners under Water Channel Partners, the Whirlpool licensee; check the listing for this model's manufacturer and warranty terms.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 

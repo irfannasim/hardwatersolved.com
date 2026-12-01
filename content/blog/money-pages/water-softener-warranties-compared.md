@@ -52,7 +52,7 @@ faqs:
 | **Rheem** Preferred | 10 years, salt and resin tank | 1 year full; 5 with Rheem cleaner every 4 months | 3 years on the board | Year 1 only | Extension depends on buying the cleaner | RHS32/RHS42 manuals, 1 Oct |
 | **Morton** System Saver | 10 years, salt and mineral tank | 1 year | 1 year | Not covered; parts shipped free | On the M45C, another additive voids the cleanser extension | Owner's manual, 1 Oct |
 | **WaterBoss** | 10 years, media tank and brine cabinet | 10 years, main control valve | 5 years, mechanical and electronic parts | Not covered; return parts prepaid, replacements freight collect | Sand, bacterial iron, sulfur or tannins void it unless pretreated; media not warranted | [WaterBoss warranty](https://www.waterboss.com/wp-content/uploads/2024/05/Water-Softener-Warranty.pdf), 2 Oct |
-| **EcoPure** EPH130 | Not stated on listing | 1 year parts and labor (listing) | Same | Year 1 (listing) | Full document not on the listing | Amazon listing, 1 Oct |
+| **EcoPure** EPH130 | Not confirmed | Not confirmed; check the listing | Not confirmed | Not confirmed | We could not confirm the full warranty document for this model | Not verified |
 
 *Clack, maker of the WS1 valve used by many online sellers, warrants its valve for five years from shipment to the system builder, not to you. On a Clack-valved softener, the seller's written warranty is the one that counts.*
 
@@ -145,8 +145,8 @@ Dealer brands (Culligan, Kinetico, EcoWater, RainSoft, Hague, Rheem) are not sol
 | SpringWell SS4 | Lifetime tanks, valves and heads; 7-year electronics | Currently unavailable, 1 Oct |
 | WaterBoss 900 | 5-year parts, 10-year tank and valve | Currently unavailable, 1 Oct |
 | Whirlpool WHES40E and other models | 10-year tank, 3-year board | WHES40E listing removed; others unavailable, 1 Oct |
-| EcoPure EPH130 | 1-year parts and labor (listing) | [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG) |
-| GE GXSH35W | 1 year full, 3-year monitor, 10-year tank | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
+| EcoPure EPH130 | Check the listing for warranty terms | [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG) |
+| GE GXSH35W | Check the listing; GE's manual terms are in the GE row above | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
 
 If you buy through Amazon, confirm with the brand that its own warranty applies to that order, and register directly with the brand.
 

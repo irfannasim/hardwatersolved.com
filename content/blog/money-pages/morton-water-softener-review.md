@@ -18,7 +18,7 @@ faqs:
   - question: "Does a Morton softener need Morton salt?"
     answer: "No. Any clean grade of softener salt works, and the manual simply says to use clean grades for best results. Morton's warranty extension on the M45C does require its MWSC softener cleanser to be used, and using another additive voids the extended coverage, so read the warranty before switching cleaners."
   - question: "What should I buy if the Morton softener is out of stock?"
-    answer: "Look for another NSF/ANSI 44 efficiency-rated demand softener in the same size range. The EcoPure EP42 is a larger efficiency-rated option for bigger households, and the EcoPure EPH130 is a current softener-and-filter cabinet from the same maker as Morton's units. Compare them on grains per pound at the minimum salt dose, not on the grain number in the model name."
+    answer: "Look for another NSF/ANSI 44 efficiency-rated demand softener in the same size range. The EcoPure EP42 is a larger efficiency-rated option for bigger households, and the EcoPure EPH130 is a softener-and-filter cabinet from the EcoPure brand, which NSF lists under the same company as Morton's units; check its listing for the model's manufacturer. Compare them on grains per pound at the minimum salt dose, not on the grain number in the model name."
   - question: "Should I turn the Morton High Efficiency setting on?"
     answer: "If salt cost matters more to you than regeneration frequency, yes. It ships turned off. With it on, the softener uses smaller salt doses and regenerates more often, and Morton states it will run at 4,000 grains per pound of salt or better. California installations must have it switched on."
 ---
@@ -135,9 +135,9 @@ The manual's troubleshooting section lists the causes of a softener that will no
 
 ## Alternatives on Amazon
 
-If you want an alternative to the MSD34C, the realistic choice is a close relative. Both of these come from the same company that makes Morton's softeners.
+If you want an alternative to the MSD34C, the realistic choice is a close relative. Both are sold under the EcoPure brand, which NSF lists under the same company as Morton's softeners.
 
-**EcoPure EPH130: the current cabinet from Morton's maker.** It is not a like-for-like M34: the listing describes a 2-in-1 cabinet that combines softening resin with filtration media for better-tasting water, AutoSense demand regeneration with up to 40% less salt than traditional systems, and sizing for households of up to five people. The listing title does not give a grain rating, and we could not confirm a grains-per-pound figure, so read the spec label and the manual before you compare it with the M34's 5,060 grains per pound.
+**EcoPure EPH130: an EcoPure-brand cabinet.** It is not a like-for-like M34: the listing describes a 2-in-1 cabinet that combines softening resin with filtration media for better-tasting water, AutoSense demand regeneration with up to 40% less salt than traditional systems, and sizing for households of up to five people. The listing title does not give a grain rating, and we could not confirm a grains-per-pound figure, so read the spec label and the manual before you compare it with the M34's 5,060 grains per pound.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 

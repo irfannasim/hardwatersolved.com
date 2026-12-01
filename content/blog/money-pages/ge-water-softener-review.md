@@ -140,7 +140,7 @@ You can confirm any GE model's certification on NSF's [listing for GE Appliances
 
    [Check price on Amazon](https://www.amazon.com/dp/B0FWTY3PT8)
 
-3. **EcoPure EPH130 softener and filtration system.** A non-GE alternative made by Water Channel Partners, the company that also makes Whirlpool's softeners. It carries a 1-year parts and labor warranty.
+3. **EcoPure EPH130 softener and filtration system.** A non-GE alternative from the EcoPure brand, which NSF lists under Water Channel Partners, the company that also makes Whirlpool's softeners. Check the listing for this model's manufacturer and warranty terms.
 
    [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG)
 

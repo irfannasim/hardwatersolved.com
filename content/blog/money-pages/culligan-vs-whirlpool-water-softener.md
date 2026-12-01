@@ -139,8 +139,8 @@ If you want to order a cabinet softener on Amazon, these two are the closest alt
 
 | Amazon alternative | Why it compares | Amazon |
 |---|---|---|
-| EcoPure EPH130 | Made by Water Channel Partners, Whirlpool's licensee; cabinet softener with filtration, 1-year parts and labor warranty on the listing | [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG) |
-| GE Smart Water Softener GXSH35W | 35,000-grain cabinet unit, 1 cu ft resin, Wi-Fi alerts, certified to NSF/ANSI 44 by IAPMO R&T per its manual; GE's 1-year full warranty | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
+| EcoPure EPH130 | Cabinet softener with filtration from the EcoPure brand, which NSF lists under Water Channel Partners, Whirlpool's licensee. Check the listing for this model's manufacturer and warranty terms | [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG) |
+| GE Smart Water Softener GXSH35W | 35,000-grain cabinet unit, 1 cu ft resin, Wi-Fi alerts, certified to NSF/ANSI 44 by IAPMO R&T per its manual; check the listing for warranty terms | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
 
 ## Who Should Buy Neither
 

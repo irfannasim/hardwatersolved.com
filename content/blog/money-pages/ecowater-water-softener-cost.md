@@ -124,7 +124,7 @@ No softener is sold on Amazon under the EcoWater name. If you want the smart fea
 
 | Alternative | How it compares | Amazon |
 |---|---|---|
-| GE GXSH35W Smart, 35,000 grain | Wi-Fi alerts, low-salt reminders and vacation mode in the SmartHQ app; leak shutoff only with GE's separate valve. One-year full warranty | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
+| GE GXSH35W Smart, 35,000 grain | Wi-Fi alerts, low-salt reminders and vacation mode in the SmartHQ app; leak shutoff only with GE's separate valve. Check the listing for warranty terms | [Check price on Amazon](https://www.amazon.com/dp/B0FWTXRMW6) |
 | EcoPure EP42, 42,000 grain | Retail cabinet from the EcoWater family, with predictive regeneration and about 200 lb of salt storage; no Wi-Fi | [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK) |
 
 *Not included:* the GE GXSHC40N Smart 40k, often suggested as the smart-feature anchor. GE lists it as obsolete and its Amazon listing showed "Currently unavailable" on 2 October 2026. The GXSH35W replaced it.

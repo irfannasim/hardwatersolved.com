@@ -23,7 +23,7 @@ faqs:
     answer: "You can, and many homes do, but plan on the resin wearing out sooner, as it would on chlorine at a similar level. Chloramine is a slower oxidiser per mg/L but it holds its residual all the way to the tap, and small standard carbon tanks remove little of it. Ten percent resin is the minimum. Catalytic carbon sized for your peak flow is the real protection."
 ---
 
-The **best water softener for city water** is one built to survive the chlorine or chloramine your utility adds, not just one that removes hardness. In practice that means 10 percent crosslink resin at the least, and a carbon stage in front once your residual runs near 2 mg/L or above. Chloramine supplies need catalytic carbon, which none of the combination units here include.
+The **best water softener for city water** is one built to survive the chlorine or chloramine your utility adds, not just one that removes hardness. In practice that means 10 percent crosslink resin at the least, and a carbon stage in front once your residual runs near 2 mg/L or above. Chloramine supplies need catalytic carbon; check any combination unit's listing to see whether its carbon is catalytic.
 
 Which of those is cheaper depends on one number from your utility's annual water quality report. So this guide starts there, then ranks three picks on what they are likely to cost over ten years.
 
@@ -48,7 +48,7 @@ First, though, check that you need a softener at all. City water under about 3.5
 | Unit considered | Resin | Carbon stage | Gate | Ranked? |
 |---|---|---|---|---|
 | AFWFilters Fleck 5600SXT 48k, 10% resin | 10% | No | Pass | Yes |
-| AFWFilters 48k with upflow carbon | 10% | 1.5 cu ft high-activity carbon | Pass | Yes |
+| AFWFilters 48k with upflow carbon | 10% | 1.5 cu ft carbon | Pass | Yes |
 | SoftPro Elite 48k | 10% | No | Pass | Yes |
 | DuraWater Fleck 5600SXT 48k, 10% resin | 10% | No | Pass | No: no current price we could verify |
 | Premier Fleck 5800SXT 48k, 10% resin | 10% | No | Pass | No: no current price we could verify |
@@ -74,7 +74,7 @@ Resin makers do not publish life tables by residual, so the figures below are a 
 | Pick | Free chlorine 1 mg/L | Free chlorine 2 mg/L | Chloramine |
 |---|---|---|---|
 | AFW 48k, 10% resin | 9 to 12 years | 4.5 to 6 years | Plan on the chlorine figure at the same mg/L |
-| AFW 48k with upflow carbon | About 12 years, while the carbon is changed on time | About 12 years, carbon changed more often | As 10% resin alone. 1.5 cu ft of standard carbon removes little chloramine |
+| AFW 48k with upflow carbon | About 12 years, while the carbon is changed on time | About 12 years, carbon changed more often | As 10% resin alone, unless the listing confirms catalytic carbon. 1.5 cu ft of standard carbon removes little chloramine |
 | SoftPro Elite 48k | 9 to 12 years | 4.5 to 6 years | Plan on the chlorine figure at the same mg/L |
 
 **Why chloramine gets its own column.** Chloramine is a weaker oxidiser per mg/L, so in principle it wears resin more slowly. In practice it holds its residual all the way to the tap, and ordinary carbon at household flows removes little of it. On the site's own carbon arithmetic, a 1.5 cubic foot standard carbon tank covers roughly 7.5 gpm of free chlorine at a 1.5-minute contact time, but only about 1 gpm of chloramine at the 10 minutes WQA cites. That is why the combination unit's advantage disappears on a chloramine supply.
@@ -93,7 +93,7 @@ This is an illustrative model. Beyond the purchase price, it counts what each pi
 
 - **At about 1 mg/L or less,** 10 percent resin alone is the most economical way to soften city water. The carbon combo costs more and protects a bed that was going to last a decade anyway.
 - **Near 2 mg/L of free chlorine,** the two AFW options come out close over ten years, and the combo usually costs a little less. It also removes chlorine taste and smell, which resin never does. Above 2 mg/L the gap widens in the combo's favour.
-- **On chloramine,** neither picked combo protects the resin. The most economical sound setup is the 10 percent unit plus a separately sized **catalytic** carbon tank. For an 8 gpm peak that is roughly 3.2 cubic feet of catalytic media, about twice the carbon in the combo. How to size and schedule one is in [how a carbon filter and water softener work together](/blog/carbon-filter-and-water-softener-together/).
+- **On chloramine,** do not count on a combo's carbon to protect the resin unless its listing confirms catalytic carbon. The most economical sound setup is the 10 percent unit plus a separately sized **catalytic** carbon tank. For an 8 gpm peak that is roughly 3.2 cubic feet of catalytic media, about twice the carbon in the combo. How to size and schedule one is in [how a carbon filter and water softener work together](/blog/carbon-filter-and-water-softener-together/).
 
 ## The Picks
 
@@ -113,9 +113,9 @@ Sold with a flex-line adapter.
 
 [Check price on Amazon](https://www.amazon.com/dp/B07M7B5G9M)
 
-- **What it is:** two tanks. The first is 1.5 cubic feet of coconut-shell high-activity carbon in an upflow tank that does not backwash, so it needs no drain or power. The second is a Fleck 5600SXT 48k softener with 10 percent resin. The seller recommends it for service flows up to 12 gpm and households of 2 to 5.
+- **What it is:** two tanks. The first is 1.5 cubic feet of carbon in an upflow tank that does not backwash, so it needs no drain or power. The second is a Fleck 5600SXT 48k softener with 10 percent resin. The seller recommends it for service flows up to 12 gpm and households of 2 to 5.
 - **Warranty (seller):** 5 years on the Fleck valve, 10 years on the tank.
-- **What the seller claims vs what to plan on.** The listing says the carbon removes "chlorine and chloramines." The carbon is described as high-activity coconut carbon, not catalytic, and at 1.5 cubic feet it is far short of the contact time chloramine needs at household flows. Treat it as a free-chlorine stage.
+- **What to plan on.** Check the listing for what the carbon is claimed to remove and whether it is catalytic. Unless it is catalytic carbon, treat it as a free-chlorine stage: at household flows, 1.5 cubic feet of standard carbon is far short of the contact time chloramine needs.
 - **Upkeep:** an upflow tank cannot be backwashed, so the carbon is replaced on a schedule. Test chlorine between the two tanks once a year and change the media when it appears.
 
 **Wrong for:** chloramine supplies, and low-residual supplies where 10 percent resin alone is cheaper.
