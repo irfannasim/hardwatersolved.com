@@ -4144,7 +4144,7 @@ These add to the Part 1 writer rules; they do not replace them.
 - **Do not cannibalize:** #272 (budget picks)
 - **Unique angle:** Box-contents audit (valve, tank, resin, bypass, fittings) against a mid-priced competitor, identifying what a buyer will need to add at install and the true installed price.
 - **Amazon products ($100+):**
-  - Aquasure Harmony 32k — [B07F175C2R](https://www.amazon.com/dp/B07F175C2R) — ~$540 (aquasureusa.com)
+  - Aquasure Harmony 48,000-grain — [B07F175C2R](https://www.amazon.com/dp/B07F175C2R) — *corrected 2026-12-01: first listed here as the 32k; checked on Amazon, B07F175C2R is the 48,000-grain listing. The ~$540 aquasureusa.com price was for the 32k model (AS-HS32D), which the site links as B07F18VG8L (rule 15).*
   - Aquasure Harmony 48k — [B07F19VL3P](https://www.amazon.com/dp/B07F19VL3P) — ~$630
   - Aquasure Harmony 64k — [B07F1W1JBD](https://www.amazon.com/dp/B07F1W1JBD) — ~$750 (confirm listing title; search showed only "64000")
   - Aquasure Harmony 48k fine mesh + prefilter — [B0855SBJ7D](https://www.amazon.com/dp/B0855SBJ7D) — ~$700
@@ -4973,7 +4973,7 @@ These add to the Part 1 writer rules; they do not replace them.
 - **Amazon products ($100+):**
   - DuraWater Fleck 5600SXT 32k / 32k 10% resin — [B010E88YBE](https://www.amazon.com/dp/B010E88YBE) / [B075XTFHR2](https://www.amazon.com/dp/B075XTFHR2) — price unverified — 1.0 cu ft, preloaded; 5-yr valve
   - AFWFilters Fleck 5600SXT 32k, 10% resin — [B071JCX9NK](https://www.amazon.com/dp/B071JCX9NK) — price unverified — 8" tank, 11" square brine tank, up to 12 gpm, 3/4" bypass
-  - Aquasure Harmony 32k — [B07F175C2R](https://www.amazon.com/dp/B07F175C2R) — ~$540 (aquasureusa.com)
+  - Aquasure Harmony 48,000-grain — [B07F175C2R](https://www.amazon.com/dp/B07F175C2R) — *corrected 2026-12-01: first listed here as the 32k; checked on Amazon, B07F175C2R is the 48,000-grain listing. The ~$540 aquasureusa.com price was for the 32k model (AS-HS32D), which the site links as B07F18VG8L (rule 15).*
   - SoftPro Elite 32k (upflow) — [B07KY432XV](https://www.amazon.com/dp/B07KY432XV) — ~$1,367 (brand site)
   - Oceanic Fleck 5800SXT 32k (9x48) — [B077BNRG9B](https://www.amazon.com/dp/B077BNRG9B) — price unverified
 - **Feeders:** `/blog/what-does-grain-capacity-mean/`, `/blog/can-a-water-softener-be-too-large/`
