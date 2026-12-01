@@ -74,7 +74,7 @@ _Written 2026-12-01. Proposal only: nothing is written until it is approved._
 - **Not a duplicate because:** the three how-to-set pages each explain one setting. This page is a single worksheet: inputs (hardness, iron, people, valve type) in, settings out, with a worked example and an SVG flow. Build it as a table-driven worksheet in Markdown. If an interactive calculator is wanted, that is a separate code task.
 - **Risk:** overlap with those three pages. Keep the explanations there and link to them; this page only computes.
 
-### 4. Do Shower Filters Work on Hard Water?
+### 4. Do Shower Filters Work on Hard Water? — ON HOLD: needs product verification
 - **Cluster:** renters / hair and skin
 - **Slug:** `/blog/do-shower-filters-work-on-hard-water/`
 - **Intent:** informational. A renter who cannot install a softener wants to know whether a shower filter fixes hard-water hair and skin.
@@ -89,7 +89,7 @@ _Written 2026-12-01. Proposal only: nothing is written until it is approved._
 - **Not a duplicate because:** shower filters appear only as one-line asides on nine pages. No page answers what KDF, vitamin C and carbon cartridges do and do not do about calcium and magnesium.
 - **Needs research:** what each filter medium is documented to remove, from makers' own claims and any certification listings.
 
-### 5. Rotten-Egg Hot Water: The Water Heater Anode Rod
+### 5. Rotten-Egg Hot Water: The Water Heater Anode Rod — ON HOLD: needs product verification
 - **Cluster:** well water (sulfur)
 - **Slug:** `/blog/water-heater-anode-rod-sulfur-smell/`
 - **Intent:** problem-solving. The smell is only on the hot side: magnesium, aluminum/zinc or powered anode?
@@ -160,7 +160,7 @@ _Written 2026-12-01. Proposal only: nothing is written until it is approved._
 - **Not a duplicate because:** a full-text search for "brine tank" near smell or odour returns no page. The sanitize and cleaning pages give procedures; this page diagnoses the smell first (bacterial, drain backflow, contaminated salt) and points to the right procedure.
 - **Risk:** some overlap with the sanitize page's "If the Smell Came Back" section. Keep that section short and link here.
 
-### 10. Water Softener Resin Tank Leaking or Cracked
+### 10. Water Softener Resin Tank Leaking or Cracked — ON HOLD: weak evidence
 - **Cluster:** troubleshooting
 - **Slug:** `/blog/water-softener-resin-tank-leaking/`
 - **Intent:** problem-solving: repair or replace.
@@ -189,7 +189,7 @@ _Written 2026-12-01. Proposal only: nothing is written until it is approved._
 - **Needs research:** surface-care guidance from fixture and stone makers.
 - **Not a duplicate because:** the symptom pages each treat one fixture. This page is the cross-reference renters need before cleaning anything they do not own: an acid-strength vs surface chart, drawn as SVG.
 
-### 12. Hard Water and Eczema: What the Trials Found
+### 12. Hard Water and Eczema: What the Trials Found — ON HOLD: health claims
 - **Cluster:** hair and skin
 - **Slug:** `/blog/hard-water-and-eczema/`
 - **Intent:** informational and health-adjacent.
