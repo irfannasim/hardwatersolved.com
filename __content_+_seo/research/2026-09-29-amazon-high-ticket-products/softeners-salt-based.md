@@ -178,12 +178,13 @@ Researched 2026-09-29. Every ASIN below was seen in an amazon.com result URL. No
 - Fits categories: 2, 7, 11
 - Notes: Also B07R75HS4M (Harmony with Fine Mesh Resin; the grain size varies by variant). Fine-mesh prices at Aquasure: 32k $599.99, 64k $849.99, 72k $849.99.
 
-### Aquasure Harmony Series 32,000 Grains
+### Aquasure Harmony Series 48,000 Grains (current listing)
 - ASIN: B07F175C2R | URL: https://www.amazon.com/dp/B07F175C2R
-- Price: $539.99 approx (aquasureusa.com)
-- Specs: Digital metered head, 1–2 bathrooms
-- Fits categories: 1, 11
-- Notes: Also seen: B0GXWMJM69 (32k, newer listing); B0DJRQ938W (30k); B07R448LWM (30k fine mesh; fits 1 and 7); B07QX2Y81D (32k bundle with sediment/GAC/zinc pre-filters; fits 1 and 8).
+- Correction (2026-12-01): this entry first filed B07F175C2R as the 32,000-grain model. It was checked manually on Amazon on 2026-12-01 and is the 48,000-grain model. It is the 48k listing the site links; the older 48k listing in the entry above, B07F19VL3P, is the one plan rule 15 records as unavailable.
+- Price: not recorded for this listing. Aquasure's own store listed the 48k (AS-HS48D) at $629.99 when this research was done (see the sizes note in the entry above).
+- Specs: as the 48k entry above (AS-HS48D): Aquatrol digital metered head, 3–4 bathrooms.
+- Fits categories: 2, 11
+- Notes: The $539.99 price and "1–2 bathrooms" first recorded here belong to the 32,000-grain model (AS-HS32D) on aquasureusa.com, not to this listing. The site links the 32k as B07F18VG8L (plan rule 15). Other Harmony listings seen alongside it: B0GXWMJM69 (32k, newer listing); B0DJRQ938W (30k); B07R448LWM (30k fine mesh; fits 1 and 7); B07QX2Y81D (32k bundle with sediment/GAC/zinc pre-filters; fits 1 and 8).
 
 ### Aquasure Harmony Series 64,000 Grains
 - ASIN: B07F1W1JBD | URL: https://www.amazon.com/dp/B07F1W1JBD
@@ -228,7 +229,7 @@ Researched 2026-09-29. Every ASIN below was seen in an amazon.com result URL. No
 | Brand | On Amazon? | Models / ASINs |
 |---|---|---|
 | SpringWell (salt-based SS) | Yes | B086Q7NS7S (SS salt softener), B07PHV7PT8 (filter + salt combo), B0FT423F94 and B0HJSNQWD2 (well + salt). Sizes SS1/SS4/SS+ are not confirmed per listing |
-| Aquasure Harmony | Yes, many listings | 32k B07F175C2R / B0GXWMJM69; 30k B0DJRQ938W; 48k B07F19VL3P; 48k fine mesh + pre-filter B0855SBJ7D; fine mesh B07R75HS4M / B07R448LWM; 64k B07F1W1JBD; bundles B07QX2Y81D, B07QY4WLCC, B0H8G7QH1W, B0C31YLYG1 |
+| Aquasure Harmony | Yes, many listings | 32k B07F18VG8L (per plan rule 15) / B0GXWMJM69; 30k B0DJRQ938W; 48k B07F175C2R (checked on Amazon 2026-12-01), older 48k listing B07F19VL3P; 48k fine mesh + pre-filter B0855SBJ7D; fine mesh B07R75HS4M / B07R448LWM; 64k B07F1W1JBD; bundles B07QX2Y81D, B07QY4WLCC, B0H8G7QH1W, B0C31YLYG1 |
 | Aquasure Fortitude Pro | Yes, but **it is not a softener**. It is a 1.5 cu ft KDF/GAC whole-house carbon filter with a 20" pleated sediment filter (5-year warranty) | B07G3N721S, B09KZ4DLKD, B07G3LLD6J. Use it only as the "carbon stage" partner for category 8 |
 | DuraWater | Yes, with an Amazon brand store (5600SXT and 9100SXT pages) | 48k B00MYEV6VC / B010MR6T2I / B09TRXDHWB / B09NF2D5GB (10%); 32k B010E88YBE / B075XTFHR2 (10%); Iron Blaster 48k B004LYGBWM; RO bundle B07PR18ZB3. 64k and 80k DuraWater ASINs not captured (gap) |
 | AFWFilters | Yes, the widest range | Iron Pro 2 64k B004LUJ6L4 / B075ZJ3W9P; Iron Pro 2 48k B075ZFYTNH; 64k fine-mesh variants B0842XTFQY etc.; 10% resin 48k B00YFOTWZG, 32k B071JCX9NK / B07JZW89LG, 40k B07K1JPF1H; 9100SXT twin B000GE8T6M, B000GE8T6C, B00A6GSI0M (96k), B00A6GU3LY (110k); 48k B00OGN3162 |
