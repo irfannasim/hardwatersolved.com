@@ -23,11 +23,9 @@ faqs:
     answer: "Yes. SpringWell ships it for DIY installation with an illustrated guide, and the steps are typical of a whole-house softener: cut the main line, fit the bypass and connectors, run a drain line, fill the brine tank with 4 to 5 bags of salt, then program it from the phone app and run a 90-minute first regeneration. You need a drain, a power outlet, and local code compliance, which may require a licensed plumber."
 ---
 
-**A SpringWell water softener is a fair-value DIY salt-based softener, provided you know three things the product page does not spell out.** It ships with a Bluetooth head whose maker SpringWell does not name. Its resin grade is not stated on the brand's own page. And its "6-month money-back guarantee" covers uninstalled units only; once it is plumbed in, you are relying on a troubleshooting promise and the warranty. Programmed with a realistic capacity figure, the SS4 (48,000 grains, sold direct) is a sound softener for a typical family. Programmed straight from the manual, it can run hard before it regenerates.
+**A SpringWell water softener is a capable DIY salt-based softener, provided you know three things the product page does not spell out.** It ships with a Bluetooth head whose maker SpringWell does not name. Its resin grade is not stated on the brand's own page. And its "6-month money-back guarantee" covers uninstalled units only; once it is plumbed in, you are relying on a troubleshooting promise and the warranty. Programmed with a realistic capacity figure, the SS4 (48,000 grains, sold direct) is a sound softener for a typical family. Programmed straight from the manual, it can run hard before it regenerates.
 
 This SpringWell water softener review is built from SpringWell's product page, its SS1/SS4 installation guide, its warranty page and its shipping and returns policy, all read on 1 October 2026. Nothing here comes from physical testing.
-
-*Disclosure: Hard Water Solved may earn a commission if you buy through links on this page, at no extra cost to you. It does not change which products we include or how we rank them. [Read our disclaimer](/disclaimer/).*
 
 > **How this review was put together.** Specs from springwellwater.com; programming values from the [SS1/SS4 installation instructions](https://www.springwellwater.com/wp-content/uploads/2020/01/SS1_SS4-Installation-Instructions.pdf); warranty and guarantee wording quoted from SpringWell's [warranty page](https://www.springwellwater.com/warranty/) and [shipping and returns policy](https://www.springwellwater.com/shipping/). Capacity is restated at a stated salt dose using industry per-cubic-foot figures, because SpringWell rates its units only by grain number. Where SpringWell does not publish a detail, this review says so rather than filling the gap. **Prices are not listed here** because they change often; check the current price on SpringWell's own store. Its Amazon listings showed "Currently unavailable" on 1 October 2026.
 
@@ -192,6 +190,17 @@ SpringWell has Amazon listings for this softener and for its softener-plus-filte
 - **SpringWell water filter and salt softener combo.** The softener plus a whole-house carbon filter, sold direct in three sizes.
 
 If the Amazon listings come back, compare the price on the day and check whose returns policy applies. The warranty requires registration with SpringWell either way.
+
+## SpringWell Softener Alternatives on Amazon
+
+If you would rather buy a salt-based softener through Amazon, these are the closest equivalents to the SS4 among the softeners this site has reviewed. Neither is a SpringWell product.
+
+| Alternative | Why it compares | How it differs from the SS4 | Amazon |
+|---|---|---|---|
+| AFWFilters Fleck 5600SXT 48k, 10% resin | The same 48,000-grain class in a 10-inch tank, with a metered valve | The resin grade is stated: 10% crosslink. The Fleck valve is one most water treatment suppliers stock parts for. The warranty is shorter, 5 years on the control head and 10 on the tank, and there is no app | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
+| SoftPro Elite 48k | A brand-supported system with a long stated warranty, sold with its own valve rather than a Fleck or Clack | Upflow brining and 10% crosslink resin. SoftPro does not state the resin volume or tank diameter, and independent reviewers report the valve is made by Canature, so parts come through the brand | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
+
+Either one needs the same care as the SpringWell. Program the capacity from your salt dose rather than the box rating, as shown in [how to set softener capacity and reserve](/blog/how-to-set-softener-capacity-and-reserve/). On a well with iron, manganese or hydrogen sulfide, put a filter ahead of it.
 
 ## Who Should Not Buy the SpringWell Softener
 

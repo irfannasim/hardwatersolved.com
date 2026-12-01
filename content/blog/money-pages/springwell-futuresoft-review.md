@@ -27,8 +27,6 @@ faqs:
 
 Whether FutureSoft suits your home comes down to its limits more than its claim. SpringWell's own specification table sets **iron, manganese, copper, oil and hydrogen sulfide at 0 ppm**, chlorine at 3 ppm or less, pH between 7.0 and 9.5, and hardness at 81 grains per gallon or less. Its installation guide adds: "Do not install on well water unless you have spoken to a customer service representative first."
 
-*Disclosure: Hard Water Solved may earn a commission if you buy through links on this page, at no extra cost to you. It does not change which products we include or how we rank them. [Read our disclaimer](/disclaimer/).*
-
 > **How this review was put together.** Specs and limits are from SpringWell's FutureSoft product page and the [FS1/FS4 installation instructions](https://www.springwellwater.com/wp-content/uploads/2020/01/FS1_FS4-Installation-Instructions.pdf); warranty wording is quoted from SpringWell's [warranty page](https://www.springwellwater.com/warranty/). The independent benchmark is [WateReuse Research Foundation project 08-06](https://watereuse.org/watereuse-research/08-06-evaluation-of-alternatives-to-domestic-ion-exchange-water-softeners/). Nothing here comes from physical testing. **Prices are not listed here** because they change often; check the current price on SpringWell's own store. Its Amazon listings showed "Currently unavailable" on 1 October 2026.
 
 ## SpringWell FutureSoft Review: The Short Version
@@ -167,6 +165,17 @@ SpringWell has Amazon listings for the FutureSoft FS1 and for its well water fil
 - **SpringWell whole-house well water filter and salt-free conditioner combo.** An iron, sulfur and manganese filter ahead of FutureSoft, which is the configuration SpringWell's own limits call for on most wells. Sold direct, at a higher price than FutureSoft alone.
 
 If the Amazon listings come back, check which returns policy applies there. Registration with SpringWell is required for the warranty either way.
+
+## FutureSoft Alternatives on Amazon
+
+If you would rather buy a salt-free conditioner through Amazon, these are the closest equivalents this site has reviewed. Neither is a SpringWell product, and, like FutureSoft, neither one softens water.
+
+| Alternative | Why it compares | How it differs from FutureSoft | Amazon |
+|---|---|---|---|
+| Watts OneFlow Plus (OFPSYS) | Whole-house scale prevention by crystallization, with no salt, drain or electricity | A cartridge system rather than a media tank: a 20-micron carbon block ahead of a OneFlow scale cartridge that Watts rates for 250,000 gallons or 3 years. Watts lists a flow range of 0.5 to 10 gpm | [Check price on Amazon](https://www.amazon.com/dp/B01H273O4M) |
+| NuvoH2O Manor | Whole-house scale control for homes over 1,500 sq ft, with no salt, drain or electricity | It works differently. The cartridge doses citric acid, which binds calcium as calcium citrate and nudges pH down, instead of forming crystals. NuvoH2O gives the cartridge about 6 months or 50,000 gallons | [Check price on Amazon](https://www.amazon.com/dp/B01ASXMI44) |
+
+The same water rules apply to both. Iron, manganese and sulfur need pretreatment, and Watts caps iron at 0.3 ppm and manganese at 0.05 ppm. How crystallization media and citric acid dosing differ is covered in [how a salt-free water conditioner works](/blog/how-does-a-salt-free-water-conditioner-work/).
 
 ## Who Should Not Buy the SpringWell FutureSoft
 
