@@ -25,6 +25,15 @@ faqs:
 
 This **Whirlpool water softener review** answers the question the box does not: Whirlpool doesn't make it. **Water Channel Partners** of Eagan, Minnesota manufactures and warrants Whirlpool softeners under licence, and sells the same kind of single-tank cabinet softener under its own **EcoPure** brand. What you get at the big-box price is an NSF-certified, very salt-efficient cabinet unit. Its full warranty is short unless you keep buying Whirlpool's cleanser, and parts are sold under Whirlpool part numbers. One more thing changed this year: on 1 October 2026 none of the Whirlpool softener listings on Amazon had an active offer.
 
+**Who it suits:** a small to mid-sized household on city or low-iron well water that wants a certified, efficient, compact cabinet. **Who should look elsewhere:** households that regularly draw more than about 8 gpm (unless they buy the WHES48 or WHEC46), and owners who won't keep the cleanser schedule the long warranty depends on.
+
+**Alternatives you can buy online.** These are not Whirlpool products. More options are under [Amazon status and three alternatives](#amazon-status-and-three-alternatives).
+
+| Alternative | How it compares | Amazon |
+|---|---|---|
+| EcoPure EP42, 42,000 grain | A cabinet softener sold under Water Channel Partners' own EcoPure brand, with predictive AutoSense regeneration; no Wi-Fi | [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK) |
+| Aquasure Harmony 48,000-grain softener | A two-tank metered system with 1.5 cubic feet of resin, for more capacity and flow than a cabinet gives, if you have the space | [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R) |
+
 ## 5 Facts Checked in This Whirlpool Water Softener Review
 
 1. **Maker:** Water Channel Partners, under licence from Whirlpool. Earlier documents named Ecodyne Water Systems.

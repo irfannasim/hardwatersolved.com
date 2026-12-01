@@ -25,6 +25,16 @@ faqs:
 
 This **RainSoft water softener review** is mainly about the sale, because that is where the decision gets made. The equipment itself is certified: RainSoft's EC5 series is tested and certified by NSF International to NSF/ANSI 44. But RainSoft is sold through in-home appointments by independent dealers, with no published prices, often as a package with financing and a lifetime warranty. That warranty is real, but it covers parts, not labor, applies to the first purchaser only, requires genuine RainSoft parts, and depends on returning a signed registration card. Know those conditions, and the total you will pay, before you sign anything.
 
+**Worth considering if** you want a dealer-installed package and plan to stay in the home. **Look elsewhere if** you plan to sell, because the warranty is written for the first purchaser, or want to maintain it yourself, because genuine RainSoft parts are required to keep it. How to work out what a financed quote really costs is covered under [the financing total](#rainsoft-water-softener-review-the-financing-total).
+
+**Alternatives you can buy online.** These are not RainSoft products, and you install and maintain them yourself or through a plumber. They are compared under [RainSoft alternatives on Amazon](#rainsoft-alternatives-on-amazon).
+
+| Alternative | What it includes | Amazon |
+|---|---|---|
+| Aquasure Harmony 48k | 48,000-grain metered softener only, on Aquasure's own valve | [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R) |
+| AFWFilters Fleck 5600SXT 48k, 10% resin | Softener only, on a standard Fleck valve with parts from many sellers | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
+| APEC WH-SOFTENER-30-FG | 30,000-grain softener plus a 75 GPD drinking-water RO system, for quotes that bundle both | [Check price on Amazon](https://www.amazon.com/dp/B0CM8CLZZ4) |
+
 ## RainSoft at a Glance
 
 > **Method.** Warranty language is quoted from the RainSoft EC5 owner's manual (part 16842, revision J, January 2021). Product names come from RainSoft's current water softener page on rainsoft.com. No unit was physically tested, and no sales visit was attended. RainSoft is not sold on Amazon; the alternatives below were checked against their Amazon listings and brand stores. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.

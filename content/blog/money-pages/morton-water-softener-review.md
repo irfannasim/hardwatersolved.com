@@ -27,6 +27,15 @@ faqs:
 
 The bigger problem is availability. The Morton MSD34C showed as unavailable on Amazon when we checked on 1 October 2026, so this review also covers two alternatives from the same maker.
 
+**Who it suits:** a modest home moving off a timer softener or a heavy salt dose, on water with no more than about 9 ppm of clear-water iron. **Who should look elsewhere:** households with high peak flow, since the M34 is rated at 7.8 gpm, and buyers who want more than one year of cover on non-tank parts.
+
+**Alternatives you can buy online.** These are not Morton products. The EcoPure comes from the company that makes Morton's softeners; more detail is under [alternatives on Amazon](#alternatives-on-amazon).
+
+| Alternative | How it compares | Amazon |
+|---|---|---|
+| EcoPure EP42, 42,000 grain | Same maker, for bigger households; retailer listings give up to 110 gpg of hardness and 11 ppm of iron | [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK) |
+| AFWFilters Fleck 5600SXT 48k, 10% resin | A conventional metered softener on a standard Fleck valve, the type the salt comparison below is made against | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
+
 ## Morton Water Softener Review: The Short Verdict
 
 - **Salt efficiency:** genuinely good on paper. The lab rating sits well above the 3,350 grains-per-pound floor that NSF/ANSI 44 sets for an efficiency-rated softener.

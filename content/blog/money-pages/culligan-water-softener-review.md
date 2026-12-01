@@ -27,6 +27,16 @@ A **Culligan water softener review** has to review two things: the softener and 
 
 That split decides whether Culligan is good value for you. Where the local dealer is responsive and fairly priced, you are paying a premium for a well-supported system. Where it is not, the same softener becomes an expensive unit you can only fix through one company.
 
+**Who it suits:** owners who want a dealer to handle everything and have a good one nearby. **Who should look elsewhere:** anyone who wants to buy parts or service from more than one source. Culligan publishes no prices; what owners report being quoted is covered under [how the Culligan franchise model works](#how-the-culligan-franchise-model-works).
+
+**Alternatives you can buy online.** These are not Culligan products, and none comes with a local dealer: you or a plumber install and program them. They are compared in more detail under [Culligan alternatives on Amazon](#culligan-alternatives-on-amazon).
+
+| Alternative | Closest to Culligan's | Amazon |
+|---|---|---|
+| SoftPro Elite 48k | Upflow brining and soft-water refill, aimed at salt efficiency | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
+| AFWFilters Fleck 5600SXT 48k, 10% resin | Metered single tank on a standard Fleck valve, with chlorine-resistant resin | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
+| AFWFilters Fleck 9100SXT twin 48k | Twin-tank continuous soft water, like the Smart HE Twin | [Check price on Amazon](https://www.amazon.com/dp/B000GE8T6M) |
+
 ## The Short Verdict
 
 > **Method.** This review is built from Culligan's current product page, its High Efficiency softener owner's guide (document 01021076, revision H, 11/19), and the certification statements printed in it. No unit was physically tested. Culligan is not sold on Amazon; the alternatives below were checked against their Amazon listings and brand stores. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.

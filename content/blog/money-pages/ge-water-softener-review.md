@@ -25,6 +25,15 @@ faqs:
 
 This **GE water softener review** has two answers, because there are now two GE ranges. The softeners most reviews describe, the GXSF30V, GXSH40V, GXSH45V, GXSHC40N and GXMH31H, are flagged as **obsolete** in GE's own product data, and none had an active Amazon offer on 1 October 2026. GE replaced them in October 2025 with a Wi-Fi range: the **GXSH35W**, **GXSH45W** and **GXMD30W**. The old and new units are close relatives. Both are NSF/ANSI 44 certified cabinet softeners with very high salt efficiency and GE's one-year full warranty. If you find leftover stock, the new model is the benchmark its clearance price has to beat.
 
+**Who it suits:** a typical household on city water that wants a certified, efficient cabinet softener with flow alerts. **Who should look elsewhere:** wells with more than 5 ppm of iron (for the 2025 models), and large households with heavy simultaneous use, since the cabinet models are rated at 7.5 to 9.6 gpm.
+
+**Alternatives from other brands.** These are not GE products. The current GE models themselves are under [three current picks on Amazon](#three-current-picks-on-amazon).
+
+| Alternative | How it compares | Amazon |
+|---|---|---|
+| EcoPure EP42, 42,000 grain | A cabinet softener from Water Channel Partners, the company that makes Whirlpool's softeners; predictive AutoSense regeneration, no Wi-Fi | [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK) |
+| Aquasure Harmony 48,000-grain softener | A two-tank metered system with 1.5 cubic feet of resin, for more capacity and flow than a cabinet gives | [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R) |
+
 ## GE Water Softener Review: Which Models Are Current
 
 | Model | Type | GE status | First sold | Amazon |

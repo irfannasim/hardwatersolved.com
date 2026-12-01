@@ -27,6 +27,15 @@ This **EcoWater water softener review** starts from the thing most quotes skip: 
 
 EcoWater is a dealer brand, part of Berkshire Hathaway's Marmon Group, and publishes no prices, so this review maps what each tier unlocks and leaves the price comparison to two quotes from the same dealer.
 
+**Who it suits:** households with a good local EcoWater dealer, buying a Compact or 3700 Series unit for its long valve warranty. **Who should look elsewhere:** DIY owners, since parts and service run through dealers, and anyone buying it for leak protection, because HydroLink Plus alerts but does not shut off water.
+
+**Alternatives you can buy online.** No softener is sold on Amazon under the EcoWater name, and neither of these is an EcoWater product. Both are covered under [EcoWater alternatives on Amazon](#ecowater-alternatives-on-amazon).
+
+| Alternative | What it offers instead | Amazon |
+|---|---|---|
+| EcoPure EP42, 42,000 grain | A retail cabinet softener with predictive AutoSense regeneration; no Wi-Fi | [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK) |
+| Moen Flo smart water shutoff | Automatic shutoff on a detected leak, which HydroLink Plus lacks, for any softener | [Check price on Amazon](https://www.amazon.com/dp/B00C03D01Q) |
+
 ## The Verdict in One Table
 
 > **Method.** Every feature and warranty term below is taken from EcoWater's current spec sheets on ecowater.com, with each sheet's revision date. No unit was physically tested. EcoWater softeners are not sold on Amazon under the EcoWater name; the alternatives below were checked against their Amazon listings. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
