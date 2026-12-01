@@ -25,7 +25,7 @@ faqs:
 
 A **Culligan water softener rental** usually costs about $50 a month, before salt, at the dealers whose prices are published, and introductory offers can start far lower. That monthly fee buys the softener, its installation and its service, with no large upfront payment. What it costs over time depends on how long you stay. At $50 a month, renting costs more than buying an online softener installed by a plumber in under three years, and more than a typical Culligan purchase in about five. Before you sign, the agreement terms matter as much as the rate.
 
-> **How this page was put together.** Rental rates come from Culligan dealer location pages on culliganwater.com and from published owner reports. The crossover chart is a simple cumulative cost model, using the purchase prices stated below and an owner upkeep allowance from our [renting vs buying a water softener](/blog/renting-vs-buying-a-water-softener/) guide. Warranty conditions are from Culligan's high efficiency softener owner's guide. No dealer was visited and no equipment was physically tested. Culligan is not sold on Amazon, so the purchase alternatives were checked against retailer and brand-store listings. **Prices of individual online softeners are not listed here** because they change often. Use the buttons to see the current price on Amazon.
+> **How this page was put together.** Rental rates come from Culligan dealer location pages on culliganwater.com and from published owner reports. The crossover chart is a simple cumulative cost model, using the purchase prices stated below and an owner upkeep allowance from our [renting vs buying a water softener](/blog/renting-vs-buying-a-water-softener/) guide. The two online purchase figures are illustrative budgets built on brand-store prices recorded on 29 September 2026: Aquasure's own store for the Harmony 32,000-grain and AFWFilters' own store for its 48,000-grain Fleck 5600SXT with 10% resin. They are not Amazon prices, and Amazon's price may differ. Warranty conditions are from Culligan's high efficiency softener owner's guide. No dealer was visited and no equipment was physically tested. Culligan is not sold on Amazon, so the purchase alternatives were checked against retailer and brand-store listings. **Prices of individual online softeners are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
 ## What Culligan Rental Costs per Month
 
@@ -61,7 +61,7 @@ Year two has no introductory months, so it costs about $600 in rent plus salt. T
 
 Renting avoids the purchase price; buying avoids the monthly fee. The crossover is the month at which the rent you have paid passes the cost of owning. The chart compares $50 a month in rent with two purchases:
 
-- **An online softener installed by a plumber, an illustrative $1,400.** For example, an AFWFilters Fleck 5600SXT 48,000-grain softener plus roughly $600 of plumber labor and fittings. The softener's own price changes, so check the current price and availability on Amazon. [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG)
+- **An online softener installed by a plumber, an illustrative $1,400.** For example, an AFWFilters Fleck 5600SXT 48,000-grain softener plus roughly $600 of plumber labor and fittings. The softener's own price changes, so check it in the comparison table below before you rely on this figure.
 - **A Culligan purchase, an illustrative $2,500.** That is the bottom of the upstate New York purchase quotes above. Many Culligan purchases cost more.
 
 Both purchase lines include **$7 a month** of owner upkeep, which is a $25 yearly allowance for supplies plus $60 a year set aside towards resin or valve repairs. Salt is left out on both sides, because a renter buys or orders salt too.
@@ -77,7 +77,7 @@ The same arithmetic at other rents and purchase prices is in the table. Each fig
 | Culligan purchase, low quote | about $2,500 | month 90 | month 59 | month 35 | month 23 |
 | Culligan purchase, mid quote | about $4,000 | month 143 | month 94 | month 55 | month 36 |
 
-*Illustrative. Flat rent; real rentals may rise. The $700 DIY figure assumes an Aquasure Harmony 32,000-grain softener at its retail price when this page was written, plus fittings and start-up salt.* [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L)
+*Illustrative. Flat rent; real rentals may rise. The $700 DIY figure is a budget for a 32,000-grain two-tank softener at its maker's store price, plus fittings and start-up salt.*
 
 **What ten years costs.** At $50 a month, ten years of rent is $6,000. Owning the plumber-installed online softener for the same ten years costs about $2,240 with upkeep, and the illustrative $2,500 Culligan purchase about $3,340. If the rent rises 5% a year, ten years of rental comes to about $7,550, and the crossover against the $2,500 purchase moves forward to about month 53.
 
@@ -126,7 +126,7 @@ Culligan softeners are not sold on Amazon; only Culligan filter housings and car
 
 | Alternative | Why it is a fair comparison | Current price |
 |---|---|---|
-| Aquasure Harmony 32,000-grain | Metered two-tank softener for 1 to 2 bathrooms; among the cheapest complete systems for a DIY install | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
+| Aquasure Harmony 32,000-grain | Metered two-tank softener for 1 to 2 bathrooms, suited to a DIY install | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
 | AFWFilters Fleck 5600SXT 48,000-grain, 10% resin | Metered softener on a standard Fleck valve, with chlorine-resistant resin for city water and parts from many sellers | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
 | A Culligan purchase quote | The same dealer and service, owned rather than rented | Ask your dealer; it is not published |
 

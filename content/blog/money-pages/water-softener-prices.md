@@ -40,7 +40,7 @@ Every cell below is either a rounded online price for that type and size or a pu
 
 *Salt-free sizes are by bathrooms and flow rather than grains, so they are placed in the columns by step, not capacity. The upflow figures are for city-water models.*
 
-> **How we built the matrix.** Nothing was physically tested. Online figures are equipment-only prices from makers' and sellers' own stores in early October 2026, rounded to set a range for each type and size rather than to price any one listing. Dealer ranges are published owner quotes and cost surveys, cited where used, because no dealer brand publishes a price list.
+> **How we built the matrix.** Nothing was physically tested. Online figures are equipment-only prices from makers' and sellers' own stores in early October 2026, rounded to set a range for each type and size rather than to price any one listing. None of them is an Amazon price, and Amazon's price for a listing may differ. Dealer ranges are published owner quotes and cost surveys, cited where used, because no dealer brand publishes a price list.
 >
 > - **Normalised:** capacity is re-stated at 6 lb of salt per cubic foot of resin, an efficient setting, not the box rating.
 > - **Excluded:** the Whirlpool WHES18 cabinet and the GE GXSHC40N, both "Currently unavailable" on Amazon on 2 October 2026; GE lists the GXSHC40N as obsolete.
@@ -65,9 +65,9 @@ It is not an argument for buying the biggest. An oversized bed on a household th
 
 ## Water Softener Prices by Type
 
-### Cabinet softeners: about $500 to $750
+### Cabinet softeners
 
-A cabinet puts the resin tank inside the salt bin. It is the cheapest way into a whole-house softener and the easiest to fit in a closet, but salt storage is small and most use proprietary valves.
+Online, cabinets run about $500 to $750 for the equipment. A cabinet puts the resin tank inside the salt bin. It is the cheapest way into a whole-house softener and the easiest to fit in a closet, but salt storage is small and most use proprietary valves.
 
 **GE GXSH35W Smart, 35,000 grain.** One cubic foot of resin, Wi-Fi alerts, NSF/ANSI 44 certified by IAPMO R&T per its manual. On price per usable grain it lands close to a 32,000-grain two-tank unit.
 
@@ -77,9 +77,9 @@ A cabinet puts the resin tank inside the salt bin. It is the cheapest way into a
 
 [Check price on Amazon](https://www.amazon.com/dp/B01N5S92DK)
 
-### Single-tank metered softeners: about $760 to $1,050
+### Single-tank metered softeners
 
-The standard two-tank design: a resin tank with a metered valve on top and a separate brine tank. These are the price benchmark for everything else, because the Fleck 5600SXT valve is serviced by many sellers.
+Online, these run about $760 to $1,050 for the equipment. The standard two-tank design: a resin tank with a metered valve on top and a separate brine tank. These are the price benchmark for everything else, because the Fleck 5600SXT valve is serviced by many sellers.
 
 **AFWFilters Fleck 5600SXT 48,000 grain.** The 1.5 cubic foot high-capacity resin system, the benchmark 48k single tank.
 
@@ -89,41 +89,41 @@ The standard two-tank design: a resin tank with a metered valve on top and a sep
 
 [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG)
 
-### Softener plus iron filter: about $765 to $1,100
+### Softener plus iron filter
 
-Fine mesh resin removes some dissolved iron along with hardness. It costs a few dollars more than standard resin at each size.
+Online, these run about $765 to $1,100 for the equipment. Fine mesh resin removes some dissolved iron along with hardness. It costs a few dollars more than standard resin at each size.
 
 **AFWFilters Iron Pro 2, 64,000 grain.** It costs only slightly more than the standard 64k. The seller rates it for ferrous iron up to 6 ppm. Above that, or with oxidized iron, a separate filter is the answer, not a dearer softener; [water softener vs iron filter](/blog/water-softener-vs-iron-filter/) sets out where the line falls.
 
 [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4)
 
-### Upflow premium: about $1,370 to $1,590
+### Upflow premium
 
-Upflow (counter-current) brining gets more capacity from each pound of salt, and premium brands add longer valve warranties and phone support.
+Online, these run about $1,370 to $1,590 for the equipment. Upflow (counter-current) brining gets more capacity from each pound of salt, and premium brands add longer valve warranties and phone support.
 
 **SoftPro Elite 48,000 grain.** Sold in city water and well water versions, it costs well over the AFWFilters 48k with the same 10% resin grade. Upflow regeneration typically recovers 5% to 12% more capacity per pound of salt, which narrows the per-grain gap a little but does not close it. The mechanism is in [upflow vs downflow regeneration](/blog/upflow-vs-downflow-regeneration/).
 
 [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ)
 
-### Twin tank: about $1,230 to $1,710
+### Twin tank
 
-Two resin tanks alternate, so one is always in service and soft water never runs out during regeneration.
+Online, twins run about $1,230 to $1,710 for the equipment. Two resin tanks alternate, so one is always in service and soft water never runs out during regeneration. A twin with 1.5 cubic feet per tank costs roughly $600 more than one 1.5 cubic foot tank. Priced on the capacity of the tank in service, it comes to about $44 per 1,000 grains.
 
-**AFWFilters Fleck 9100SXT twin, 48,000 grain.** It has 1.5 cubic feet per tank, and a twin of this size costs roughly $600 more than one 1.5 cubic foot tank. Priced on the capacity of the tank in service, it comes to about $44 per 1,000 grains. The extra buys continuity and the use of the whole bed, which [single-tank vs twin-tank water softeners](/blog/single-tank-vs-twin-tank-water-softeners/) weighs against the price.
+**AFWFilters Fleck 9100SXT twin, 48,000 grain.** It has 1.5 cubic feet per tank. The extra cost buys continuity and the use of the whole bed, which [single-tank vs twin-tank water softeners](/blog/single-tank-vs-twin-tank-water-softeners/) weighs against the price.
 
 [Check price on Amazon](https://www.amazon.com/dp/B000GE8T6M)
 
-### Salt-free conditioners: about $1,785 to $2,320
+### Salt-free conditioners
 
-A template-assisted conditioner changes how hardness minerals behave; it does not remove them. It has no grain capacity, so it cannot be priced per grain.
+Bought direct from the maker, these run about $1,785 to $2,320. A template-assisted conditioner changes how hardness minerals behave; it does not remove them. It has no grain capacity, so it cannot be priced per grain.
 
 **SpringWell FutureSoft.** Sold in FS1, FS4 and FS+ sizes by bathroom count. Check the current price and availability on Amazon before you order, or buy it direct from SpringWell. Running costs are close to zero. Whether it suits your water is a different question from price, covered in [salt-based vs salt-free water treatment](/blog/salt-based-vs-salt-free-water-treatment/).
 
 [Check price on Amazon](https://www.amazon.com/dp/B07NP8JY4G)
 
-### Dealer systems: about $1,800 to $10,000 installed
+### Dealer systems, installed
 
-Culligan, Kinetico, EcoWater, RainSoft and Hague sell through local dealers and do not list whole-house softeners on Amazon. Their quotes include installation, and the brand does not publish prices.
+Installed by a dealer, these run about $1,800 to $10,000. Culligan, Kinetico, EcoWater, RainSoft and Hague sell through local dealers and do not list whole-house softeners on Amazon. Their quotes include installation, and the brand does not publish prices.
 
 ## Prices by Brand
 
@@ -149,7 +149,7 @@ Culligan's own buyer's guide says a softener "can cost anywhere between $500 and
 
 The same capacity costs very different amounts depending on who sells it:
 
-1. **Online, equipment only.** The lowest price. You or a plumber install it, program it and maintain it. Fleck-valve systems can be repaired with parts from many sellers.
+1. **Online, equipment only.** You or a plumber install it, program it and maintain it. Fleck-valve systems can be repaired with parts from many sellers.
 2. **Big-box and warehouse packages.** Fixr's [installation cost guide](https://www.fixr.com/costs/water-softener-installation) lists retailer packages from about $1,000 to $2,800 at one big-box chain and $4,000 to $6,000 at a warehouse club. The store arranges an installer; the equipment is usually a retail brand.
 3. **Local dealer.** One price for equipment, installation and a service relationship, often with financing on offer. The warranty is longer on paper, but labor after year one is usually the dealer's charge.
 
