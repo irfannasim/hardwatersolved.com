@@ -172,7 +172,8 @@ Researched 2026-09-29. Every ASIN below was seen in an amazon.com result URL. No
 
 ### Aquasure Harmony Series 48,000 Grain, Fine Mesh Resin + Pleated Sediment Pre-Filter
 - ASIN: B0855MSHTH | URL: https://www.amazon.com/dp/B0855MSHTH
-- Correction (2026-12-01): this entry first gave B0855SBJ7D. The live Amazon listing for this product was checked on 2026-12-01 and is B0855MSHTH, the ASIN aquasure-harmony-review links.
+- Correction (2026-12-01): this entry first gave B0855SBJ7D. The live Amazon listing for this product was checked on 2026-12-01 and is B0855MSHTH, the ASIN aquasure-harmony-review links. Since 2026-12-01 best-water-softener-and-filter-combos and best-water-softener-for-well-water link it too.
+- Verified on that listing (2026-12-01): Aquasure Harmony 48,000-grain softener with a pleated sediment pre-filter. Fine-mesh resin was NOT verified for B0855MSHTH. The fine-mesh and "up to 10 ppm iron" details in this entry come from Aquasure's store page for its fine-mesh model and must not be attached to this link until the listing confirms them.
 - Price: $699.99 approx (aquasureusa.com, AS-HS48FM, fine mesh without the pre-filter). Also sold at Menards and factorypure.com.
 - Specs: Fine-mesh resin, rated for up to 10 ppm iron (manufacturer claim). 3–4 bathrooms. 1" or 3/4" NPT. Includes a pleated sediment pre-filter.
 - Warranty: as above (5-year per Amazon copy)
@@ -230,7 +231,7 @@ Researched 2026-09-29. Every ASIN below was seen in an amazon.com result URL. No
 | Brand | On Amazon? | Models / ASINs |
 |---|---|---|
 | SpringWell (salt-based SS) | Yes | B086Q7NS7S (SS salt softener), B07PHV7PT8 (filter + salt combo), B0FT423F94 and B0HJSNQWD2 (well + salt). Sizes SS1/SS4/SS+ are not confirmed per listing |
-| Aquasure Harmony | Yes, many listings | 32k B07F18VG8L (per plan rule 15) / B0GXWMJM69; 30k B0DJRQ938W; 48k B07F175C2R (checked on Amazon 2026-12-01), older 48k listing B07F19VL3P; 48k fine mesh + pre-filter B0855MSHTH (corrected 2026-12-01 from B0855SBJ7D); fine mesh B07R75HS4M / B07R448LWM; 64k B07F1W1JBD; bundles B07QX2Y81D, B07QY4WLCC, B0H8G7QH1W, B0C31YLYG1 |
+| Aquasure Harmony | Yes, many listings | 32k B07F18VG8L (per plan rule 15) / B0GXWMJM69; 30k B0DJRQ938W; 48k B07F175C2R (checked on Amazon 2026-12-01), older 48k listing B07F19VL3P; 48k + pleated sediment pre-filter B0855MSHTH (corrected 2026-12-01 from B0855SBJ7D; fine mesh not verified for this listing); fine mesh B07R75HS4M / B07R448LWM; 64k B07F1W1JBD; bundles B07QX2Y81D, B07QY4WLCC, B0H8G7QH1W, B0C31YLYG1 |
 | Aquasure Fortitude Pro | Yes, but **it is not a softener**. It is a 1.5 cu ft KDF/GAC whole-house carbon filter with a 20" pleated sediment filter (5-year warranty) | B07G3N721S, B09KZ4DLKD, B07G3LLD6J. Use it only as the "carbon stage" partner for category 8 |
 | DuraWater | Yes, with an Amazon brand store (5600SXT and 9100SXT pages) | 48k B00MYEV6VC / B010MR6T2I / B09TRXDHWB / B09NF2D5GB (10%); 32k B010E88YBE / B075XTFHR2 (10%); Iron Blaster 48k B004LYGBWM; RO bundle B07PR18ZB3. 64k and 80k DuraWater ASINs not captured (gap) |
 | AFWFilters | Yes, the widest range | Iron Pro 2 64k B004LUJ6L4 / B075ZJ3W9P; Iron Pro 2 48k B075ZFYTNH; 64k fine-mesh variants B0842XTFQY etc.; 10% resin 48k B00YFOTWZG, 32k B071JCX9NK / B07JZW89LG, 40k B07K1JPF1H; 9100SXT twin B000GE8T6M, B000GE8T6C, B00A6GSI0M (96k), B00A6GU3LY (110k); 48k B00OGN3162 |
