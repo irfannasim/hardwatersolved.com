@@ -3418,7 +3418,7 @@ These add to the Part 1 writer rules; they do not replace them.
 - **Amazon products ($100+):**
   - AFWFilters Iron Pro 2 64k — [B004LUJ6L4](https://www.amazon.com/dp/B004LUJ6L4) — ~$875 (store.afwfilters.com) — Fleck 5600SXT, 2.0 cu ft fine mesh, Fe ≤6 ppm (ferrous only), 18x33 brine tank
   - AFWFilters Iron Pro 2 48k — [B075ZFYTNH](https://www.amazon.com/dp/B075ZFYTNH) — ~$789 (store.afwfilters.com) — same design, smaller bed
-  - Aquasure Harmony 48k fine mesh + sediment prefilter — [B0855SBJ7D](https://www.amazon.com/dp/B0855SBJ7D) — ~$700 (aquasureusa.com) — maker claims iron ≤10 ppm
+  - Aquasure Harmony 48k fine mesh + sediment prefilter — [B0855MSHTH](https://www.amazon.com/dp/B0855MSHTH) — ~$700 (aquasureusa.com) — maker claims iron ≤10 ppm — *corrected 2026-12-01: first listed here as B0855SBJ7D; the live Amazon listing for this product is B0855MSHTH.*
   - DuraWater Iron Blaster 48k / 80k — [B0761Y6G1K](https://www.amazon.com/dp/B0761Y6G1K) / [B075ZCNBVM](https://www.amazon.com/dp/B075ZCNBVM) — price unverified — Fleck 5600SXT, fine-mesh resin per listing (confirm before publishing)
   - SpringWell Salt & Well Water System — [B0FT423F94](https://www.amazon.com/dp/B0FT423F94) — price unverified — confirm contents on the listing
 - **Feeders:** `/blog/water-softener-for-well-water/`, `/blog/can-a-water-softener-remove-iron/`, `/blog/how-iron-changes-water-softener-sizing/`
@@ -4147,7 +4147,7 @@ These add to the Part 1 writer rules; they do not replace them.
   - Aquasure Harmony 48,000-grain — [B07F175C2R](https://www.amazon.com/dp/B07F175C2R) — *corrected 2026-12-01: first listed here as the 32k; checked on Amazon, B07F175C2R is the 48,000-grain listing. The ~$540 aquasureusa.com price was for the 32k model (AS-HS32D), which the site links as B07F18VG8L (rule 15).*
   - Aquasure Harmony 48k — [B07F19VL3P](https://www.amazon.com/dp/B07F19VL3P) — ~$630
   - Aquasure Harmony 64k — [B07F1W1JBD](https://www.amazon.com/dp/B07F1W1JBD) — ~$750 (confirm listing title; search showed only "64000")
-  - Aquasure Harmony 48k fine mesh + prefilter — [B0855SBJ7D](https://www.amazon.com/dp/B0855SBJ7D) — ~$700
+  - Aquasure Harmony 48k fine mesh + prefilter — [B0855MSHTH](https://www.amazon.com/dp/B0855MSHTH) — ~$700 — *corrected 2026-12-01: first listed here as B0855SBJ7D; the live Amazon listing for this product is B0855MSHTH.*
   - Warranty conflict to resolve in the review: 5-yr (Amazon copy) vs 2-yr (aquasureusa.com)
 - **Feeders:** `/blog/common-water-softener-installation-mistakes/`
 - **Links (informational only):** up `/blog/salt-based-vs-salt-free-water-treatment/` (H7); across `/blog/common-water-softener-installation-mistakes/`
