@@ -118,7 +118,7 @@ No softener is sold on Amazon under the EcoWater name. If you want similar engin
 | EcoPure EPH130 softener and filter | Same maker's hybrid cabinet with softening resin and filtration media in one unit; AutoSense regeneration; listed for households of up to 5 people. Its grain rating is not given in the listing title, so confirm it before you buy | [Check price on Amazon](https://www.amazon.com/dp/B0GMYSW7MG) |
 | Moen Flo smart water shutoff | Adds what HydroLink Plus lacks: automatic shutoff on a detected leak, for any softener | [Check price on Amazon](https://www.amazon.com/dp/B00C03D01Q) |
 
-The Wi-Fi softener most often suggested as an online equivalent, GE's smart cabinet model, is listed by GE as no longer manufactured, so it is not included. If insurance is part of the reason you want leak alerts, check what your policy says about softener leaks first; [homeowners insurance and water softener leaks](/blog/homeowners-insurance-water-softener-leak/) covers the usual wording.
+GE's smart cabinet softeners are the Wi-Fi option most often suggested as an online equivalent. Like HydroLink Plus, their SmartHQ app sends low-salt and water-flow alerts, and whole-house shutoff needs a separate GE valve, so they do not close the gap the Moen Flo above covers. If insurance is part of the reason you want leak alerts, check what your policy says about softener leaks first; [homeowners insurance and water softener leaks](/blog/homeowners-insurance-water-softener-leak/) covers the usual wording.
 
 ## Who an EcoWater Softener Is Wrong For
 
