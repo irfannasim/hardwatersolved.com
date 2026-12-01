@@ -16,7 +16,7 @@ faqs:
   - question: "What credit score do you need for water softener financing?"
     answer: "It depends on the lender the dealer uses, and lenders do not publish one fixed cutoff. Promotional 0% plans usually go to applicants with stronger credit, and others are offered a standard rate. Ask which lender is behind the offer, whether the application is a hard credit check, and what APR applies if you are not approved for the promotion."
   - question: "Is it better to finance or rent a water softener?"
-    answer: "Financing ends with you owning the softener; renting never does. At $40 a month, ten years of rent is $4,800, which is less than a ten-year loan at 14.99% on a $3,500 system in our example, but more than cash or a 0% plan paid on time. Renting includes service, so it suits short stays. For owners staying put, buying for cash or at 0% is cheapest."
+    answer: "Financing ends with you owning the softener; renting never does. At $40 a month, ten years of rent is $4,800, which is less than a ten-year loan at 14.99% on a $3,500 system in our example, but more than cash or a 0% plan paid on time. Renting includes service, so it suits short stays. For owners staying put, buying for cash or at 0% is the most economical."
   - question: "Can I cancel water softener financing after signing?"
     answer: "If the sale was made in your home, the FTC's Cooling-Off Rule usually lets you cancel for a full refund until midnight of the third business day after the sale, for purchases of $25 or more. Send the cancellation notice in writing and keep proof of the date. After that window, cancelling a loan generally means paying it off."
 ---
@@ -164,4 +164,4 @@ If the sale happens at your kitchen table, the FTC's [Cooling-Off Rule](https://
 - **Owners likely to move within a few years.** A loan, especially one secured on the house, can complicate a sale. Renting or a cheaper cash purchase fits a short stay better.
 - **Anyone being told the offer ends today.** A fair financing offer is still available after you have read it.
 
-The cheapest way to pay for a softener is cash or a true 0% plan cleared early, on a fairly priced system. Every other plan on this page costs more, and the one with the smallest monthly payment costs the most.
+The most economical way to pay for a softener is cash or a true 0% plan cleared early, on a fairly priced system. Every other plan on this page costs more, and the one with the smallest monthly payment costs the most.

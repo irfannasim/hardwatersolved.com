@@ -10,7 +10,7 @@ featuredImage: "https://images.pexels.com/photos/8925980/pexels-photo-8925980.jp
 ogImageAlt: "White bathtub with a chrome faucet running water in a tiled bathroom, one of the fixtures a whole-house water softener has to supply"
 faqs:
   - question: "What is the best water softener for most homes?"
-    answer: "For most homes on chlorinated city water with moderate hardness and one or two bathrooms, a 1.5 cubic foot softener with 10 percent crosslink resin on a metered valve is the safest choice. In this guide that is the AFWFilters Fleck 5600SXT 48,000-grain unit with 10 percent resin. It is not the best choice on a well with iron, in a house with a high peak flow, or where the cheapest upfront price matters most."
+    answer: "For most homes on chlorinated city water with moderate hardness and one or two bathrooms, a 1.5 cubic foot softener with 10 percent crosslink resin on a metered valve is the safest choice. In this guide that is the AFWFilters Fleck 5600SXT 48,000-grain unit with 10 percent resin. It is not the best choice on a well with iron, in a house with a high peak flow, or where a budget upfront price matters most."
   - question: "Is a 48,000-grain softener really 48,000 grains?"
     answer: "Only at a heavy salt dose of around 15 lb per cubic foot of resin. A 48,000-grain softener normally holds 1.5 cubic feet of resin, and at an efficient 6 lb per cubic foot it removes about 31,500 grains per regeneration. That is the number to size from. Two units sold as 48,000 grains can only be compared once you know how much resin each actually contains."
   - question: "Are Amazon water softeners as good as dealer softeners?"
@@ -103,7 +103,7 @@ This is the default pick for a city home with one to three bathrooms. It is 1.5 
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
 
-The Harmony is the cheapest complete 48k system here. It uses Aquasure's own Aquatrol digital metered head rather than a Fleck or Clack valve, in a 10x54 resin tank according to the owner's manual.
+The Harmony is the budget complete 48k system here. It uses Aquasure's own Aquatrol digital metered head rather than a Fleck or Clack valve, in a 10x54 resin tank according to the owner's manual.
 
 **What the manual says.** The [Harmony Series owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf) gives a 5-year guarantee on the valve, electronics and resin, but only if you register the system. Without registration it is 2 years. The resin and brine tanks carry 10 years. Two lines in it matter before you buy:
 
@@ -173,4 +173,4 @@ The price spread across these picks is not about softening quality. Ion exchange
 - **Valve family.** A Fleck or Clack valve costs more to buy than a proprietary head but less to keep running, because any water treatment supplier stocks its seals and pistons.
 - **Brining method and support.** Upflow brining and a lifetime warranty explain most of the SoftPro premium. Whether that premium over the AFW 10% unit is worth it depends on how long you plan to stay in the house.
 
-The best water softener for your home is the cheapest one on this list that passes your water test, your busiest moment and your warranty questions. Pick the situation that matches your water, check the two numbers the box leaves out, and buy the smallest system that passes both.
+The best water softener for your home is the most economical one on this list that passes your water test, your busiest moment and your warranty questions. Pick the situation that matches your water, check the two numbers the box leaves out, and buy the smallest system that passes both.

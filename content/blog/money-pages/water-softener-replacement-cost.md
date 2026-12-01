@@ -103,7 +103,7 @@ A Fleck valve is the easiest replacement to live with. Parts and service manuals
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
 
-The cheapest way to put a new metered softener into an existing loop. The trade-off is the valve: it is Aquasure's own design rather than a Fleck or Clack, so parts come through one company.
+The budget way to put a new metered softener into an existing loop. The trade-off is the valve: it is Aquasure's own design rather than a Fleck or Clack, so parts come through one company.
 
 ### Fleck 5600SXT replacement head: when only the valve has failed
 
@@ -124,7 +124,7 @@ A rebed suits a softener whose valve is under about 8 years old. Past about 12 y
 
 ## Upgrades Worth Making While the Old Unit Is Out
 
-The cheapest moment to improve a softener is when the old one is already disconnected. These upgrades cost little on top of a swap.
+The easiest moment to improve a softener is when the old one is already disconnected. These upgrades cost little on top of a swap.
 
 | Upgrade | Extra cost | Worth it when… |
 |---|---|---|

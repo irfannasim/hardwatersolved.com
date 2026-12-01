@@ -156,7 +156,7 @@ Email works better than a phone call, because the answers come back in writing. 
 
 ## When the Higher Quote Is the Better Buy
 
-The cheapest total is not the goal. The goal is the lowest price for the system your water needs. A higher quote often wins when it:
+The lowest total is not the goal. The goal is a fair quote for the system your water needs. A higher quote often wins when it:
 
 - Sizes the resin for your hardness and household at a moderate salt dose, while the cheaper one undersizes it.
 - Includes pretreatment your water test shows you need.
