@@ -33,7 +33,7 @@ This **Aquasure Harmony review** comes down to what the box price covers and wha
 | Harmony 48,000 (AS-HS48D) | 1.5 cu ft | 10 x 54 in | [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R) |
 | Harmony 64,000 (AS-HS64D) | 2.0 cu ft | 13 x 54 in | [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD) |
 | Harmony 72,000 (AS-HS72D) | Not stated | Not stated | [Check price on Amazon](https://www.amazon.com/dp/B0DFHT2BV2) |
-| Harmony 48,000 fine mesh + sediment prefilter | 1.5 cu ft | 10 x 54 in | [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH) |
+| Harmony 48,000 + pleated sediment pre-filter (resin grade not confirmed) | 1.5 cu ft | 10 x 54 in | [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH) |
 
 **Four real limits:** a proprietary valve, no NSF/ANSI 44 softener listing, a warranty that depends on registering within 60 days, and a grain rating you should not program from directly.
 
@@ -164,7 +164,7 @@ Size from your hardness and household instead. Multiply people by 75 gallons by 
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD)
 
-**Some iron, on a well:** the Harmony 48,000 fine mesh with sediment prefilter, but read the iron exclusion above first.
+**Sediment on a well:** the Harmony 48,000 with a pleated sediment pre-filter. The listing linked here does not confirm fine-mesh resin. Aquasure also sells fine-mesh Harmony versions, so check the resin grade before you buy if your well has measurable iron, and read the iron exclusion above first.
 
 [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH)
 
