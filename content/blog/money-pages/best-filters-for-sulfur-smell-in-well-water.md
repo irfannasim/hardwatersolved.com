@@ -111,7 +111,7 @@ Catalytic carbon is the quietest option in this band. There is no air pocket to 
 
 [Check price on Amazon](https://www.amazon.com/dp/B07ZWKGMSM)
 
-The air pocket supplies the oxygen that catalytic carbon needs the water to bring, which is why this is the pick for low-oxygen wells. It also takes iron, which often comes with sulfide. It is usually the lowest-cost complete system on this page.
+The air pocket supplies the oxygen that catalytic carbon needs the water to bring, which is why this is the pick for low-oxygen wells. It also takes iron, which often comes with sulfide.
 
 **Watch for:** the 4 ppm sulfide ceiling. In this band you are well inside it, which is the point. If you want the listing we could confirm, AFW's Silver 10 on the larger Fleck 2510 AiQ has the same 4 ppm sulfide rating and 10 ppm iron.
 

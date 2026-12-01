@@ -156,7 +156,7 @@ Size from your hardness and household instead. Multiply people by 75 gallons by 
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F175C2R)
 
-**One or two people, moderate hardness:** the Harmony 32,000, the lowest-cost model. Its 8 x 44 inch tank also suits tighter spaces.
+**One or two people, moderate hardness:** the Harmony 32,000, the smallest two-tank model. Its 8 x 44 inch tank also suits tighter spaces.
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L)
 

@@ -103,7 +103,7 @@ Where water is metered and expensive, or on a septic system or a low-yield well,
 - **RCC7AK:** no electricity. It needs 45 to 70 psi at the inlet. Below 45 psi, iSpring says to add a booster pump. Above 70 psi, it says to fit a pressure regulator. Many private wells cycle between 40 and 60 psi, which puts them at or under the minimum for part of every cycle.
 - **G3P600:** needs an outlet under the sink, but its built-in pump works from 14.5 to 87 psi.
 
-**The format decision in one line:** choose the tank system if you want the lowest cost and no wiring, and you can live with a refill wait. Choose tankless if cabinet space, waste water or low pressure matter more than the extra cost.
+**The format decision in one line:** choose the tank system if you want no wiring and you can live with a refill wait. Choose tankless if cabinet space, waste water or low pressure matter more than the extra cost.
 
 ## Yearly Filters and What They Cost
 

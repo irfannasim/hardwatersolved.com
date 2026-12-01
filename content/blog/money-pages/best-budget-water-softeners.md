@@ -76,7 +76,7 @@ The standard-resin AS-HL34A is sold at Aquasure. The Amazon listing is the versi
 
 [Check price on Amazon](https://www.amazon.com/dp/B0DMTX9L8C)
 
-The Harmony Lite is the same Aquatrol valve in a 43 in tall cabinet that holds the resin tank inside the salt bin. It is usually the lowest-cost unit on this page and the easiest to fit. Its parts are listed on the same store, including a replacement Harmony Lite resin tank.
+The Harmony Lite is the same Aquatrol valve in a 43 in tall cabinet that holds the resin tank inside the salt bin. It is the easiest unit on this page to fit. Its parts are listed on the same store, including a replacement Harmony Lite resin tank.
 
 **The running-cost catch.** The cabinet takes 80 lb of salt, which is about nine weeks for a family of four at an efficient setting. That does not change the ten-year salt bill. It changes how often you refill it.
 

@@ -75,7 +75,7 @@ Steps 2 and 3 decide whether a salt-free system works on your well. The conditio
 
 *Installation, a sediment pre-filter, a neutraliser if needed, and electrical and drain work are not included in any of these.*
 
-Two things stand out. The SpringWell combo usually costs less than the same two units bought separately. And the AFWFilters build is usually the lowest-cost route that removes iron, but it leaves the water test, the sediment filter and the compatibility check to you.
+Two things stand out. SpringWell says on its product page that the combo costs less than the same two units bought separately. And the AFWFilters build also removes iron, but it leaves the water test, the sediment filter and the compatibility check to you.
 
 ## 1. SpringWell WSSF Combo: Best Salt-Free Setup for Most Wells
 

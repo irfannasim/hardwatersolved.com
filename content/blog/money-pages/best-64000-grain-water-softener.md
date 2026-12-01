@@ -105,7 +105,7 @@ The Harmony uses Aquasure's own metered control head, and the listing sizes it f
 
 The warranty is 5 years on the valve, electronics and resin if you register within 60 days, and 2 years without registration. Tanks are covered for 10 years. Resin and internal valve parts are not covered when the softener is used to remove iron or manganese.
 
-- **Good:** usually the lowest-cost 64k here, metered, 10-year tank warranty.
+- **Good:** budget pick, metered, 10-year tank warranty.
 - **Watch:** proprietary valve, tank size to confirm, and the full warranty depends on registration.
 
 [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD)
