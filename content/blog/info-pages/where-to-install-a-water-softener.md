@@ -132,6 +132,7 @@ Location only lets the softener do its job. A well-placed unit that is undersize
 **Homes with a special constraint**
 
 - [Water softeners in condos, apartments and HOA properties](/blog/water-softener-for-condo-or-apartment/): shared mains, no drain, and permission.
+- [Using a portable water softener in an apartment](/blog/portable-water-softener-in-an-apartment/): washer, shower and kitchen hookups, and regenerating indoors.
 - [Water softeners in mobile, manufactured and tiny homes](/blog/water-softener-for-mobile-and-manufactured-homes/): skirting, freezing and small footprints.
 - [One softener for multiple units](/blog/one-water-softener-for-multiple-units/) and [water softeners in rental properties](/blog/water-softeners-in-rental-properties/): duplexes, landlords and tenants.
 - [Water softener planning for new construction](/blog/water-softener-loop-new-construction/) and [during a remodel](/blog/water-softener-planning-during-a-remodel/): getting a loop in while the walls are open.

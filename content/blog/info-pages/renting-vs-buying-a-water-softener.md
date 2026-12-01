@@ -120,7 +120,7 @@ Renting is a sensible choice in a handful of situations.
 - **You are a tenant.** A landlord may allow a rented unit that the company removes at the end, where they would not allow a permanent installation. Get written permission either way.
 - **You want no involvement at all.** If paying someone to handle salt, service and repairs is worth the premium to you, it is a fair choice. Just know what the premium is.
 - **You want to try soft water before committing.** A short rental with a low exit cost is a cheap trial.
-- **You only need soft water occasionally**, or have no drain for a regenerating softener. Then a portable exchange service may beat both options, as compared in [portable exchange tank vs installed softener](/blog/portable-exchange-tank-vs-installed-softener/).
+- **You only need soft water occasionally**, or have no drain for a regenerating softener. Then a portable exchange service may beat both options, as compared in [portable exchange tank vs installed softener](/blog/portable-exchange-tank-vs-installed-softener/). If you rent your home and only want soft laundry water, a hose-connected portable on the washer valve is another route; see [using a portable water softener in an apartment](/blog/portable-water-softener-in-an-apartment/).
 
 Buying clearly wins for everyone else: a household staying five years or more, that can check the salt once a month, and that picks a softener with a standard valve. Many repairs are then within reach of a local plumber. If you buy but want the service element of renting, a maintenance agreement is the halfway option. Whether that is good value is covered in [is a water softener service contract worth it](/blog/water-softener-service-contract-worth-it/).
 

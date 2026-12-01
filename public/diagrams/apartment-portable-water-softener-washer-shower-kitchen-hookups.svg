@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="pwh-title pwh-desc">
+<title id="pwh-title">Portable water softener in an apartment: washer, shower and kitchen hookups compared</title>
+<desc id="pwh-desc">Three apartment hookup points for a portable water softener. The washer cold valve has the same garden-hose thread as the softener, so the unit stands on the floor between valve and washer with no fitting change. The shower arm and kitchen faucet have pipe or aerator threads, carry mixed hot water, and fall outside the maker's terms.</desc>
+<defs>
+<marker id="pwh-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+<marker id="pwh-as" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0e7490"/></marker>
+<marker id="pwh-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<pattern id="pwh-rz" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#f6ead2"/><circle cx="4" cy="4" r="2.2" fill="#e2b865"/><circle cx="10" cy="10" r="2.2" fill="#e2b865"/></pattern>
+</defs>
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Where a portable softener can connect in an apartment</text>
+<text x="30" y="64" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Three fixtures, checked against the softener's hose fittings and the maker's terms</text>
+
+<!-- Panel 1: washer -->
+<rect class="box" x="30" y="85" width="220" height="490" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="140" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">1. Washer cold feed</text>
+<rect class="box" x="45" y="130" width="110" height="40" rx="5" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="100" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Cold valve</text>
+<path class="ln" d="M75,170 L75,238" stroke="#c2410c" stroke-width="5" fill="none" marker-end="url(#pwh-ah)"/>
+<rect x="55" y="245" width="60" height="140" rx="16" fill="url(#pwh-rz)" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M100,245 L100,205 L190,205 L190,298" stroke="#0e7490" stroke-width="5" fill="none" marker-end="url(#pwh-as)"/>
+<rect class="box" x="148" y="305" width="90" height="80" rx="5" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="193" y="338" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Washer</text>
+<text x="193" y="357" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">cold inlet</text>
+<text x="45" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Same hose thread both ends</text>
+<text x="45" y="444" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Stands upright on the floor</text>
+<text x="45" y="466" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Cold water only</text>
+<rect class="box" x="45" y="500" width="190" height="56" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="140" y="523" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#15803d">Works with no</text>
+<text x="140" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#15803d">fitting change</text>
+
+<!-- Panel 2: shower -->
+<rect class="box" x="270" y="85" width="220" height="490" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="380" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2. Shower arm</text>
+<rect x="285" y="125" width="14" height="260" fill="#e2e8f0" stroke="#3a5a72" stroke-width="1.5"/>
+<path d="M299,150 L380,150 L392,166" stroke="#3a5a72" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M378,166 L408,166 L400,182 L386,182 Z" fill="#cbd5e1" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M410,174 L440,174 L440,288" stroke="#dc2626" stroke-width="4" stroke-dasharray="9 7" fill="none" marker-end="url(#pwh-ar)"/>
+<rect x="410" y="295" width="60" height="90" rx="16" fill="#f1f5f9" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="312" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Pipe thread,</text>
+<text x="312" y="233" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">not hose thread</text>
+<text x="312" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Hose loops</text>
+<text x="312" y="318" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">down to the</text>
+<text x="312" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">floor and back</text>
+<text x="285" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Needs thread adapters</text>
+<text x="285" y="444" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Hot and cold already mixed</text>
+<text x="285" y="466" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">No hot rating published</text>
+<rect class="box" x="285" y="500" width="190" height="56" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="380" y="523" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">Shower refit is outside</text>
+<text x="380" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">the On The Go warranty</text>
+
+<!-- Panel 3: kitchen -->
+<rect class="box" x="510" y="85" width="220" height="490" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="620" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">3. Kitchen faucet</text>
+<path d="M580,240 L580,160 Q580,140 600,140 L630,140 Q650,140 650,160 L650,172" stroke="#3a5a72" stroke-width="8" fill="none"/>
+<rect x="642" y="172" width="16" height="12" fill="#cbd5e1" stroke="#3a5a72" stroke-width="1.5"/>
+<rect x="530" y="240" width="180" height="14" fill="#e2e8f0" stroke="#3a5a72" stroke-width="1.5"/>
+<path d="M600,254 L606,300 L694,300 L700,254" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<path class="ln" d="M660,178 L668,172" stroke="#52697a" stroke-width="1.2" fill="none"/>
+<text x="672" y="166"font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Aerator</text>
+<rect x="545" y="320" width="150" height="70" rx="4" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="620" y="350" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Under-sink stops:</text>
+<text x="620" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">a plumbing change</text>
+<text x="525" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Aerator thread 55/64-27 F</text>
+<text x="525" y="444" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">or 15/16-27 M, not hose</text>
+<text x="525" y="466" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Hot and cold already mixed</text>
+<rect class="box" x="525" y="500" width="190" height="56" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="620" y="523" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">Listing: not made for</text>
+<text x="620" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">under a kitchen sink</text>
+
+<!-- Legend -->
+<path class="ln" d="M30,608 L70,608" stroke="#c2410c" stroke-width="5" fill="none"/>
+<text x="78" y="613" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Hard water</text>
+<path class="ln" d="M180,608 L220,608" stroke="#0e7490" stroke-width="5" fill="none"/>
+<text x="228" y="613" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Softened water</text>
+<path class="ln" d="M350,608 L390,608" stroke="#dc2626" stroke-width="4" stroke-dasharray="9 7" fill="none"/>
+<text x="398" y="613" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Hookup outside the maker's terms</text>
+</svg>

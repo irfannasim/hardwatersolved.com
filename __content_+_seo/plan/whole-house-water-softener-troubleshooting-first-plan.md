@@ -3342,6 +3342,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** A static fill-in worksheet (lines A to M) naming the manual or page behind every coefficient, three fully worked examples, and an SVG flow from inputs to valve entries; no JavaScript
 - **Links:** up H8 (where-to-install-a-water-softener); across how-to-set-hardness-on-a-water-softener, how-to-set-softener-capacity-and-reserve, how-to-set-the-salt-dose-on-a-water-softener, how-iron-changes-water-softener-sizing, advertised-vs-usable-softener-capacity
 
+### 376. Using a Portable Water Softener in an Apartment: Washer, Shower and Kitchen Hookups ✅ Published — 2026-12-01 — /blog/portable-water-softener-in-an-apartment/
+- **Publish in:** Batch 6
+- **Hub:** H8
+- **Funnel role:** Post-decision how-to for renters; supports the portable and apartment commercial guides and keeps readers away from unsupported shower and kitchen refits
+- **Search intent:** A renter with or considering a portable softener wants to know where it connects indoors, how to regenerate it in a flat, and what the lease allows
+- **Focus keyword:** `portable water softener in an apartment`
+- **Meta title:** `Portable Water Softener in an Apartment: The Safe Hookup`
+- **Slug:** `/blog/portable-water-softener-in-an-apartment/`
+- **Meta description:** `A portable water softener in an apartment fits the washer's cold valve with no plumbing change. Why the shower and kitchen don't, and where the brine goes.`
+- **Source:** Search Console proposal item 6
+- **Unique angle:** A fixture-by-fixture thread and compatibility check from primary sources (washer valve spec, shower-arm and aerator threads, On The Go and Watts manuals and warranty) with two SVGs: the three hookups and an indoor regeneration layout
+- **Links:** up H8 (where-to-install-a-water-softener); across water-softener-for-condo-or-apartment, water-softeners-in-rental-properties, portable-exchange-tank-vs-installed-softener; commercial best-portable-water-softeners, best-water-softener-for-apartments, on-the-go-portable-water-softener-review
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

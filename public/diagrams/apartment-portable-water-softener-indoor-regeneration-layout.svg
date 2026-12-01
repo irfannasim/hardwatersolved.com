@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" width="760" height="580" role="img" aria-labelledby="pir-title pir-desc">
+<title id="pir-title">Regenerating a portable water softener indoors in an apartment laundry space</title>
+<desc id="pir-desc">Indoor regeneration layout for a portable water softener: fresh water enters from the washing machine cold valve, salt rinse water leaves through the outlet hose into the laundry standpipe with an air gap, and the two rinses run slow then full.</desc>
+<defs>
+<marker id="pir-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+<marker id="pir-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="pir-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#78716c"/></marker>
+<pattern id="pir-rz" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#f6ead2"/><circle cx="4" cy="4" r="2.2" fill="#e2b865"/><circle cx="10" cy="10" r="2.2" fill="#e2b865"/></pattern>
+</defs>
+<rect width="760" height="580" fill="#ffffff"/>
+<text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Regenerating a portable softener indoors</text>
+<text x="30" y="64" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Water in from the washer's cold valve, salt rinse out to the laundry standpipe</text>
+
+<!-- valve box -->
+<rect class="box" x="40" y="95" width="150" height="50" rx="5" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="115" y="117" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Washer cold valve</text>
+<text x="115" y="135" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(washer hose off)</text>
+
+<!-- inlet hose -->
+<path class="ln" d="M115,145 L115,190 L270,190 L270,228" stroke="#c2410c" stroke-width="5" fill="none" marker-end="url(#pir-ah)"/>
+<text x="130" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c2410c">Inlet hose</text>
+
+<!-- softener tank -->
+<rect x="250" y="235" width="80" height="210" rx="20" fill="url(#pir-rz)" stroke="#3a5a72" stroke-width="2"/>
+<rect x="258" y="250" width="64" height="40" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<path class="ln" d="M240,270 L200,270" stroke="#52697a" stroke-width="1.2" fill="none"/>
+<text x="192" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#0b2f4a">Table salt</text>
+<text x="192" y="284" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">added at the top</text>
+<path class="ln" d="M240,380 L200,380" stroke="#52697a" stroke-width="1.2" fill="none"/>
+<text x="192" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#0b2f4a">Resin stays in</text>
+<text x="192" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">the tank, upright</text>
+
+<!-- outlet hose to standpipe -->
+<path class="ln" d="M310,235 L310,170 L520,170 L520,238" stroke="#7c3aed" stroke-width="5" fill="none" marker-end="url(#pir-ab)"/>
+<text x="350" y="160" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7c3aed">Outlet hose: salt rinse water</text>
+
+<!-- standpipe -->
+<rect x="505" y="275" width="30" height="190" fill="#f1f5f9" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M520,290 L520,450" stroke="#78716c" stroke-width="5" fill="none" marker-end="url(#pir-ad)"/>
+<path class="ln" d="M530,248 L560,252" stroke="#52697a" stroke-width="1.2" fill="none"/>
+<text x="568" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Air gap: hose end</text>
+<text x="568" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">held above the rim,</text>
+<text x="568" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">not pushed inside</text>
+<text x="555" y="380" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Laundry standpipe</text>
+<text x="555" y="398" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">(or the tub drain)</text>
+<text x="555" y="440" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#78716c">To building drain</text>
+
+<!-- rinse strip -->
+<text x="40" y="500" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">On The Go double, after the salt goes in:</text>
+<rect class="box" x="40" y="512" width="410" height="44" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="245" y="539" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Slow rinse, pencil-thin stream: 24 to 30 min</text>
+<rect class="box" x="455" y="512" width="135" height="44" rx="4" fill="#f5f5f4" stroke="#78716c" stroke-width="1.5"/>
+<text x="522" y="539" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Full flow: 6 to 8 min</text>
+<rect class="box" x="595" y="512" width="125" height="44" rx="4" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="657" y="539" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">Test: 0 to 3 gpg</text>
+</svg>
