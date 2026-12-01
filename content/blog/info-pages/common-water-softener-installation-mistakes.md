@@ -137,7 +137,7 @@ In many homes the metal water pipe is part of the electrical grounding or bondin
 
 **Wrong:** on a well, the softener is the first thing after the pressure tank, ahead of the sediment or iron filter. **Right:** stages that protect the resin go before it.
 
-**Symptom later:** brown or orange water, fouled resin, and hardness that breaks through early because the bed is coated. The softener was sized for clean water and never got it.
+**Symptom later:** brown or orange water, fouled resin, and hardness that breaks through early because the bed is coated. The softener was sized for clean water and never got it. Orange water in the first few days is more often old pipe rust that the install shook loose, and [rusty water after installing a water softener](/blog/rusty-water-after-installing-water-softener/) separates the two.
 
 ### 12. A rushed startup and a factory hardness setting
 

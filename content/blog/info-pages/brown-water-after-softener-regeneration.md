@@ -177,7 +177,7 @@ Rule these out before dismantling anything:
 
 - **Municipal mains work or a hydrant flush.** Disturbed mains release accumulated iron and manganese deposits. Usually clears within a day. Call the utility before spending money.
 - **The water heater.** Hot taps discoloured and cold taps clear means the heater, not the softener — see [hard water sediment in a storage water heater](/blog/hard-water-sediment-in-water-heater/).
-- **Old galvanised pipe.** Interior corrosion releases rust, often after any pressure change, and typically worst at the first draw of the day regardless of the softener cycle.
+- **Old galvanised pipe.** Interior corrosion releases rust, often after any pressure change, and typically worst at the first draw of the day regardless of the softener cycle. If it started the day a new softener went in, see [rusty water after installing a water softener](/blog/rusty-water-after-installing-water-softener/).
 - **A change at the well.** A dropping water table, a new nearby well, or heavy rain can change iron and sediment loading. The seasonal variability of well chemistry is covered in [how to test hardness in private well water](/blog/how-to-test-well-water-hardness/), and the EPA's [private wells](https://www.epa.gov/privatewells) guidance sets out sensible testing intervals.
 - **Staining without discoloured water.** Rings and stains on fixtures without visible colour in the glass are a different diagnosis — start with [household problems commonly mistaken for hard water](/blog/problems-mistaken-for-hard-water/).
 

@@ -107,7 +107,7 @@ Walk the whole loop with a dry paper towel:
 
 A drop that is not there at a glance often shows up on the towel. Stay with it for several minutes. Push-fit and compression joints that are not fully seated can hold for a while before they weep.
 
-Then purge the house lines. A.O. Smith's order is to open a cold faucet to purge air, turn it off, and recheck for leaks. Water-Right's is to fully open a cold tap with no aerator, such as a laundry sink or tub spout, for two to three minutes or until the water runs clear, then do the same with a hot tap. Using a spout without an aerator stops loose debris lodging in a screen.
+Then purge the house lines. A.O. Smith's order is to open a cold faucet to purge air, turn it off, and recheck for leaks. Water-Right's is to fully open a cold tap with no aerator, such as a laundry sink or tub spout, for two to three minutes or until the water runs clear, then do the same with a hot tap. Using a spout without an aerator stops loose debris lodging in a screen. If the water runs orange or brown instead of clearing, [rusty water after installing a water softener](/blog/rusty-water-after-installing-water-softener/) shows how to tell rust from the pipes apart from a softener fault.
 
 Why leak test here and not earlier? Before the air was out and the bed settled, pressure in the loop was not steady, so a dry joint then proved little. After this point the valve starts running on its own schedule. A leak found now costs a towel. A leak found at the next overnight regeneration costs a floor.
 

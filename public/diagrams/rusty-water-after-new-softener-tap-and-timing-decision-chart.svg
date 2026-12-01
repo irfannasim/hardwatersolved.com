@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" width="760" height="700" role="img" aria-labelledby="rwns-title rwns-desc">
+<title id="rwns-title">Rusty water after installing a water softener: tap and timing decision chart</title>
+<desc id="rwns-desc">Decision chart for rusty or orange water in the first days after a new water softener: hot taps only points to the water heater, rust at a bypass tap points upstream, color that clears with running points to house piping, first draw after regeneration points to the resin bed, and steady color at softened taps only points to the softener itself.</desc>
+<defs><marker id="rwns-steel" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a5a72"/></marker></defs>
+<rect width="760" height="700" fill="#ffffff"/>
+<text x="30" y="44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Which taps, and when? Finding the rust source</text>
+<text x="30" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Run each check in order. Stop at the first yes.</text>
+<rect class="box" x="30" y="92" width="400" height="58" rx="8" fill="#f1f5f9" stroke="#1f2937" stroke-width="2"/>
+<text x="46" y="116" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Rusty, orange or brown water in the</text>
+<text x="46" y="136" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">first days after a new softener</text>
+<path class="ln" d="M60,152 L60,170" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<rect class="box" x="30" y="174" width="400" height="70" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="204" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">1. Only the hot taps are discolored,</text>
+<text x="46" y="224" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">and the cold runs clear?</text>
+<text x="455" y="200" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">yes</text>
+<path class="ln" d="M432,209 L472,209" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<rect class="box" x="480" y="174" width="250" height="70" rx="8" fill="#eef2f6" stroke="#3a5a72" stroke-width="2"/>
+<text x="492" y="196" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#3a5a72">The water heater</text>
+<text x="492" y="216" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">sediment stirred by the shutdown;</text>
+<text x="492" y="233" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">drain and flush the tank</text>
+<path class="ln" d="M60,246 L60,274" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<text x="74" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">no</text>
+<rect class="box" x="30" y="278" width="400" height="70" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="308" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">2. A tap that skips the softener (outdoor</text>
+<text x="46" y="328" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">spigot, or unit in bypass) is rusty too?</text>
+<text x="455" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">yes</text>
+<path class="ln" d="M432,313 L472,313" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<rect class="box" x="480" y="278" width="250" height="70" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="492" y="300" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Upstream of the softener</text>
+<text x="492" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">well, pressure tank, service line</text>
+<text x="492" y="337" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">or mains; test the raw water</text>
+<path class="ln" d="M60,350 L60,378" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<text x="74" y="372" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">no</text>
+<rect class="box" x="30" y="382" width="400" height="70" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="412" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">3. Clears after running the cold tap, but</text>
+<text x="46" y="432" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">comes back after the water sits?</text>
+<text x="455" y="408" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">yes</text>
+<path class="ln" d="M432,417 L472,417" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<rect class="box" x="480" y="382" width="250" height="70" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="492" y="404" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b45309">The house piping</text>
+<text x="492" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">loosened rust, often galvanized;</text>
+<text x="492" y="441" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">flush and watch it fade</text>
+<path class="ln" d="M60,454 L60,482" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<text x="74" y="476" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">no</text>
+<rect class="box" x="30" y="486" width="400" height="70" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="46" y="516" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">4. Only the first draw on the morning</text>
+<text x="46" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">after a regeneration?</text>
+<text x="455" y="512" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">yes</text>
+<path class="ln" d="M432,521 L472,521" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<rect class="box" x="480" y="486" width="250" height="70" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="508" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Iron leaving the resin bed</text>
+<text x="492" y="528" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">backwash is not clearing it;</text>
+<text x="492" y="545" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">check the backwash flow</text>
+<path class="ln" d="M60,558 L60,586" fill="none" stroke="#3a5a72" stroke-width="3" stroke-linecap="round" marker-end="url(#rwns-steel)"/>
+<text x="74" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">no</text>
+<rect class="box" x="30" y="590" width="700" height="80" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="46" y="618" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">Steady color at softened taps only: look at the softener</text>
+<text x="46" y="642" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Air left in the tank, an unfinished fines flush, iron beyond its limit,</text>
+<text x="46" y="660" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">or debris lodged in the valve inlet. Beads at aerators mean a broken part.</text>
+</svg>

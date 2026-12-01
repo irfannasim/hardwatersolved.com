@@ -169,7 +169,7 @@ The way to find any of these is to test every fixture and map the pattern, which
 If the outlet and the fixture both read zero and the complaint persists, the complaint is about something else. This is common and it is not a failure of the softener.
 
 - **White film that vinegar will not touch** is silica, which no softener removes. Covered in [why a hardness test reads zero but scale remains](/blog/hardness-test-zero-but-scale-remains/).
-- **Grey flakes and cloudy water in the first weeks** is old scale releasing from inside the pipes — a side effect of the softener working, not of it failing.
+- **Grey flakes and cloudy water in the first weeks** is old scale releasing from inside the pipes — a side effect of the softener working, not of it failing. Orange or rusty water in the first days is usually the same disturbance in iron pipe, covered in [rusty water after installing a water softener](/blog/rusty-water-after-installing-water-softener/).
 - **Orange or black staining** is iron or manganese, which a standard softener handles only within narrow limits.
 - **Water that still feels wrong** may be the change itself. Softened water feels slippery because soap rinses fully rather than leaving curd on the skin. It is the expected result.
 - **Symptoms that were never hardness-related at all** — low pressure, cloudy water from air, dry skin — are sorted out in [household problems commonly mistaken for hard water](/blog/problems-mistaken-for-hard-water/).

@@ -3316,6 +3316,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Combines the Florida Department of Health four-pattern smell test with USGS descriptions of Floridan, Biscayne and sand-and-gravel aquifer chemistry in one SVG decision-and-order diagram, plus an aquifer table of what each adds to the test list
 - **Links:** up H5 (water-softener-for-well-water); across well-water-treatment-train-order, why-is-well-water-hard, iron-bacteria-in-well-water, dissolved-vs-oxidized-iron-in-well-water, sulfur-smell-after-water-softener, low-ph-well-water-treatment; commercial best-air-injection-iron-filters, best-filters-for-sulfur-smell-in-well-water, best-water-softener-for-well-water
 
+### 374. Rusty or Orange Water Right After Installing a Water Softener ✅ Published — 2026-12-01 — /blog/rusty-water-after-installing-water-softener/
+- **Publish in:** Batch 2
+- **Hub:** H3
+- **Funnel role:** Problem-solving spoke for new installs; routes the reader to a flush, the utility, a well test or a softener check before any return or service call
+- **Search intent:** Water turned rusty, orange or brown in the first hours or days after a new softener was installed; is the softener at fault and what to do
+- **Focus keyword:** `rusty water after installing water softener`
+- **Meta title:** `Rusty Water After Installing a Water Softener: 4 Checks`
+- **Slug:** `/blog/rusty-water-after-installing-water-softener/`
+- **Meta description:** `Rusty water after installing a water softener is usually pipe rust the shutdown shook loose. Four tap checks tell pipes, source and softener apart.`
+- **Source:** Search Console proposal item 2
+- **Unique angle:** A time-and-tap SVG decision chart (hot only, bypass or spigot tap too, clears then returns, first draw after regeneration) with a cold-first flush order taken from Pentair Fleck and Water-Right manuals and utility guidance
+- **Links:** up H3 (water-still-hard-after-installing-softener); across water-softener-startup-procedure, brown-water-after-softener-regeneration, dissolved-vs-oxidized-iron-in-well-water, does-soft-water-damage-or-protect-pipes, resin-beads-in-household-plumbing; commercial best-iron-filters-for-well-water
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)
