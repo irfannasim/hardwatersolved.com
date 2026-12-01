@@ -16,7 +16,7 @@ faqs:
   - question: "Do I need fine mesh resin for well water?"
     answer: "If the well has any dissolved iron, fine mesh is the safer choice. Its smaller beads exchange and release iron more cleanly at regeneration, which keeps the bed from fouling as quickly. It does not raise the amount of iron a softener can handle, and it does nothing for oxidised iron or iron bacteria. On a well with no measurable iron, standard resin works just as well."
   - question: "Do I need a sediment filter before a well water softener?"
-    answer: "On most wells, yes. Sand and silt settle into the resin bed, raise pressure drop and can damage the control valve's seals. A sediment pre-filter ahead of the softener is cheap protection. One of the picks here, the Aquasure Harmony fine-mesh bundle, includes a pleated sediment pre-filter in the box."
+    answer: "On most wells, yes. Sand and silt settle into the resin bed, raise pressure drop and can damage the control valve's seals. A sediment pre-filter ahead of the softener is cheap protection. One of the picks here, the Aquasure Harmony 48k bundle, includes a pleated sediment pre-filter in the box."
   - question: "Can my well pump handle a softener's backwash?"
     answer: "Check it before buying. A softener backwashes at a fixed flow to lift and clean the resin bed, and a larger tank needs more. AFWFilters lists about 2.7 gpm of backwash flow for its 1.5 cubic foot systems and 4.5 gpm for the 2.5 cubic foot Iron Pro 80k. Your pump must deliver that flow, plus anything the house uses at the same time, for the whole backwash."
   - question: "Should I set my well softener to the lowest salt setting?"
@@ -31,7 +31,7 @@ That makes the iron result the first number to read on a well test, ahead of har
 
 > **Method.** No unit here was physically tested by us. Each pick is judged from its seller's spec page, owner's manual and warranty wording, with iron ratings quoted as the seller states them and set against extension-service guidance.
 >
-> **Included:** complete salt-based softeners sold new on Amazon.com, with **fine-mesh resin**, a metered valve and a stated iron rating or warranty position on iron.
+> **Included:** complete salt-based softeners sold new on Amazon.com, with **fine-mesh resin**, a metered valve and a stated iron rating or warranty position on iron. One exception, marked in its entry: the Aquasure Harmony 48k bundle, whose resin grade is not confirmed for the listing linked here.
 >
 > **Excluded:** any unit without a fine-mesh option, however high its iron claim. Standard resin with an iron claim is the combination most likely to foul on a well. Also excluded: combination well systems whose Amazon listing we could not open to confirm what is in the box.
 >
@@ -44,12 +44,12 @@ How softeners behave on wells in general, including the full test panel and trea
 | Dissolved iron | What to buy | Pick | Amazon |
 |---|---|---|---|
 | Under 1 ppm | Fine-mesh softener, 1.5 cu ft for most homes | AFWFilters Iron Pro 48k | [Check price on Amazon](https://www.amazon.com/dp/B075ZFYTNH) |
-| Under 1 ppm, budget option | Fine-mesh softener with sediment pre-filter | Aquasure Harmony 48k fine mesh + pre-filter | [Check price on Amazon](https://www.amazon.com/dp/B0855SBJ7D) |
+| Under 1 ppm, budget option | Softener with sediment pre-filter (resin grade not confirmed) | Aquasure Harmony 48k + pleated sediment pre-filter | [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH) |
 | 1 to 3 ppm | Fine-mesh softener, larger bed, shorter cycles | AFWFilters Iron Pro 2 64k | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
 | 1 to 3 ppm, large household | Same, 2.5 cu ft in a 13 in tank | AFWFilters Iron Pro 2 80k | [Check price on Amazon](https://www.amazon.com/dp/B075ZH2TDR) |
 | Over 3 ppm, or rusty water | Iron filter first, then a softener sized on hardness | None of these alone | – |
 
-![Best water softener for well water by dissolved iron level: under 1 ppm and 1 to 3 ppm map to fine-mesh picks, over 3 ppm needs an iron filter first](/diagrams/best-water-softener-for-well-water-iron-level-bands.svg "The cut-off sits at 3 ppm, below most sellers' ratings, because cleaners rarely keep up past 1 to 2 mg/L")
+![Best water softener for well water by dissolved iron level: under 1 ppm and 1 to 3 ppm map to softener picks, over 3 ppm needs an iron filter first](/diagrams/best-water-softener-for-well-water-iron-level-bands.svg "The cut-off sits at 3 ppm, below most sellers' ratings, because cleaners rarely keep up past 1 to 2 mg/L")
 
 ## Read the Iron Result Before the Hardness Result
 
@@ -89,15 +89,15 @@ At under 1 ppm, iron adds little to the load and a standard 1.5 cubic foot bed s
 
 **Wrong for:** households whose busiest moment regularly passes about 8 gpm. A 10-inch bed handles roughly that much at its peak design guideline.
 
-### Aquasure Harmony 48k, Fine Mesh With Sediment Pre-Filter
+### Aquasure Harmony 48k With Pleated Sediment Pre-Filter
 
-The Amazon bundle adds a pleated sediment pre-filter to the fine-mesh unit.
+The Amazon bundle pairs the Harmony 48k with a pleated sediment pre-filter. The listing linked here does not confirm fine-mesh resin, the grade the rest of this guide requires. Aquasure also sells fine-mesh Harmony versions, so check the resin grade before you buy if your well has measurable iron.
 
-[Check price on Amazon](https://www.amazon.com/dp/B0855SBJ7D)
+[Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH)
 
-- **What it is:** Aquasure's Aquatrol metered head on a 10x54 tank of fine-mesh resin, with a sediment pre-filter in the box. Aquasure does not state the resin volume.
-- **Stated iron rating:** none that we could find. Aquasure markets the unit for iron reduction without a ppm ceiling.
-- **The warranty problem:** the [Harmony Series owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf), which covers the fine-mesh models, says resin and internal control valve parts "will not be covered for systems used to remove iron, manganese." The 5-year term on the valve, electronics and resin also requires registration (2 years without).
+- **What it is:** Aquasure's Aquatrol metered head on a 10x54 tank, with a pleated sediment pre-filter in the box. The resin grade is not confirmed for this listing, and Aquasure does not state the resin volume.
+- **Stated iron rating:** none that we could find for this listing.
+- **The warranty problem:** the [Harmony Series owner's manual](https://images.thdstatic.com/catalog/pdfImages/d3/d38453b1-ce56-4e0a-859c-27e296a759d7.pdf), which covers the Harmony range, says resin and internal control valve parts "will not be covered for systems used to remove iron, manganese." The 5-year term on the valve, electronics and resin also requires registration (2 years without).
 
 **Who it suits:** a well with only trace iron, where the main appeal is the price and the included pre-filter, and where the buyer accepts the warranty exclusion. **Wrong for:** anyone counting on warranty cover for an iron-related failure.
 

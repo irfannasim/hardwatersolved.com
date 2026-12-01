@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" width="760" height="580" role="img" aria-labelledby="cfd-title cfd-desc">
 <title id="cfd-title">Best water softener and filter combos: combo or separate units decision chart</title>
-<desc id="cfd-desc">Decision chart: keep a working softener and add carbon alone; chloramine needs catalytic carbon; well water with sediment or iron suits the Aquasure fine mesh softener with sediment pre-filter; no spare drain suits an upflow carbon combo; otherwise the AFWFilters backwashing carbon combo.</desc>
+<desc id="cfd-desc">Decision chart: keep a working softener and add carbon alone; chloramine needs catalytic carbon; well water with sediment or iron suits the Aquasure Harmony 48k with sediment pre-filter; no spare drain suits an upflow carbon combo; otherwise the AFWFilters backwashing carbon combo.</desc>
 <defs><marker id="cfd-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a5a72"/></marker></defs>
 <rect width="760" height="580" fill="#ffffff"/>
 <text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#0b2f4a">Combo system or separate units?</text>
@@ -27,9 +27,9 @@
 <text x="232" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#52697a">No</text>
 <rect class="box" x="30" y="290" width="380" height="64" rx="6" fill="#f1f5f9" stroke="#3a5a72" stroke-width="1.5"/>
 <text x="48" y="317" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#0b2f4a">Well water with sediment or</text>
-<text x="48" y="337" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#0b2f4a">iron up to 10 ppm, no chlorine?</text>
+<text x="48" y="337" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#0b2f4a">trace iron, no chlorine?</text>
 <rect class="box" x="480" y="290" width="250" height="64" rx="6" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<text x="498" y="317" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0e7490">Aquasure 48k fine mesh</text>
+<text x="498" y="317" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0e7490">Aquasure Harmony 48k</text>
 <text x="498" y="337" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#52697a">+ pleated sediment pre-filter</text>
 <path class="ln" d="M410,322 L472,322" fill="none" stroke="#3a5a72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cfd-a)"/>
 <text x="441" y="312" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">Yes</text>

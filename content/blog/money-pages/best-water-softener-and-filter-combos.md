@@ -18,10 +18,10 @@ faqs:
   - question: "Do softener and filter combos work on chloramine?"
     answer: "Only if the carbon is catalytic and the tank is large enough. Standard activated carbon removes free chlorine well but chloramine slowly. If your utility uses chloramine, which it will say in its annual water quality report, choose a catalytic carbon tank. AFWFilters sells a catalytic version of its 48k combo on its own store."
   - question: "Can a softener and filter combo treat well water?"
-    answer: "A softener with a sediment pre-filter can, within limits. The Aquasure Harmony 48k with fine-mesh resin is rated by the maker for up to 10 ppm of iron, with a pleated sediment cartridge ahead of it. Carbon combos are mostly for chlorinated city water. Well water with sulfur, manganese or bacteria needs its own treatment, chosen from a full water test."
+    answer: "A softener with a sediment pre-filter can, within limits. The Aquasure Harmony 48k bundle puts a pleated sediment cartridge ahead of the softener; check the resin grade and iron rating of the exact model before relying on it for iron. Carbon combos are mostly for chlorinated city water. Well water with sulfur, manganese or bacteria needs its own treatment, chosen from a full water test."
 ---
 
-**The best water softener and filter combos** are the AFWFilters Fleck 5600SXT 48k with a backwashing carbon tank for chlorinated city water, the Oceanic 64k Fleck with an upflow carbon tank where there is no spare drain, and the Aquasure Harmony 48k fine-mesh softener with a pleated sediment pre-filter for well water. Each keeps every stage in its own housing, so you can replace one part without the others.
+**The best water softener and filter combos** are the AFWFilters Fleck 5600SXT 48k with a backwashing carbon tank for chlorinated city water, the Oceanic 64k Fleck with an upflow carbon tank where there is no spare drain, and the Aquasure Harmony 48k with a pleated sediment pre-filter for well water. Each keeps every stage in its own housing, so you can replace one part without the others.
 
 That matters because the parts in a combo wear out on different clocks. A cartridge lasts months, carbon lasts years, and resin protected by carbon can outlast the decade. A combo that seals carbon and resin into one cabinet makes you live with the shortest life of the two.
 
@@ -37,15 +37,15 @@ Three combos you may see elsewhere are not here:
 
 ## Best Water Softener and Filter Combos Compared
 
-| | AFWFilters 48k + backwashing carbon | Oceanic 64k + upflow carbon | Aquasure 48k fine mesh + sediment |
+| | AFWFilters 48k + backwashing carbon | Oceanic 64k + upflow carbon | Aquasure Harmony 48k + pleated sediment pre-filter |
 |---|---|---|---|
 | Best for | Chlorinated city water | City water, no spare drain | Well water with sediment or iron |
 | Softener valve | Fleck 5600SXT, metered | Fleck 5600SXT, metered | Aquasure Aquatrol, metered |
-| Resin | 1.5 cu ft, 10% crosslink | 10% crosslink, 64k | Fine mesh, 48k |
+| Resin | 1.5 cu ft, 10% crosslink | 10% crosslink, 64k | 48k; resin grade not confirmed for this listing |
 | Filter stage | 1.5 cu ft activated carbon, 10 × 54 in tank, backwashing | 2 cu ft coconut-shell carbon, 12 × 52 in, upflow | Pleated sediment cartridge |
 | Removes chlorine? | Yes | Yes | No |
 | Filter replacement | No published interval | No published interval | Washable cartridge, change on pressure drop |
-| Amazon | [Check price on Amazon](https://www.amazon.com/dp/B088DMT777) | [Check price on Amazon](https://www.amazon.com/dp/B0794RLQVC) | [Check price on Amazon](https://www.amazon.com/dp/B0855SBJ7D) |
+| Amazon | [Check price on Amazon](https://www.amazon.com/dp/B088DMT777) | [Check price on Amazon](https://www.amazon.com/dp/B0794RLQVC) | [Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH) |
 
 Size the softener half of any combo from your own hardness and household, not the grain number on the listing. The method is in [how to size a water softener](/blog/how-to-size-a-water-softener/).
 
@@ -93,13 +93,13 @@ The Oceanic package pairs a metered Fleck 5600SXT softener with 10% crosslink re
 
 **Skip it if** you want a published warranty. We could not find Oceanic's warranty terms. Ask the seller before you buy.
 
-## 3. Aquasure Harmony 48k Fine Mesh + Pleated Sediment Pre-Filter: Best for Well Water
+## 3. Aquasure Harmony 48k + Pleated Sediment Pre-Filter: Best for Well Water
 
-**Buy it on Amazon:** the Aquasure Harmony Series 48,000 Grain with Fine Mesh Resin and Pleated Sediment Pre-Filter, model AS-HS48FMP on Aquasure's own store.
+**Buy it on Amazon:** the Aquasure Harmony Series 48,000-grain softener with a pleated sediment pre-filter.
 
-[Check price on Amazon](https://www.amazon.com/dp/B0855SBJ7D)
+[Check price on Amazon](https://www.amazon.com/dp/B0855MSHTH)
 
-This is a different kind of combo. The filter stage is a pleated sediment cartridge, not carbon, so it does nothing about chlorine. What it does is catch sand, grit and rust flakes before they reach the softener. The softener uses fine-mesh resin, which Aquasure rates for up to 10 ppm of iron, under its Aquatrol metered valve. Aquasure sizes it for three to four bathrooms and up to five people.
+This is a different kind of combo. The filter stage is a pleated sediment cartridge, not carbon, so it does nothing about chlorine. What it does is catch sand, grit and rust flakes before they reach the softener. The softener runs on Aquasure's Aquatrol metered valve. Aquasure rates its fine-mesh Harmony models for up to 10 ppm of iron, but the listing linked here does not confirm fine-mesh resin, so check the resin grade before you rely on it for iron. Aquasure sizes it for three to four bathrooms and up to five people.
 
 **Why it is here.** Each stage is serviced on its own. Aquasure sells its 30-micron pleated replacement cartridges as washable, in two-packs of 10 in cartridges. Confirm which size your bundle takes. The cartridge is changed when the pressure drop across it climbs, not on a calendar.
 
@@ -109,7 +109,7 @@ This is a different kind of combo. The filter stage is a pleated sediment cartri
 
 ## Combo or Separate Units?
 
-![Decision chart for the best water softener and filter combos: keep a working softener and add carbon, chloramine needs catalytic carbon, well water suits the Aquasure fine mesh, no drain suits upflow carbon](/diagrams/water-softener-filter-combo-or-separate-decision-chart.svg "If your softener has years left, buy the filter alone")
+![Decision chart for the best water softener and filter combos: keep a working softener and add carbon, chloramine needs catalytic carbon, well water suits the Aquasure Harmony 48k with a sediment pre-filter, no drain suits upflow carbon](/diagrams/water-softener-filter-combo-or-separate-decision-chart.svg "If your softener has years left, buy the filter alone")
 
 A combo makes sense when you need both jobs and own neither. Separate units win in three cases:
 
