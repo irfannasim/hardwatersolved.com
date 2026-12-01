@@ -34,6 +34,17 @@ So this guide sizes the tank on salt capacity and refill interval, then lists th
 > - **Excluded:** loose floats, brine wells, grids and overflow fittings, which are covered as parts; cabinet softener salt bins, which are not sold separately as standard tanks.
 > - **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
+## Best Replacement Brine Tanks at a Glance
+
+| Pick | Size and salt | Includes | Amazon |
+|---|---|---|---|
+| AFWFilters 18x33 black round | 18 x 33 in, about 375 lb | 4 in brine well, safety float, air check | [Check price on Amazon](https://www.amazon.com/dp/B07F9XKKS7) |
+| AFWFilters 18x33 blue round with salt grid | 18 x 33 in | Safety float assembly, salt grid | [Check price on Amazon](https://www.amazon.com/dp/B0FS86PSGH) |
+| Complete 18x40 with 2310 safety float | 18 x 40 in, about 450 lb for this size | 2310 safety float | [Check price on Amazon](https://www.amazon.com/dp/B00AU3MBLI) |
+| 18x33 with 2310 safety float | 18 x 33 in | 2310 safety float | [Check price on Amazon](https://www.amazon.com/dp/B00AU3Q4HK) |
+
+Match the float, brine well and air check to your valve before you order. The parts section below shows how.
+
 ## Before You Buy: Does the Tank Need Replacing?
 
 Most brine tank complaints are not tank faults. An overflowing tank is a valve or float problem. A tank with a hard crust or a hollow bridge of salt needs breaking up and cleaning, not replacing. A softener that has stopped using salt usually has a blocked injector or brine line, covered in [why a water softener is not using salt](/blog/water-softener-not-using-salt/).
@@ -78,13 +89,6 @@ A replacement tank arrives with parts already fitted. Check each one against wha
 The two that cause most trouble are the float and the overflow. A float meant for one valve can shut off too early, starving the refill, or never close at all. And an overflow line teed into the softener's pressurised drain line can push water back into the tank. The right overflow route is set out in [brine tank full of water or overflowing](/blog/brine-tank-full-of-water-or-overflowing/).
 
 ## The Best Replacement Brine Tanks, Pick by Pick
-
-| Pick | Size and salt | Includes | Amazon |
-|---|---|---|---|
-| AFWFilters 18x33 black round | 18 x 33 in, about 375 lb | 4 in brine well, safety float, air check | [Check price on Amazon](https://www.amazon.com/dp/B07F9XKKS7) |
-| AFWFilters 18x33 blue round with salt grid | 18 x 33 in | Safety float assembly, salt grid | [Check price on Amazon](https://www.amazon.com/dp/B0FS86PSGH) |
-| Complete 18x40 with 2310 safety float | 18 x 40 in, about 450 lb for this size | 2310 safety float | [Check price on Amazon](https://www.amazon.com/dp/B00AU3MBLI) |
-| 18x33 with 2310 safety float | 18 x 33 in | 2310 safety float | [Check price on Amazon](https://www.amazon.com/dp/B00AU3Q4HK) |
 
 ### AFWFilters 18x33 black round with float and air check: best for most homes
 

@@ -35,6 +35,16 @@ Some well-known high-flow and low-loss units are not ranked:
 - **WaterBoss 900.** It is one of the few cabinet units to publish a system figure, 10 gpm at a 15 psi drop. Its Amazon listing showed as unavailable when we checked.
 - **SpringWell salt-based softener.** The brand lists a 25 to 80 psi operating range and 11 to 20 gpm by size. Its Amazon listing showed as unavailable when we checked.
 
+## Best Water Softener for Low Water Pressure: Quick Picks
+
+| Situation | Pick | Why it fits | Amazon |
+|---|---|---|---|
+| Most low-pressure homes, including wells | SoftPro Elite 48k | 1 inch ports throughout and a 20 psi minimum inlet pressure | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
+| Budget pick | AFWFilters Fleck 5600SXT 48k, 1 inch yoke | The valve alone loses about 5 psi at a 12 gpm peak | [Check price on Amazon](https://www.amazon.com/dp/B00OGN3162) |
+| City water above about 40 psi only | Aquasure Harmony 32k | Its 25 psi minimum rules it out on a well with a 20/40 pressure switch | [Check price on Amazon](https://www.amazon.com/dp/B07F18VG8L) |
+
+Measure your pressure at the busiest moment before you choose. The chart below shows how much each unit loses.
+
 ## Best Water Softener for Low Water Pressure: Loss at a Real Peak
 
 ![Bar chart of water softener pressure drop scaled to 12 gpm: Whirlpool WHES30 37.4 psi, WaterBoss 900 21.6, WHES33 21.2, Fleck 5600SXT and Aquatrol valves alone 5.4, SoftPro and 9100SXT not published](/diagrams/low-water-pressure-softener-pressure-drop-at-12-gpm.svg "Cabinet systems lose four times what a 1 inch valve alone does at the same flow")

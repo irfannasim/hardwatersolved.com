@@ -31,6 +31,16 @@ The **best 80,000 grain water softener** for most large households is the AFWFil
 >
 > **Who should buy none of these:** households with a daily hardness load under about 5,600 grains (a 64k or smaller fits), wells that cannot hold even 2.7 gpm for 20 minutes, and water with visible rust or iron above about 6 ppm.
 
+## Best 80,000 Grain Water Softener Quick Picks
+
+| Situation | Pick | Why it fits | Amazon |
+|---|---|---|---|
+| Most large households, including wells with clear-water iron | AFWFilters Iron Pro 2 80k | 2.5 cu ft of fine-mesh resin in a 13×54 tank on a Fleck 5600SXT | [Check price on Amazon](https://www.amazon.com/dp/B075ZH2TDR) |
+| Very high peak flow | Abundant Flow 80k with Fleck 2510 | A larger valve body than the 5600SXT on the same 13-inch bed | [Check price on Amazon](https://www.amazon.com/dp/B00F3CAHR6) |
+| A well that cannot hold 4.6 gpm of backwash, or soft water around the clock | Fleck 9100SXT twin, 1.5 cu ft per tank | Two tanks alternate, and it needs only about 2.7 gpm of backwash | [Check price on Amazon](https://www.amazon.com/dp/B000GE8T6M) |
+
+Check your daily hardness load and your well's backwash flow before you choose. Both are worked out below, along with a standard-resin alternative.
+
 ## What You Are Buying With 80,000 Grains
 
 The rating describes about 2.5 cubic feet of resin at a heavy salt dose. At an efficient 6 lb of salt per cubic foot, it delivers about **50,000 grains** per cycle, using about 15 lb of salt. Why the box number overstates real capacity is covered in [can a water softener be too large](/blog/can-a-water-softener-be-too-large/), which shows the same gap for every common size.

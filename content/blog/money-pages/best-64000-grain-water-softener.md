@@ -31,6 +31,17 @@ The **best 64,000 grain water softener** for most large households is a metered 
 >
 > **Who should buy none of these:** households below the thresholds in the next section, wells that cannot hold a 12-inch tank's backwash flow, and water with visible rust or iron above about 6 ppm.
 
+## Best 64,000 Grain Water Softener Quick Picks
+
+| Situation | Pick | Why it fits | Amazon |
+|---|---|---|---|
+| Most large households | AFWFilters Fleck 5600SXT 64k | 2 cu ft of resin in a 12×48 tank on a Fleck 5600SXT, one of the most widely serviced valves | [Check price on Amazon](https://www.amazon.com/dp/B004GET6Z6) |
+| Well water with dissolved iron | AFWFilters Iron Pro 2 64k | Fine-mesh resin on the same valve, listed for iron and manganese up to 6 ppm | [Check price on Amazon](https://www.amazon.com/dp/B004LUJ6L4) |
+| Budget pick | Aquasure Harmony 64k | Aquasure's own metered head. Confirm the tank size with the seller before buying for a well | [Check price on Amazon](https://www.amazon.com/dp/B07F1W1JBD) |
+| Very hard water and low salt use | SoftPro Elite 64k | Upflow brining and 10% crosslink resin | [Check price on Amazon](https://www.amazon.com/dp/B07KY521BT) |
+
+A 64k only pays off for the right household. The next section shows the hardness and household size that justify one.
+
 ## Who Actually Needs 64,000 Grains
 
 A 64k's box rating describes about 2 cubic feet of resin at a heavy salt dose. Programmed for efficiency, at 6 lb of salt per cubic foot, it delivers about 40,000 to 42,000 grains. This page uses 40,000. The reasons the box number overstates capacity are set out in [what grain capacity means](/blog/what-does-grain-capacity-mean/).

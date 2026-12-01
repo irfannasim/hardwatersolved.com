@@ -23,6 +23,16 @@ faqs:
 
 The **best water softener for tankless water heaters** is any properly sized salt-based softener that brings your water under the heater maker's warranty limit. That limit is about 12 grains per gallon (200 mg/L) for Navien, Noritz, Rinnai and Rheem, and 7 grains for Takagi. Our picks are the **SoftPro Elite 48k** if you want the longest valve warranty and upflow efficiency, and the **AFWFilters Fleck 5600SXT 48k with 10% resin** for the same job at a noticeably lower price. The **Express Water WH100SP** polyphosphate system is only for water that is already under the limit. Start with the heater's paperwork, because the manufacturer's clause sets the spec.
 
+## Best Water Softener for Tankless Water Heaters: Quick Picks
+
+| Situation | Pick | Why it fits | Amazon |
+|---|---|---|---|
+| Longest valve warranty and upflow efficiency | SoftPro Elite 48k | Upflow brining. Softened water reads near zero, under every maker's limit | [Check price on Amazon](https://www.amazon.com/dp/B07KY5SPSJ) |
+| The same job on a standard Fleck valve | AFWFilters Fleck 5600SXT 48k, 10% resin | 1.5 cu ft of 10% crosslink resin on a Fleck 5600SXT metered valve | [Check price on Amazon](https://www.amazon.com/dp/B00YFOTWZG) |
+| Water already under the heater's limit | Express Water WH100SP polyphosphate | It does not lower measured hardness. Check the warranty's treated-water clause first | [Check price on Amazon](https://www.amazon.com/dp/B01LQYM5X8) |
+
+Your heater's warranty clause sets the target, so read it before you buy. The next section lists what five makers require.
+
 ## What Five Tankless Makers Actually Require
 
 Each line below is quoted from a current manufacturer document, checked on 1 October 2026. Wording changes between models and editions, so the manual and warranty that came with your heater are the ones that count.

@@ -23,7 +23,7 @@ faqs:
 
 The **best water softener replacement valves** for most homes are metered Fleck heads: the **Fleck 5600SXT** for tanks from 8 to 12 inches across, and the **Fleck 5800SXT** for 13 to 16 inch tanks or higher flows. A metered 5600SXT head costs well under a complete new softener from the same seller. But a head only works on an old tank if six things around it fit, and most failed swaps go wrong on those, not on the valve itself.
 
-So this page starts with the fit checklist, then matches each replacement head to a tank size.
+So check the fit before you order. The quick picks below match a head to your tank size, and the checklist that follows confirms the fit.
 
 ## How We Chose
 
@@ -33,6 +33,14 @@ So this page starts with the fit checklist, then matches each replacement head t
 > - **Ranked on:** the tank diameters each head can backwash, parts availability, and what the listing says is included or missing.
 > - **Excluded:** the Fleck 5810SXT (discontinued), timer-only heads, and heads not sold standalone on Amazon, including the Clack WS1 and Fleck 7000SXT. Seal kits and bypass valves are covered as parts, not picks.
 > - **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
+
+## Best Water Softener Replacement Valves at a Glance
+
+| Tank size | Pick | What to know | Amazon |
+|---|---|---|---|
+| 8 to 12 inches across | AFWFilters Fleck 5600SXT metered head | Needs a Fleck yoke or bypass if you do not already have one | [Check price on Amazon](https://www.amazon.com/dp/B0BVGSG7DS) |
+| Up to 13 inches, second seller | DuraWater Fleck 5600SXT metered head | The same valve. The yoke or bypass is sold separately | [Check price on Amazon](https://www.amazon.com/dp/B004N8ADBQ) |
+| 13 to 16 inches, or higher flows | Fleck 5800SXT meter valve (IPW) | Ships without a drain line flow control, so buy one sized to your tank | [Check price on Amazon](https://www.amazon.com/dp/B0BZK1T59B) |
 
 ## First, Is It the Valve?
 

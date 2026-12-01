@@ -34,6 +34,17 @@ Gallon ratings are chlorine figures. On chloramine the same tank protects a frac
 > - **Excluded:** replacement cartridges and loose media, under-sink filters, and combination softener-plus-carbon units, which are a different purchase.
 > - **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
+## Best Carbon Prefilters at a Glance
+
+| Pick | Media | Backwashes? | Rated capacity | Amazon |
+|---|---|---|---|---|
+| Aquasana Rhino EQ-1000 | Carbon and KDF | No | 1,000,000 gal or 10 yr | [Check price on Amazon](https://www.amazon.com/dp/B00XAJJVHQ) |
+| AFWFilters Digital Catalytic Carbon 15, Fleck 5600SXT | 1.5 cu ft catalytic carbon | Yes | No gallon rating | [Check price on Amazon](https://www.amazon.com/dp/B00D0I7WN2) |
+| Aquasure Fortitude Pro | 1.5 cu ft KDF/GAC | Manual flush | 1,000,000 gal or 6 yr | [Check price on Amazon](https://www.amazon.com/dp/B07G3N721S) |
+| Oceanic 1 cu ft GAC, Fleck 5600 | 1 cu ft GAC | Yes | Not stated | [Check price on Amazon](https://www.amazon.com/dp/B01M8L30KQ) |
+
+The rated capacities are free-chlorine figures. On chloramine the same tank protects far less water, as the next sections show, so find out which disinfectant you have first.
+
 ## First, Find Out Which Disinfectant You Have
 
 Your utility's annual Consumer Confidence Report names the disinfectant. You can also test at a tap before the softener with a kit that reads free and total chlorine. If total runs well above free, most of the residual is chloramine. The EPA's page on [chloramines in drinking water](https://www.epa.gov/dwreginfo/chloramines-drinking-water) says more than one in five Americans drinks chloraminated water, so do not assume.
@@ -72,13 +83,6 @@ Three things follow:
 ![Stainless steel filter housings and pipe fittings in black and white, the inline carbon filtration that goes ahead of a water softener](https://images.pexels.com/photos/39317590/pexels-photo-39317590.jpeg)
 
 ## The Best Carbon Prefilters, Pick by Pick
-
-| Pick | Media | Backwashes? | Rated capacity | Amazon |
-|---|---|---|---|---|
-| Aquasana Rhino EQ-1000 | Carbon and KDF | No | 1,000,000 gal or 10 yr | [Check price on Amazon](https://www.amazon.com/dp/B00XAJJVHQ) |
-| AFWFilters Digital Catalytic Carbon 15, Fleck 5600SXT | 1.5 cu ft catalytic carbon | Yes | No gallon rating | [Check price on Amazon](https://www.amazon.com/dp/B00D0I7WN2) |
-| Aquasure Fortitude Pro | 1.5 cu ft KDF/GAC | Manual flush | 1,000,000 gal or 6 yr | [Check price on Amazon](https://www.amazon.com/dp/B07G3N721S) |
-| Oceanic 1 cu ft GAC, Fleck 5600 | 1 cu ft GAC | Yes | Not stated | [Check price on Amazon](https://www.amazon.com/dp/B01M8L30KQ) |
 
 ### Aquasana Rhino EQ-1000: best for free chlorine with no drain or power
 

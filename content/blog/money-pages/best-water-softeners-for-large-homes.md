@@ -25,11 +25,20 @@ faqs:
 
 The **best water softeners for large homes** are chosen for flow before capacity. A big house usually has grains to spare, but several showers, a tub and the laundry running together can pass more water than a narrow resin bed carries, and pressure drops. Size the tank and valve to your busiest moment first. In practice that means a 13-inch tank on a 1-inch valve, or two tanks in parallel above about 14 gpm.
 
-So this guide starts with a worksheet that turns your fixtures into a minimum flow, then lists only the softeners whose tank and valve can carry it.
+So this guide gives two quick picks first, then a worksheet that turns your fixtures into a minimum flow, and lists only the softeners whose tank and valve can carry it.
 
 > **Method.** No unit here was physically tested by us. Each candidate's flow was judged two ways: the seller's quoted service flow, and the flow its resin bed carries at the design guideline of 10 gpm per square foot continuous and 15 gpm per square foot peak. Bed area is the tank diameter in inches squared, divided by 183, from *Water Conditioning & Purification*'s [surface-loading guidance](https://wcponline.com/2014/03/17/giving-square-foot-little-respect-gpmft2-matters-softening/). A unit qualifies when its bed peak covers the house's busiest moment. Only salt-based systems sold new on Amazon.com were considered.
 >
 > **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
+
+## Best Water Softeners for Large Homes: Quick Picks
+
+| Busiest moment | Pick | Tank and valve | Amazon |
+|---|---|---|---|
+| Up to about 12 gpm | 80k softener with Fleck 2510SXT | 2.5 cu ft, 13x54 tank, 1 inch 2510SXT valve | [Check price on Amazon](https://www.amazon.com/dp/B00F3CAHR6) |
+| Up to about 12 gpm, well with iron under 3 ppm | AFWFilters Iron Pro 2 80k | 2.5 cu ft fine mesh, 13x54 tank, Fleck 5600SXT | [Check price on Amazon](https://www.amazon.com/dp/B075ZH2TDR) |
+
+Work out your busiest moment with the worksheet below first. The full table after it also covers large but quiet houses and the two-tank setup for flows above about 14 gpm.
 
 ## Step One: The Fixture Worksheet
 
