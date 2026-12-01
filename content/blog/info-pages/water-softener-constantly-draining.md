@@ -1,7 +1,7 @@
 ---
 title: "Why a Water Softener Keeps Draining"
-seoTitle: "Water Softener Constantly Draining? 2 Causes, 1 Quick Test"
-seoDescription: "A water softener constantly draining can waste 60,000+ gallons a month. Measure the flow, then one manual-advance test separates a stuck valve from worn seals."
+seoTitle: "Water Softener Constantly Draining? Stuck Valve or Bad Seals"
+seoDescription: "Bypass the softener to stop the waste, then manually advance the valve. If the flow stops, it was stuck; if not, worn seals are leaking. How to fix each."
 excerpt: "A softener that should run water to the drain for a couple of hours a week is running it all day and all night. At a typical drain flow rate that is more water in a week than the whole system is meant to use in a year. The fix is usually one of two things — a valve parked in the wrong position, or seals that no longer seal — and a single test with the manual advance button tells you which one you have before you spend anything."
 date: "2026-09-23"
 updatedDate: "2026-09-25"

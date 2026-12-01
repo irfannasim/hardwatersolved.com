@@ -1,7 +1,7 @@
 ---
 title: "Why a Water Softener Keeps Losing Its Settings"
-seoTitle: "Water Softener Loses Settings? The Proven 7-Step Fix"
-seoDescription: "Water softener loses settings after every outage? Its clock backup is dead. Identify the part by valve brand, replace it, then run a 7-step post-outage check."
+seoTitle: "Water Softener Keeps Losing Settings? Replace the Backup"
+seoDescription: "If the clock resets after every power cut, the backup that keeps time has failed. Find it for your valve brand, replace it, then run a post-outage check."
 excerpt: "The power blinked for ten minutes last night and the softener is flashing 12:00 again. On most modern control valves the hardness, capacity and salt settings are stored permanently; what gets lost is the clock, and the clock is kept alive through an outage by a small backup part most owners never know exists. When that part dies, every flicker resets the time, and a softener that regenerates at the wrong hour quietly sends hard water to the house when everyone is showering."
 date: "2026-09-24"
 updatedDate: "2026-09-25"

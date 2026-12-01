@@ -1,7 +1,7 @@
 ---
 title: "How to Put a Water Softener in Vacation Mode"
-seoTitle: "Water Softener Vacation Mode: 3 Trip Lengths, Easy Steps"
-seoDescription: "Water softener vacation mode by trip length: leave it alone for 2 weeks, bypass it for longer, and how to restart it safely, including when to sanitize."
+seoTitle: "Water Softener Vacation Mode: Leave It On or Bypass It?"
+seoDescription: "Most softeners have no vacation button. Leave it running for trips up to two weeks, bypass it for longer ones, and restart it properly when you get home."
 excerpt: "Most water softeners have no vacation button, and most trips do not need one. Under two weeks, leave the softener in service. From two weeks to a couple of months, bypass it and regenerate when you get back, because a resin bed in still water is where bacteria start. For a whole season, it needs a full shutdown. This guide gives the steps for each trip length, and the restart checklist that decides whether a sanitize is needed."
 date: "2026-09-26"
 author: "Irfan Nasim"

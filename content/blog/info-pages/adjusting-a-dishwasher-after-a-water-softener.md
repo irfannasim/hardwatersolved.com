@@ -1,7 +1,7 @@
 ---
 title: "How to Adjust a Dishwasher After Installing a Softener"
-seoTitle: "Dishwasher Settings for Soft Water: 4 Changes to Make Now"
-seoDescription: "Dishwasher settings for soft water: halve the detergent, lower the rinse aid and turn any built-in softener to its lowest level before glasses etch."
+seoTitle: "Dishwasher Settings After Installing a Water Softener"
+seoDescription: "With soft water, cut dishwasher detergent to about half, lower the rinse aid, set any built-in softener to its lowest level and check glasses for etching."
 excerpt: "A new softener changes the chemistry inside your dishwasher overnight, and the machine does not know. Four settings need to move the same day, including one on European machines that almost no US guide mentions."
 date: "2026-09-26"
 author: "Irfan Nasim"

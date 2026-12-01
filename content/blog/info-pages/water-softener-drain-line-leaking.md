@@ -1,7 +1,7 @@
 ---
 title: "Why a Water Softener Drain Line Leaks"
-seoTitle: "Water Softener Drain Line Leaking? 5 Causes and Easy Fixes"
-seoDescription: "Water softener drain line leaking? Most leaks are a loose barb clamp or a sagging run that splits. Both are quick fixes if you keep the air gap intact."
+seoTitle: "Water Softener Drain Line Leaking? Find the Cause and Fix It"
+seoDescription: "Most drain line leaks are a loose clamp at the barbed fitting, a kink, or a sagging run that splits. How to find the leak, repair it and keep the air gap."
 excerpt: "A softener drain line sits empty for days, then carries several gallons a minute for an hour in the middle of the night. That stop-start life is exactly what loosens clamps, kinks elbows, embrittles tubing and stretches unsupported runs into a sag that eventually splits. Most drain line leaks are a ten-minute repair. The part people get wrong is the last foot of the run, where a well-meant fix can quietly remove the air gap that keeps drain water out of your drinking water."
 date: "2026-09-23"
 updatedDate: "2026-09-25"

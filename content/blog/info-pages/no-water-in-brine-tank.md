@@ -1,7 +1,7 @@
 ---
 title: "Why There Is No Water in the Brine Tank"
-seoTitle: "No Water in Brine Tank? 3 Normal Reasons and 6 Real Faults"
-seoDescription: "No water in brine tank? It can be normal: pre-fill tanks sit dry, and every tank is briefly empty mid-regeneration. Here is the timing check and the faults."
+seoTitle: "No Water in Brine Tank? When It's Normal and When It's Not"
+seoDescription: "A dry brine tank is normal on pre-fill softeners and mid-regeneration. A timing check shows whether yours is normal or a refill fault, and what to fix."
 excerpt: "You lift the lid, push the salt aside and find no water underneath. Before ordering parts, find out when your softener refills. Some are built to sit dry until a couple of hours before regenerating, every tank is nearly empty for a stretch in the middle of a regeneration, and in a lot of tanks the water is simply hidden under the salt. A few minutes with a flashlight and the regeneration clock tells you whether you have a design feature or a refill that has stopped working."
 date: "2026-09-23"
 updatedDate: "2026-09-25"

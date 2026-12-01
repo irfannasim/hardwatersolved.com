@@ -1,7 +1,7 @@
 ---
 title: "Best Leak Detectors for Water Softeners: Sensors, Shutoffs and Where to Put Them"
-seoTitle: "Best Leak Detectors for Water Softeners: 3 Smart Shutoffs"
-seoDescription: "Leak detectors for water softeners catch slow, unseen leaks. Sensors and automatic shutoff valves that protect the utility room, and where to place them."
+seoTitle: "Best Water Softener Leak Detectors and Where to Put Them"
+seoDescription: "Automatic shutoffs beat alarm-only sensors around a softener. Moen Flo, Guardian by Elexa and Phyn compared, plus what leaks and where sensors go."
 excerpt: "A softener has more joints than any other appliance in the utility room, and its leaks tend to start at night during regeneration. This guide compares alarm-only sensors with automatic shutoffs on the leaks a softener actually has, shows exactly where to place sensors around the softener and water heater, and notes what the makers say about insurance savings."
 date: "2026-10-02"
 author: "Irfan Nasim"
