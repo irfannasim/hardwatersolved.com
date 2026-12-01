@@ -135,7 +135,7 @@ Annual is the right default, and the variables that shift it are predictable.
 | Humid basement or garage | Every 6–12 months |
 | Softener under 2 years old, high-grade salt | Inspect annually, clean when residue justifies it |
 
-**Clean immediately, whatever the schedule says, if:** brine draw has failed, the residue is over an inch deep, you have just broken a bridge and found sludge underneath, or the tank has an odour.
+**Clean immediately, whatever the schedule says, if:** brine draw has failed, the residue is over an inch deep, you have just broken a bridge and found sludge underneath, or the tank has an odour. If the odour is the reason, check [why a brine tank smells](/blog/brine-tank-smells/) first, because a smell that arrives in the water supply or through a drain tube comes back after any cleanout.
 
 **Do not clean just because it is due** if you have opened the lid, probed the floor, and found under an inch of loose grit. Inspection is the annual task; the full cleanout is what inspection triggers. Penn State Extension's overview of [water softening](https://extension.psu.edu/water-softening) sets brine tank upkeep alongside the rest of a softener's maintenance, and the EPA's guidance on [cation exchange water softeners](https://www.epa.gov/watersense/cation-exchange-water-softeners) covers the efficiency side that regular upkeep protects. Where you are replacing internal parts rather than just cleaning them, certified components are listed in the [WQA product database](https://www.wqa.org/find-products).
 

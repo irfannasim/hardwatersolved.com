@@ -162,6 +162,7 @@ This article is the starting point for softener mechanical faults on this site. 
 | Salt disappearing far faster than it should | [Water softener using too much salt](/blog/water-softener-using-too-much-salt/) |
 | Brine tank filling up or overflowing | [Brine tank full of water or overflowing](/blog/brine-tank-full-of-water-or-overflowing/) |
 | Brine tank dry | [No water in the brine tank](/blog/no-water-in-brine-tank/) |
+| Brine tank smells of rotten eggs, mildew or sewage | [Why a brine tank smells](/blog/brine-tank-smells/) |
 | Valve will not start a cycle | [Water softener will not regenerate](/blog/water-softener-will-not-regenerate/) |
 | Valve starts but never finishes | [Water softener stuck in regeneration](/blog/water-softener-stuck-in-regeneration/) |
 | Water running to the drain around the clock | [Water softener constantly draining](/blog/water-softener-constantly-draining/) |

@@ -94,7 +94,7 @@ The procedure in the middle is the same for both. Only the preparation and the f
 
 A rotten-egg smell that appears only in softened water, or only after the softener has sat unused, is a common reason people look up this procedure. Sulfate-reducing bacteria can colonize a resin bed and brine tank, and sanitizing is part of the fix. It is not always the whole fix. If the smell is in the raw water too, it comes from the well or the water heater, and sanitizing the softener changes nothing. [Why a sulfur smell remains after a water softener](/blog/sulfur-smell-after-water-softener/) sorts out which case you have.
 
-If the smell returns within a few weeks of a correct sanitizing, do not raise the bleach dose. Look for the source instead: a contaminated brine tank, a well that needs treatment, or a softener that sits idle for long stretches.
+If the smell returns within a few weeks of a correct sanitizing, do not raise the bleach dose. Look for the source instead: a contaminated brine tank, a well that needs treatment, or a softener that sits idle for long stretches. [Why a brine tank smells](/blog/brine-tank-smells/) sorts rotten-egg, musty and sewage odors by where they come from.
 
 ## The Verification Test Before Drinking
 

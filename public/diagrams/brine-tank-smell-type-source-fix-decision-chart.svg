@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="bts-title bts-desc">
+<title id="bts-title">Brine tank smell decision chart: smell type, quick check, likely source and fix</title>
+<desc id="bts-desc">Decision chart for a brine tank that smells. A rotten egg smell splits on whether untreated water smells too, a musty smell points to growth in standing water, and a sewage smell splits on whether the room smells with the lid shut.</desc>
+<defs>
+<marker id="bts-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#52697a"/></marker>
+</defs>
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Brine tank smell: from the odor to the right fix</text>
+<text x="90" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">SMELL</text>
+<text x="250" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">QUICK CHECK</text>
+<text x="460" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">LIKELY SOURCE</text>
+<text x="645" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">GO TO</text>
+
+<!-- Row 1: rotten egg -->
+<rect class="box" x="30" y="125" width="120" height="50" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="90" y="146" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Rotten egg</text>
+<text x="90" y="165" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(sulfur)</text>
+<rect class="box" x="175" y="125" width="150" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="250" y="146" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Untreated tap</text>
+<text x="250" y="165" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">smells too?</text>
+<rect class="box" x="385" y="88" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="460" y="109" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Sulfide in the</text>
+<text x="460" y="128" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">water supply</text>
+<rect class="box" x="385" y="162" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="460" y="183" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Bacteria in tank</text>
+<text x="460" y="202" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">or resin bed</text>
+<rect class="box" x="560" y="88" width="170" height="50" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="645" y="109" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Treat the supply,</text>
+<text x="645" y="128" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">not the softener</text>
+<rect class="box" x="560" y="162" width="170" height="50" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="645" y="183" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Clean the tank,</text>
+<text x="645" y="202" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">then sanitize</text>
+<path class="ln" d="M150,150 H173" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M325,150 H345 V113 H383" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M345,150 V187 H383" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<text x="356" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Yes</text>
+<text x="356" y="177" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No</text>
+<path class="ln" d="M535,113 H558" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M535,187 H558" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+
+<!-- Row 2: musty -->
+<rect class="box" x="30" y="240" width="120" height="50" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="90" y="261" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Musty</text>
+<text x="90" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(earthy, mildew)</text>
+<rect class="box" x="175" y="240" width="150" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="250" y="261" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Idle for weeks, or</text>
+<text x="250" y="280" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">salt ran out?</text>
+<rect class="box" x="385" y="240" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="460" y="261" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Growth in</text>
+<text x="460" y="280" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">standing water</text>
+<rect class="box" x="560" y="240" width="170" height="50" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="645" y="261" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Clean, sanitize,</text>
+<text x="645" y="280" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">keep salt topped up</text>
+<path class="ln" d="M150,265 H173" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M325,265 H383" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M535,265 H558" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+
+<!-- Row 3: sewage -->
+<rect class="box" x="30" y="356" width="120" height="50" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="90" y="377" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Sewage</text>
+<text x="90" y="396" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(drain smell)</text>
+<rect class="box" x="175" y="356" width="150" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="250" y="377" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Room smells with</text>
+<text x="250" y="396" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">the lid shut?</text>
+<rect class="box" x="385" y="318" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="460" y="339" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Dry floor drain</text>
+<text x="460" y="358" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">trap nearby</text>
+<rect class="box" x="385" y="392" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="460" y="413" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Drain water got</text>
+<text x="460" y="432" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">into the tank</text>
+<rect class="box" x="560" y="318" width="170" height="50" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="645" y="339" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Run water into</text>
+<text x="645" y="358" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">the floor drain</text>
+<rect class="box" x="560" y="384" width="170" height="66" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="645" y="404" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Fix overflow line</text>
+<text x="645" y="422" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">and air gap, then</text>
+<text x="645" y="440" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">clean and sanitize</text>
+<path class="ln" d="M150,381 H173" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M325,381 H345 V343 H383" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M345,381 V417 H383" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<text x="356" y="333" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Yes</text>
+<text x="356" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No</text>
+<path class="ln" d="M535,343 H558" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+<path class="ln" d="M535,417 H558" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#bts-ah)"/>
+
+<text x="30" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Clean before you sanitize: a dirty tank reseeds the resin on the next regeneration.</text>
+<text x="30" y="508" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Any smell after a flood or drain backup: test for coliform bacteria before drinking.</text>
+</svg>

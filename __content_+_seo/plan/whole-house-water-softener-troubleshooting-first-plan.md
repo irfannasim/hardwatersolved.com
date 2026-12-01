@@ -3381,6 +3381,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** From the Pentair and Clack manuals, only the plug-in transformer sees household voltage; an unplug-and-reset test and trip timing decide the next step, with owner-safe checks only and a sourced owner/technician/electrician table, in two SVGs
 - **Links:** up H4 (water-softener-not-using-salt); across water-softener-error-code-or-blank-display, water-softener-keeps-losing-settings, water-softener-plumbing-bonding-and-grounding, water-softener-after-basement-flooding, softener-in-basement-garage-crawl-space-or-closet, when-to-call-a-water-softener-technician
 
+### 379. Why a Brine Tank Smells: Rotten Egg, Musty or Sewage ✅ Published — 2026-12-01 — /blog/brine-tank-smells/
+- **Publish in:** Batch 3
+- **Hub:** H4
+- **Funnel role:** Diagnostic router; sends smell complaints to the clean, sanitize, sulfur, overflow/air-gap or flood page, and to the replacement-tank guide only when the tank itself has failed
+- **Search intent:** The salt tank smells when the lid is lifted; the reader wants the cause and the right fix
+- **Focus keyword:** `brine tank smell`
+- **Meta title:** `Brine Tank Smell: Rotten Egg, Musty or Sewage? What It Means`
+- **Slug:** `/blog/brine-tank-smells/`
+- **Meta description:** `A brine tank smell points to its source: rotten egg is sulfur bacteria or sulfide water, musty is a tank left idle, sewage is drain water. Match the fix.`
+- **Source:** Search Console proposal item 9
+- **Unique angle:** A smell-type by location decision table and SVG chart built from the Minnesota Department of Health flowchart, Wisconsin DHS sewer-gas guidance, DuPont resin storage guidance and WaterBoss/Water-Right overflow rules
+- **Links:** up H4 (water-softener-not-using-salt); across how-to-sanitize-a-water-softener, how-to-clean-a-water-softener-brine-tank, sulfur-smell-after-water-softener, water-softener-salt-looks-brown-or-dirty, water-softener-drain-air-gap; commercial best-replacement-brine-tanks
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)
