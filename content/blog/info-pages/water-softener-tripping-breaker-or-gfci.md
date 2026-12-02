@@ -6,8 +6,8 @@ excerpt: "A softener that keeps knocking out a GFCI or a breaker is rarely using
 date: "2026-12-01"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
-featuredImage: "https://images.pexels.com/photos/28950842/pexels-photo-28950842.jpeg"
-ogImageAlt: "Row of circuit breakers with ON and OFF toggles above colour-coded wiring in an electrical enclosure"
+featuredImage: "/diagrams/water-softener-tripping-breaker-or-gfci-featured.svg"
+ogImageAlt: "Illustration of a US-style GFCI outlet with TEST and RESET buttons beside a breaker panel in which one breaker has tripped"
 faqs:
   - question: "Why does my Pentair water softener keep knocking the breaker?"
     answer: "Usually not because of the softener's own power use. Pentair's whole-house softeners and Fleck SXT valves run their board and motor at 24 volts AC from a plug-in transformer, so the only part on household voltage is that transformer and its plug. Unplug the transformer and reset the breaker once. If it trips again with the softener unplugged, the fault is in the outlet, the wiring or another load on that circuit, which is a job for an electrician. If it only trips with the softener plugged in, suspect the transformer, its plug or water reaching the outlet."
