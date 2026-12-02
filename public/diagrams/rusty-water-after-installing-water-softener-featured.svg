@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="rwf-title rwf-desc">
+<title id="rwf-title">Rusty water after installing a water softener</title>
+<desc id="rwf-desc">Illustration of a kitchen tap running rust-coloured water into a glass after a new water softener installation, with the four tap checks that separate pipe rust, the water source and the softener.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="76" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Rusty water after a new softener</text>
+<text x="600" y="120" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="middle" fill="#52697a">Pipe rust, the source or the softener? Four tap checks</text>
+<rect x="455" y="178" width="96" height="24" rx="10" fill="#e2e8f0" stroke="#3a5a72" stroke-width="3"/>
+<rect x="480" y="202" width="46" height="150" rx="8" fill="#e2e8f0" stroke="#3a5a72" stroke-width="3"/>
+<rect x="480" y="214" width="236" height="44" rx="12" fill="#e2e8f0" stroke="#3a5a72" stroke-width="3"/>
+<rect x="676" y="214" width="40" height="78" rx="8" fill="#e2e8f0" stroke="#3a5a72" stroke-width="3"/>
+<rect x="420" y="352" width="176" height="26" rx="6" fill="#cbd5e1" stroke="#3a5a72" stroke-width="3"/>
+<rect class="ln" x="686" y="292" width="20" height="170" fill="#b45309" opacity="0.85"/>
+<path d="M626 440 L766 440 L752 590 L640 590 Z" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<path d="M632 500 L760 500 L752 586 L640 586 Z" fill="#b45309" opacity="0.4"/>
+</svg>

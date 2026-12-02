@@ -6,6 +6,8 @@ excerpt: "The water was fine yesterday, the softener went in this morning, and n
 date: "2026-12-01"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
+featuredImage: "/diagrams/rusty-water-after-installing-water-softener-featured.svg"
+ogImageAlt: "Illustration of a kitchen tap running rust-coloured water into a glass, the symptom some homes see in the first days after a softener is installed"
 faqs:
   - question: "Why might water turn rusty after a new softener installation?"
     answer: "Most often because the installation disturbed rust and scale that were already inside the pipes. The water was shut off, the lines were drained and cut, and the restart sent a surge of flow through them. That loosens corrosion products in old galvanized pipe, the service line or the well system. Less often the softener itself is involved: air left in the tank, an unfinished startup flush, or iron in the water beyond what the unit can handle."
