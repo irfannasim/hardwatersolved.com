@@ -120,6 +120,10 @@ Almost never because of a smell. The brine tank is plastic and can be emptied, s
 
 Replace the tank when it has a separate fault: it is cracked, split at the overflow fitting, warped, or too small for how often you refill it. If that applies, the sizes and the parts that must match your valve are in [best replacement brine tanks](/blog/best-replacement-brine-tanks/). A new tank fed by the same contaminated water, or teed into the same drain line, will smell within weeks.
 
+**Recommended product: AFWFilters 18x33 black round brine tank with float and air check.** Why it fits here: if the tank itself is cracked, split or too small, this is the replacement our brine tank guide suggests for most homes. AFWFilters describes it as an 18 inch round, 33 inch tall tank with a 4 inch brine well, safety float and air check, used with Fleck control valves, holding about 375 lb of salt.
+
+[Check price on Amazon](https://www.amazon.com/dp/B07F9XKKS7)
+
 ## What a Smell Cannot Tell You
 
 - **It cannot tell you the water is safe.** The Minnesota Department of Health says that in most cases the rotten-egg smell does not relate to the sanitary quality of the water. That is a statement about the usual case, not a verdict on yours. After a sewage smell, a flood, a drain backup, or a new smell on a private well, EPA recommends [testing your well](https://www.epa.gov/privatewells/protect-your-homes-water) with a certified laboratory when you notice a change in taste, odor or color. Use bottled water for drinking until a coliform result comes back clean.
