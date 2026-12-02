@@ -90,6 +90,10 @@ The hydrogen sulfide level decides which option fits. [Penn State Extension](htt
 
 **Rate the filter for the combined load.** A filter rated for 10 ppm of sulfide alone may not manage 4 ppm of sulfide plus 5 ppm of iron, because both use up the same oxidizing capacity. Check the iron, sulfide and manganese ratings together against your lab report. [Air injection iron filters checked against your well pump](/blog/best-air-injection-iron-filters/) lists the ratings for each unit and the backwash flow it needs. That flow rules out more wells than any ppm figure, so do a bucket test before buying. The method is in [how well pump flow limits backwashing](/blog/well-pump-flow-and-backwashing/).
 
+**Recommended product: Oceanic AIO 12x52.** Why it fits here: it is the air injection filter our guides point to when heavy iron and a rotten-egg smell arrive together. The seller lists it for up to 27 ppm of iron, 11 ppm of manganese and 17 ppm of hydrogen sulfide, with 1.5 cubic feet of catalytic carbon on a Fleck 5600SXT valve. It needs 10 gpm of backwash flow, so check what your well pump delivers first.
+
+[Check price on Amazon](https://www.amazon.com/dp/B0C93PNSS1)
+
 **At heavy sulfide, use chlorine.** Above about 6 ppm, a chlorine feed pump, a contact tank and a backwashing filter are the dependable choice. That adds one stage: carbon after the filter to remove the leftover chlorine, because chlorine breaks down softener resin. Why that matters is in [how chlorine damages softener resin](/blog/how-chlorine-damages-softener-resin/). The units for each sulfide band, including where chlorine becomes the better choice, are in [filters for sulfur smell in well water, sorted by H2S level](/blog/best-filters-for-sulfur-smell-in-well-water/).
 
 **If the pH is low, correct it first.** Many oxidizing media need water close to neutral. Check your iron filter's specification sheet for its pH floor. If your water is below it, a neutralizer goes ahead of the filter. A calcite neutralizer adds hardness, so measure hardness after it. See [why low-pH well water needs separate treatment](/blog/low-ph-well-water-treatment/).
@@ -99,6 +103,10 @@ The hydrogen sulfide level decides which option fits. [Penn State Extension](htt
 A softener exchanges calcium and magnesium for sodium. Hydrogen sulfide is a dissolved gas with no charge, so the resin has nothing to exchange it for. Oxidized iron is a particle that coats the beads. Put either one in front of a softener and you get the same smell, more staining, and resin that fouls early.
 
 With the oxidizing filter in front, the softener only has to deal with hardness and any dissolved iron the filter missed. Size it on the water leaving the filters, not on the raw test. Leftover dissolved iron adds to the load. [How iron changes water softener sizing](/blog/how-iron-changes-water-softener-sizing/) shows how much. The softeners that suit iron-bearing wells are compared in [the best water softener for well water, sorted by iron level](/blog/best-water-softener-for-well-water/).
+
+**Recommended product: AFWFilters Iron Pro 48k (fine mesh).** Why it fits here: after the oxidizing filter, a fine-mesh softener handles the hardness and any light dissolved iron the filter leaves, which is the job our well-water softener guide gives this unit. The seller describes it as 1.5 cubic feet of fine-mesh resin in a 10x54 tank on a Fleck 5600SXT metered valve, with a brine tank and bypass, and quotes 6.5 gpm service flow and 9.8 gpm peak.
+
+[Check price on Amazon](https://www.amazon.com/dp/B075ZFYTNH)
 
 ### Color and bacteria come after the softener
 
