@@ -109,6 +109,10 @@ Every method above treats the deposit, not the water that leaves it. If the same
 
 Renters usually cannot install a whole-house softener. A portable softener can serve a single line without any plumbing changes, though it cannot supply a whole flat; the hookup its maker supports, on a washing machine's cold valve, is shown in [using a portable water softener in an apartment](/blog/portable-water-softener-in-an-apartment/). The sizes and regeneration intervals are covered in [the portable water softener guide](/blog/best-portable-water-softeners/). Silica spotting is the exception: ion exchange does not remove silica, so a softener will not stop it.
 
+**Recommended product: On The Go 8,000-grain standard portable softener.** Why it fits here: for a renter whose scale problem is mostly laundry, a hose-connected portable on the washing machine's cold valve is the hookup its maker supports; it will not soften the shower or the kitchen tap. It has 0.25 cubic feet of resin, flows 2 gpm and regenerates with one box of table salt, per the maker.
+
+[Check price on Amazon](https://www.amazon.com/dp/B00KVPNURO)
+
 ## What to Do Next
 
 1. **Find your surface on the chart** before you buy or mix anything. If you are not sure what the surface is, treat it as the most sensitive candidate.
