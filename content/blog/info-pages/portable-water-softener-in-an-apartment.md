@@ -49,6 +49,16 @@ The fittings are not the only obstacle. On The Go's [warranty](https://www.porta
 
 A kitchen spout ends in an aerator housing, and its threads are not hose threads. Neoperl, which makes many of them, [lists the standard US sizes](https://neoperl.com/global/en/home/products/faucet-aerators/aerators-with-housings) as 55/64-27 female or 15/16-27 male. The water at the spout is mixed hot and cold, and the listing quoted in our review says the unit is not made for under a kitchen sink either. Connecting at the under-sink shutoff valves would mean disconnecting the faucet supply lines, which is a plumbing change.
 
+**Recommended products: On The Go portable softeners.** Why they fit here: they are the hose-connected portables this washer-valve hookup is written around, and their maker supports a garden-hose connection.
+
+**On The Go 16,000-grain double:** 0.52 cubic feet of resin, 3 gpm, and two boxes of table salt per regeneration, per the maker.
+
+[Check price on Amazon](https://www.amazon.com/dp/B00KVPNVJ6)
+
+**On The Go 8,000-grain standard:** 0.25 cubic feet of resin, 2 gpm, and one box of table salt per regeneration, per the maker.
+
+[Check price on Amazon](https://www.amazon.com/dp/B00KVPNURO)
+
 ## Setting Up on the Washer Cold Valve
 
 1. **Turn off both washer valves** and run a short rinse cycle, or put a towel down, to catch water left in the hoses.
