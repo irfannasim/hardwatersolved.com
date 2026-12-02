@@ -6,6 +6,8 @@ excerpt: "A softener asks for four or five numbers, and each one depends on the 
 date: "2026-12-01"
 author: "Irfan Nasim"
 category: "Installation and Setup"
+featuredImage: "https://images.pexels.com/photos/4476375/pexels-photo-4476375.jpeg"
+ogImageAlt: "Hand pressing keys on a calculator while the other hand writes figures on a sheet of paper"
 faqs:
   - question: "How do I calculate my water softener settings?"
     answer: "Convert your hardness test to grains per gallon (mg/L divided by 17.1) and add your manual's iron allowance. That is the hardness entry. Multiply resin cubic feet by the capacity per cubic foot at your salt dose for the capacity entry. Set the reserve to your heaviest normal day, or people times 70 gallons to start. Then divide capacity by hardness, subtract the reserve and divide by daily use to see how many days each cycle lasts."
