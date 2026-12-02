@@ -6,6 +6,8 @@ excerpt: "Lift the lid on a softener's salt tank and catch a smell, and the inst
 date: "2026-12-01"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
+featuredImage: "/diagrams/brine-tank-smells-featured.svg"
+ogImageAlt: "Illustration of a water softener brine tank with the lid lifted, salt above brine, labelled with the three smells: rotten egg, musty and sewage"
 faqs:
   - question: "Why does my water softener brine tank smell like rotten eggs?"
     answer: "A rotten-egg smell is hydrogen sulfide. In a brine tank it has two usual sources: sulfur bacteria growing in the tank or the resin bed, or hydrogen sulfide already in your water, which refills the tank. Smell a glass of water from a tap that bypasses the softener. If that water smells too, the sulfide is in the supply and cleaning the softener will not remove it. If only softened water and the tank smell, the bacteria are in the softener, and the Minnesota Department of Health advises getting disinfection instructions from the installer or manufacturer."
