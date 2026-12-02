@@ -104,6 +104,10 @@ Be clear about the limits before you change any settings.
 
 The EPA treats iron as a nuisance under its [secondary drinking water standards](https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals), with a level of 0.3 mg/L set for staining and taste. Those standards are guidance, not an enforceable health limit. That makes rust an equipment and laundry problem first, but it does not tell you what else is in a disturbed well. If the color persists, test rather than guess.
 
+**Recommended product: AFWFilters Air Injection Silver 10.** Why it fits here: if a lab test shows dissolved iron above what your softener is rated for, this is the iron filter that goes ahead of it in our iron filter guide for most wells. The seller lists it for up to 10 ppm of iron, 2 ppm of manganese and 4 ppm of hydrogen sulfide, in a 10x54 tank of Filter Ag Plus media on a Fleck 2510 AiQ valve, and it needs 5 gpm of backwash flow from the well.
+
+[Check price on Amazon](https://www.amazon.com/dp/B004FVZHLC)
+
 ## What to Do Today
 
 1. **Note which taps are rusty, hot or cold, and when.** Before flushing.

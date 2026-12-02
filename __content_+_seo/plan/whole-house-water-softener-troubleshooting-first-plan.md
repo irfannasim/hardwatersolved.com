@@ -48,7 +48,7 @@ So batches are ordered by **funnel proximity**, not by topic tidiness:
 | 8 | Usage, Appliances, Efficiency & Claims | 27 | Retention, trust, long-tail authority |
 | + | Coverage additions (folded into batches 1, 2, 6, 7) | 5 | Topics the consolidation audit found unhoused |
 
-Every troubleshooting article ends by resolving the reader's problem — not by recommending a product. The commercial handoff happens only where the diagnosis genuinely concludes that equipment is needed, and it points at a *category* decision page, never a product. Those category pages are the commercial pages in Part 2; the link runs informational → commercial only, never back between commercial pages (see Part 2 Linking Rules).
+Every troubleshooting article ends by resolving the reader's problem — not by recommending a product. The commercial handoff happens only where the diagnosis genuinely concludes that equipment is needed, and it points at a *category* decision page, never a product. Those category pages are the commercial pages in Part 2; the link runs informational → commercial only, never back between commercial pages (see Part 2 Linking Rules). *Exception (2026-12-02): six informational pages carry Amazon product buttons as a tracked experiment; see `plan/amazon-buttons-on-informational-pages-experiment.md`.*
 
 ---
 
@@ -3453,9 +3453,9 @@ How to apply them:
 
 1. **`Links (informational only)` lines are complete.** They list only Part 1 slugs. Do not add commercial pages to them while drafting.
 2. **`Do not cannibalize` lines are not link instructions.** A `#NNN` there marks a commercial page whose query this page must avoid; it is never linked.
-3. **Feeder cap: three commercial links per informational page, at most.** Appendix D lists every informational page and the commercial pages it links to; no page carries more than three. If a fourth commercial page looks like a fit, pick the three most specific, rather than stacking links.
+3. **Feeder cap: three commercial links per informational page, at most.** Appendix D lists every informational page and the commercial pages it links to; no page carries more than three. If a fourth commercial page looks like a fit, pick the three most specific, rather than stacking links. *Exception (2026-12-02): the six experiment pages in `plan/amazon-buttons-on-informational-pages-experiment.md` may carry up to 2 Amazon buttons in addition to their guide links.*
 4. **Feeder links must read naturally.** Anchor text describes the decision ("choosing an iron filter for over 3 ppm"), not "best X" or "click here". If the informational article never reaches a point where equipment is the answer, skip the link and record the skip; do not invent a sentence to carry it.
-5. **Troubleshooting articles still point at a category page, never a product.** Their feeder link goes to the relevant best-of or cost page, not a single-model review.
+5. **Troubleshooting articles still point at a category page, never a product.** Their feeder link goes to the relevant best-of or cost page, not a single-model review. *Exception (2026-12-02): the six experiment pages in `plan/amazon-buttons-on-informational-pages-experiment.md` also carry 1 or 2 Amazon buttons at the point where the reader needs the equipment.*
 6. **Pillars are cluster labels, not link hubs.** `CH1`–`CH6` group commercial pages for planning and publishing order. Because commercial pages cannot link to each other, a pillar does not link down to its cluster and a cluster page does not link up to its pillar; both are reached from informational pages.
 7. **Site templates count too.** The post template (`app/_lib/BlogPostView.tsx`) renders Previous/Next links to the chronologically adjacent posts. Two commercial pages published back to back would link to each other through it. Before Part 2 goes live, either make Previous/Next skip commercial categories on commercial pages, or interleave publish dates so no two commercial pages are adjacent.
 
