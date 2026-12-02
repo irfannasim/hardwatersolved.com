@@ -116,6 +116,10 @@ Three things to do with that placement:
 
 If a softener is already installed, test the raw water. A softener passes pH straight through, as the before-and-after check in [does a water softener change pH](/blog/does-a-water-softener-change-ph/) shows.
 
+**Recommended product: AFWFilters calcite acid neutralizer.** Why it fits here: once a careful reading confirms acidic water in the range a neutralizing filter handles, a calcite tank is the usual whole-house fix, and this is the AFWFilters calcite listing our neutralizer guide links. The listing is titled "AFWFilters Acid Neutralizer for Well Water pH Filter Calcite" and did not show which tank and valve it ships when we checked, so confirm the model and its service flow against your household before ordering.
+
+[Check price on Amazon](https://www.amazon.com/dp/B005SR0P6E)
+
 ## What a pH Reading Cannot Tell You
 
 A careful reading is still only one number on one day.
