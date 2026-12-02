@@ -12,7 +12,8 @@
     "postbuild": "next-sitemap && npm run check:affiliate",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "check:affiliate": "node scripts/check-affiliate-links.mjs"
+    "check:affiliate": "node scripts/check-affiliate-links.mjs",
+    "plan:status": "node scripts/plan-status.mjs"
   },
   "dependencies": {
     "@microsoft/clarity": "^1.0.2",

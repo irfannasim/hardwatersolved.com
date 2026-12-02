@@ -24,3 +24,13 @@ Rules that apply to every content task here:
 - Internal links use `/blog/<slug>/` with a trailing slash (`trailingSlash: true`).
 - Images: Pexels URLs in markdown, cached to `public/images/pexels/` by `npm run prebuild`. Every image on the site must be unique, with descriptive alt text.
 - **Diagrams are SVG, and required wherever a reader needs one.** Every time you write or edit an article, check it for flows, anatomy, sequences, levels, decision chains and scales. Draw those as SVG in `public/diagrams/`, following `__content_+_seo/prompts/diagram-guidelines.md`. Never use ASCII/text diagrams. Never convert diagrams to PNG or JPG. Never use a metaphorical stock photo ("the kind of…", "similar to…") where a diagram belongs. Replace it or delete it. Before finishing, run `npm run check:diagrams` and look at every rendered PNG yourself to confirm nothing overlaps.
+
+## Daily workflow for new articles
+
+New informational and troubleshooting articles come only from `__content_+_seo/plan/master-article-plan.md`. It holds the queue, tick boxes, rules and verification list.
+
+1. **Before writing,** run `npm run plan:status`. It must print `plan:status OK`.
+2. **Write only the next 10 unticked items, in order** (the script prints them as "next up"). One commit per article.
+3. **After each article is committed,** tick its line in the same commit or the one immediately after it: change `[ ]` to `[x]`, append `done <commit hash> <YYYY-MM-DD>`, and update the Progress line at the top.
+4. **After the day's articles,** run `npm run plan:status`, `npm test`, `npm run build` (which also runs `check:affiliate`) and `npm run check:diagrams` on every new SVG.
+5. **Never write an article whose slug is not in the plan.** Add it to the plan first, with a new permanent ID, after checking it against the published pages (titles, H2s and intent) and the plan's *Dropped/merged* list. `plan:status` fails if a planned slug is duplicated or already published but not ticked.
