@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 12 of 29 done (17 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 13 of 29 done (16 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -81,7 +81,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: contact time, pump versus pellet feeders, the retention tank, and dechlorinating with carbon afterwards. Not disinfection advice for a contaminated well; that is on hold (041).
   - Links to: well-water-treatment-train-order, shock-chlorination-and-water-softener, how-chlorine-damages-softener-resin; guide: best-chlorine-injection-systems-for-well-water. From: well-water-treatment-train-order, florida-well-water-treatment.
   - Sources: Stenner pump manual; Penn State "Shock chlorination"/"Hydrogen sulfide" (chlorination contact times); EPA.
-- [ ] 013 | acid-neutralizer-maintenance | Acid Neutralizer Maintenance: Calcite Top-Ups, Backwash and Rising Hardness | Well water | CLUSTER: neutralizer head terms ≈810 impr at pos 37–84 ("ph neutralizer for well water" 272/72.0 …); best-acid-neutralizers-for-well-water 574/60.5 | B005SR0P6E (AFWFilters calcite acid neutralizer), B0CJ2SXGXQ, B0FR69254M | ASIN-OK, NEEDS-ASIN (calcite refill media)
+- [x] 013 | acid-neutralizer-maintenance | Acid Neutralizer Maintenance: Calcite Top-Ups, Backwash and Rising Hardness | Well water | CLUSTER: neutralizer head terms ≈810 impr at pos 37–84 ("ph neutralizer for well water" 272/72.0 …); best-acid-neutralizers-for-well-water 574/60.5 | B005SR0P6E (AFWFilters calcite acid neutralizer), B0CJ2SXGXQ, B0FR69254M | ASIN-OK, NEEDS-ASIN (calcite refill media) | done 8672f60 2026-12-03
   - Intent: how often to top up calcite, how to tell the media is spent (pH test), backwash settings, and the hardness it adds. low-ph-well-water-treatment covers choosing a tank, not looking after one.
   - Links to: low-ph-well-water-treatment, how-to-test-well-water-ph, water-softener-vs-acid-neutralizer; guide: best-acid-neutralizers-for-well-water. From: low-ph-well-water-treatment, how-to-test-well-water-ph.
   - Sources: Virginia Cooperative Extension 442-665; AFWFilters neutralizer instructions; Clack/Fleck backwash settings.
