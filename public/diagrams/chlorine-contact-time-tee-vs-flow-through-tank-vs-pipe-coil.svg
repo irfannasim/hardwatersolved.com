@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-labelledby="cct-title cct-desc">
+<title id="cct-title">Three ways to plumb chlorine contact time on a well</title>
+<desc id="cct-desc">Chlorine contact time in a well water chlorination system compared three ways: a tank on a T-connection that most water bypasses, a flow-through retention tank that every gallon passes through, and a coil of plastic pipe that lengthens the path.</desc>
+<defs>
+<marker id="cct-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+<marker id="cct-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#dc2626"/></marker>
+</defs>
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Three ways to give chlorine contact time</text>
+
+<!-- panel A -->
+<rect class="box" x="30" y="62" width="220" height="370" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="140" y="92" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Tank on a T-connection</text>
+<rect x="105" y="130" width="70" height="140" rx="14" fill="#dbeafe" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M140 270 V318" fill="none" stroke="#3a5a72" stroke-width="5"/>
+<path class="ln" d="M45 320 H232" fill="none" stroke="#dc2626" stroke-width="6" marker-end="url(#cct-r)"/>
+<text x="140" y="366" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Most water bypasses</text>
+<text x="140" y="386" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">the tank</text>
+<text x="140" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Little added contact time</text>
+
+<!-- panel B -->
+<rect class="box" x="270" y="62" width="220" height="370" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="380" y="92" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Flow-through tank</text>
+<rect x="345" y="150" width="70" height="140" rx="14" fill="#dbeafe" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M285 120 H360 V146" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#cct-a)"/>
+<path class="ln" d="M360 156 V270" fill="none" stroke="#0e7490" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#cct-a)"/>
+<path class="ln" d="M400 150 V120 H472" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#cct-a)"/>
+<text x="380" y="330" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">Every gallon passes</text>
+<text x="380" y="350" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">through the tank</text>
+<text x="380" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Nominal minutes =</text>
+<text x="380" y="398" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">tank gallons ÷ peak gpm</text>
+
+<!-- panel C -->
+<rect class="box" x="510" y="62" width="220" height="370" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="620" y="92" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Coil of plastic pipe</text>
+<path class="ln" d="M525 130 H700 Q715 130 715 145 V155 Q715 170 700 170 H545 Q530 170 530 185 V195 Q530 210 545 210 H700 Q715 210 715 225 V235 Q715 250 700 250 H545 Q530 250 530 265 V275 Q530 290 545 290 H708" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#cct-a)"/>
+<text x="620" y="330" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">A longer path</text>
+<text x="620" y="350" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">adds minutes</text>
+<text x="620" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Length needed depends on</text>
+<text x="620" y="398" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">flow rate and pipe diameter</text>
+
+<text x="380" y="470" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Household piping alone gives about a minute or less between pump and tap</text>
+</svg>

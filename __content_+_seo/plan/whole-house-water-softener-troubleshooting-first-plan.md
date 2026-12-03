@@ -3452,6 +3452,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Iron filter types sorted by where the oxidant comes from, with a side-by-side table from makers' data sheets converting per-square-foot backwash rates to a 10-inch tank
 - **Links:** up H5; across dissolved-vs-oxidized-iron-in-well-water, can-a-water-softener-remove-iron, can-a-water-softener-remove-manganese, water-softener-vs-iron-filter, well-pump-flow-and-backwashing, iron-filter-before-water-softener, iron-bacteria-in-well-water, low-ph-well-water-treatment, test-iron-and-manganese-before-sizing; guides best-iron-filters-for-well-water, best-air-injection-iron-filters; in from water-softener-vs-iron-filter, can-a-water-softener-remove-iron, iron-filter-before-water-softener, H5
 
+### 384. How a Well Water Chlorination System Works: Pump, Contact Tank and Carbon ✅ Published — 2026-12-03 — /blog/how-well-water-chlorination-systems-work/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H5
+- **Funnel role:** Middle of funnel explainer that feeds the chlorine injection guide
+- **Search intent:** How a home chlorination system works: feeder, contact time, carbon
+- **Focus keyword:** `well water chlorination system`
+- **Meta title:** `Well Water Chlorination System: How Its 3 Stages Work`
+- **Slug:** `/blog/how-well-water-chlorination-systems-work/`
+- **Meta description:** `A well water chlorination system doses chlorine with a feed pump, holds it in a contact tank, then removes it with carbon. How each stage works.`
+- **Source:** master article plan item 012
+- **Unique angle:** Feed pump vs aspirator vs pellet chlorinator, why a T-connected tank adds no contact time when a flow-through tank or pipe coil does, and where to test free vs total chlorine (Nebraska, Penn State, NDSU, Stenner sheet)
+- **Links:** up H5; across iron-bacteria-in-well-water, well-water-treatment-train-order, well-pump-flow-and-backwashing, carbon-filter-before-water-softener, how-chlorine-damages-softener-resin, shock-chlorination-and-water-softener; guide best-chlorine-injection-systems-for-well-water; in from well-water-treatment-train-order, florida-well-water-treatment, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

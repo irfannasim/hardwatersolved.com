@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="wcf-title wcf-desc">
+<title id="wcf-title">How a well water chlorination system works</title>
+<desc id="wcf-desc">Illustration of a well water chlorination system: a chlorine feed pump on its solution tank, a tall contact tank, and a carbon tank, joined by one supply line.</desc>
+<defs>
+<marker id="wcf-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+</defs>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="76" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">How a well chlorination system works</text>
+<text x="600" y="120" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="middle" fill="#52697a">Dose it, give it time, then take it out</text>
+
+<!-- feed pump on solution tank -->
+<rect x="285" y="250" width="110" height="60" rx="10" fill="#f8fafc" stroke="#0b2f4a" stroke-width="4"/>
+<circle cx="340" cy="280" r="18" fill="#ffffff" stroke="#0b2f4a" stroke-width="3"/>
+<rect x="290" y="318" width="100" height="150" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="4"/>
+<rect x="294" y="360" width="92" height="104" rx="7" fill="#dbeafe"/>
+<text x="340" y="528" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Feed pump</text>
+
+<!-- contact tank -->
+<rect x="530" y="190" width="140" height="280" rx="40" fill="#dbeafe" stroke="#3a5a72" stroke-width="4"/>
+<text x="600" y="528" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Contact tank</text>
+
+<!-- carbon tank -->
+<rect x="815" y="220" width="90" height="250" rx="30" fill="#e7e5e4" stroke="#3a5a72" stroke-width="4"/>
+<rect x="835" y="196" width="50" height="26" rx="5" fill="#0b2f4a"/>
+<text x="860" y="528" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Carbon</text>
+
+<!-- line -->
+<path class="ln" d="M340 250 V170 H560 V186" fill="none" stroke="#0e7490" stroke-width="6" marker-end="url(#wcf-a)"/>
+<path class="ln" d="M640 190 V170 H860 V190" fill="none" stroke="#0e7490" stroke-width="6" marker-end="url(#wcf-a)"/>
+<path class="ln" d="M905 420 H946" fill="none" stroke="#0e7490" stroke-width="6" marker-end="url(#wcf-a)"/>
+</svg>

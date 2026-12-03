@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="cfp-title cfp-desc">
+<title id="cfp-title">Well water chlorination feed pump: wiring and injection point</title>
+<desc id="cfp-desc">A well water chlorination system's feed pump draws chlorine solution from a tank through a weighted suction strainer and pushes it through an injection check valve into the supply line ahead of the pressure tank. It is wired to the pressure switch, so it runs only while the well pump runs.</desc>
+<defs>
+<marker id="cfp-aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker>
+<marker id="cfp-ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0b2f4a"/></marker>
+</defs>
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="380" y="42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">How a chlorine feed pump doses only when water flows</text>
+
+<!-- solution tank -->
+<rect x="200" y="150" width="100" height="150" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<rect x="203" y="190" width="94" height="107" rx="6" fill="#dbeafe"/>
+<rect x="238" y="280" width="24" height="12" rx="3" fill="#52697a"/>
+<text x="250" y="324" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Solution tank</text>
+<text x="40" y="226" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Weighted</text>
+<text x="40" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">suction strainer</text>
+<path class="ln" d="M150 250 L236 284" fill="none" stroke="#52697a" stroke-width="1.5"/>
+
+<!-- suction tube -->
+<path class="ln" d="M250 280 V120 H330 V200 H356" fill="none" stroke="#0b2f4a" stroke-width="3" marker-end="url(#cfp-ak)"/>
+
+<!-- pump -->
+<rect class="box" x="360" y="170" width="130" height="70" rx="10" fill="#f8fafc" stroke="#0b2f4a" stroke-width="3"/>
+<text x="425" y="200" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Feed pump</text>
+<text x="425" y="222" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">(peristaltic)</text>
+
+<!-- discharge tube -->
+<path class="ln" d="M425 240 V362" fill="none" stroke="#0b2f4a" stroke-width="3" marker-end="url(#cfp-ak)"/>
+
+<!-- well -->
+<rect class="box" x="40" y="340" width="110" height="80" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="3"/>
+<text x="95" y="376" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Well and</text>
+<text x="95" y="396" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">well pump</text>
+
+<!-- supply line -->
+<path class="ln" d="M150 380 H592" fill="none" stroke="#c2410c" stroke-width="6" marker-end="url(#cfp-aw)"/>
+<circle cx="425" cy="380" r="9" fill="#ffffff" stroke="#0b2f4a" stroke-width="3"/>
+<text x="425" y="414" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Injection check valve</text>
+<text x="425" y="432" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">as close to the source as possible</text>
+
+<!-- pressure tank -->
+<rect class="box" x="600" y="330" width="120" height="100" rx="14" fill="#f8fafc" stroke="#3a5a72" stroke-width="3"/>
+<text x="660" y="374" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Pressure</text>
+<text x="660" y="394" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">tank</text>
+
+<!-- pressure switch -->
+<path class="ln" d="M660 330 V262" fill="none" stroke="#3a5a72" stroke-width="3"/>
+<rect class="box" x="600" y="200" width="120" height="60" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="660" y="226" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Pressure</text>
+<text x="660" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">switch</text>
+<path class="ln" d="M600 220 H494" fill="none" stroke="#0b2f4a" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="600" y="120" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Wired to the switch that starts</text>
+<text x="600" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">the well pump, so both run together</text>
+<path class="ln" d="M560 148 L545 210" fill="none" stroke="#52697a" stroke-width="1.5"/>
+
+<!-- legend -->
+<path class="ln" d="M40 478 H90" fill="none" stroke="#c2410c" stroke-width="6"/>
+<text x="100" y="483" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Well water</text>
+<path class="ln" d="M230 478 H280" fill="none" stroke="#0b2f4a" stroke-width="3"/>
+<text x="290" y="483" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Chlorine solution tubing</text>
+<path class="ln" d="M480 478 H530" fill="none" stroke="#0b2f4a" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="540" y="483" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Power wiring</text>
+</svg>
