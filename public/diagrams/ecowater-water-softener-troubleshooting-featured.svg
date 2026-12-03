@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ewf-title ewf-desc">
+<title id="ewf-title">EcoWater water softener troubleshooting</title>
+<desc id="ewf-desc">Illustration of a water softener control display reading Error detected, Error code 1, beside a phone showing a low salt alert from the softener's Wi-Fi monitoring.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="76" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">EcoWater softener troubleshooting</text>
+<text x="600" y="118" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">Display codes, salt messages and app alerts</text>
+<rect x="262" y="180" width="380" height="330" rx="22" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<rect class="box" x="292" y="212" width="320" height="150" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="3"/>
+<text x="452" y="268" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#dc2626">Error detected</text>
+<text x="452" y="318" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#0b2f4a">Error code: 1</text>
+<circle cx="340" cy="436" r="26" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="452" cy="436" r="34" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="564" cy="436" r="26" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="452" y="560" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Softener display</text>
+<rect x="716" y="170" width="200" height="350" rx="26" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<rect x="732" y="200" width="168" height="290" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect class="box" x="742" y="250" width="148" height="104" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="816" y="292" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#7c3aed">Low salt</text>
+<text x="816" y="326" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">Add salt</text>
+<text x="816" y="560" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">App alert</text>
+</svg>

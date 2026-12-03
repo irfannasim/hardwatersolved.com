@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="eet-title eet-desc">
+<title id="eet-title">EcoWater softener error code: the eight-minute clear test</title>
+<desc id="eet-desc">Flow chart of the EcoWater owner's manual procedure for an error code: unplug the power supply, correct the cause, plug back in, wait eight minutes while the valve runs a full cycle, then either run the initial checks if the code has gone or call the dealer if it returns, with what codes 1, 3, 4 and 5 point to.</desc>
+<defs>
+<marker id="eet-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0b2f4a"/></marker>
+</defs>
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="380" y="44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">EcoWater error code: the eight-minute test</text>
+<rect class="box" x="200" y="70" width="360" height="74" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="380" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Error code on the display</text>
+<text x="380" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Err01 · Err1 · "Error code: 1" (E1)</text>
+<path class="ln" d="M380 144 L380 174" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#eet-ar)"/>
+<rect class="box" x="160" y="182" width="440" height="100" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="184" y="212" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a">1. Unplug the power supply from the outlet</text>
+<text x="184" y="240" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a">2. Correct the cause, if it is one you can see</text>
+<text x="184" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a">3. Plug the power supply back in</text>
+<path class="ln" d="M380 282 L380 312" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#eet-ar)"/>
+<rect class="box" x="160" y="320" width="440" height="74" rx="10" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<text x="380" y="350" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">4. Wait 8 minutes</text>
+<text x="380" y="376" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">The control runs the valve through a full cycle</text>
+<path class="ln" d="M300 394 L190 438" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#eet-ar)"/>
+<path class="ln" d="M460 394 L570 438" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#eet-ar)"/>
+<rect class="box" x="30" y="446" width="320" height="164" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<text x="190" y="476" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">Code has gone</text>
+<text x="50" y="506" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Check the clock, salt, bypass</text>
+<text x="50" y="530" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">and hardness setting</text>
+<text x="50" y="560" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Test a cold softened tap</text>
+<text x="50" y="584" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">the next day</text>
+<rect class="box" x="410" y="446" width="320" height="164" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="570" y="476" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Code comes back: call the dealer</text>
+<text x="430" y="506" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">1 = motor or valve position switch</text>
+<text x="430" y="532" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">3 = motor, switch or wire harness</text>
+<text x="430" y="558" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">4 = valve position switch</text>
+<text x="430" y="584" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">5 = electronic control board</text>
+</svg>

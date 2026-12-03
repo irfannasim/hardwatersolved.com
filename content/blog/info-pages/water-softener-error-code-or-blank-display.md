@@ -82,6 +82,7 @@ Honesty about the gaps matters more here than completeness, because a wrong code
 - **Culligan HE series.** Current HE owner's guides show text messages rather than numbers — the home screen reads PROBLEM FOUND, and scrolling shows the specific error, such as "Pos Sensor Err". The guides do not publish the complete list; they direct owners to a Culligan dealer.
 - **Other Fleck, Clack and Autotrol controls.** Fleck's 2510SXT, 5810/5812 and 9100 series, Clack's WS1.5 and WS2, and Autotrol's 742/762 and newer controls have their own tables. The families are consistent, but do not assume the numbers transfer.
 - **Whirlpool models other than the WHES40 family**, and other retail brands built by contract manufacturers, may use different codes even where the cabinet looks similar. If a failed board on either retail brand pushes you towards replacing the unit, [compare Whirlpool and GE on real capacity, warranty and parts availability](/blog/whirlpool-vs-ge-water-softener/) first.
+- **EcoWater dealer units.** EcoWater's manuals number their codes 1, 3, 4 and 5, shown as Err01, Err1 or "Error code: 1" depending on the series. They are covered with the salt messages and HydroLink alerts in [EcoWater water softener troubleshooting](/blog/ecowater-water-softener-troubleshooting/).
 
 If your code is not in the table, the family approach still works: read your manual's one-line description, decide whether it describes the motor, the sensor, the memory or the meter, and use the matching section below.
 

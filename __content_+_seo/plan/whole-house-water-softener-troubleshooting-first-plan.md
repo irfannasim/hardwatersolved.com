@@ -3517,6 +3517,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Built only from Kinetico's owner's manuals, 2030s data sheet and warranty: the screwdriver manual-regeneration test as a decision chart and a six-cause hard-water table marking each fix as owner's or dealer's
 - **Links:** up H4 and kinetico-water-softener-review (guide); across electric-vs-non-electric-water-softeners, water-softener-will-not-regenerate, how-to-manually-regenerate-a-water-softener, water-softener-salt-bridge, water-softener-pressure-drop, how-to-winterize-a-water-softener, boil-water-notice-and-your-water-softener; in from electric-vs-non-electric-water-softeners, water-softener-will-not-regenerate, H4
 
+### 389. EcoWater Water Softener Troubleshooting: Error Codes, Salt Messages and HydroLink Alerts ✅ Published — 2026-12-03 — /blog/ecowater-water-softener-troubleshooting/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H4
+- **Funnel role:** Support and troubleshooting for owners of a dealer brand; links up to the review
+- **Search intent:** What an EcoWater code, message or app alert means and what to do
+- **Focus keyword:** `ecowater water softener troubleshooting`
+- **Meta title:** `EcoWater Water Softener Troubleshooting: Codes and Alerts`
+- **Slug:** `/blog/ecowater-water-softener-troubleshooting/`
+- **Meta description:** `EcoWater water softener troubleshooting from EcoWater's manuals: what codes 1 to 5 mean, the 8-minute reset, salt and Wi-Fi alerts, and when to call.`
+- **Source:** master article plan item 017
+- **Unique angle:** Decision table from EcoWater's own manuals mapping each series to its code style, salt warning and Wi-Fi alerts; flags the 1500/2800 vs 3700 conflict on adding iron to hardness and the 8-minute reset as the owner/dealer line
+- **Links:** up H4 and ecowater-water-softener-review (guide); across water-softener-error-code-or-blank-display, water-softener-keeps-losing-settings, water-softener-constantly-draining, water-softener-salt-bridge, water-softener-settings-calculator, water-still-hard-after-installing-softener, how-to-clean-a-water-softener-injector, when-to-call-a-water-softener-technician; in from water-softener-error-code-or-blank-display, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)
