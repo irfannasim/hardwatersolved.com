@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 8 of 29 done (21 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 9 of 29 done (20 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -65,7 +65,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
 
 ## Day 1
 
-- [ ] 009 | water-refiner-vs-water-softener | Water Refiner vs Water Softener: What a Refiner Adds | Well & treatment | EVID: "ecowater water refiner" 284/65.0; "ecowater water refining system" 251/52.0; "affordable top water refiners" 172/4.3; "ecowater systems water refiner" 74/34.0; "best value water refiners for homes" 17/2.1 | B088DMT777 (AFWFilters Fleck 5600SXT 48k + backwashing carbon), B0794RLQVC (Oceanic 64k Fleck + upflow carbon) | ASIN-OK
+- [x] 009 | water-refiner-vs-water-softener | Water Refiner vs Water Softener: What a Refiner Adds | Well & treatment | EVID: "ecowater water refiner" 284/65.0; "ecowater water refining system" 251/52.0; "affordable top water refiners" 172/4.3; "ecowater systems water refiner" 74/34.0; "best value water refiners for homes" 17/2.1 | B088DMT777 (AFWFilters Fleck 5600SXT 48k + backwashing carbon), B0794RLQVC (Oceanic 64k Fleck + upflow carbon) | ASIN-OK | done 7dfd943 2026-12-03
   - Intent: what a "refiner" is (softener plus carbon or filtration stage), and whether a household needs one or a softener alone. No page on the site uses the word.
   - Links to: carbon-filter-and-water-softener-together, how-chloramine-affects-a-water-softener, chlorine-taste-after-water-softener; guides: ecowater-water-softener-review, best-water-softener-and-filter-combos. From: ecowater-water-softener-review (commercial → informational is allowed), carbon-filter-before-water-softener, salt-based-vs-salt-free-water-treatment.
   - Sources: EcoWater refiner spec sheets (already cited on ecowater-water-softener-review); NSF/ANSI 42 and 44 scope pages.
