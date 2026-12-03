@@ -38,7 +38,7 @@ The same water gets different verdicts because each user needs something differe
 | Garden beds and lawns | Poor over time | Sodium builds up in soil | Unsoftened outdoor tap |
 | Aquarium and pond fish | Unsuitable for most | Fish need calcium; softening removes it | Unsoftened tap, or RO remineralised |
 
-A salt-based softener does two things that matter here. It takes calcium and magnesium to near zero, and it adds sodium in their place. The [University of Nebraska–Lincoln's NebGuide on water softening](https://extensionpubs.unl.edu/publication/g1491/html/view) puts the addition at about 8 mg/L of sodium for every grain per gallon (gpg) of hardness removed, so 10 gpg water ends up with about 80 mg/L. Which of those two changes matters depends on who is at the other end.
+A salt-based softener does two things that matter here. It takes calcium and magnesium to near zero, and it adds sodium in their place. The [University of Nebraska–Lincoln's NebGuide on water softening](https://extensionpubs.unl.edu/publication/g1491/drinking-water-treatment) puts the addition at about 8 mg/L of sodium for every grain per gallon (gpg) of hardness removed, so 10 gpg water ends up with about 80 mg/L. Which of those two changes matters depends on who is at the other end.
 
 ## Dogs and Cats: Generally Fine
 

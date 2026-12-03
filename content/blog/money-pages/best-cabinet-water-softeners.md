@@ -150,6 +150,6 @@ A cabinet softener is the wrong buy if:
 - **You have room for two tanks.** You will get a bigger brine tank, an easier resin swap and a wider choice of valves for similar money.
 - **Your well water carries oxidized iron, manganese or hydrogen sulfide.** A softener is not the treatment for those. Test first and treat them ahead of the softener.
 - **Your household is large or your water is extremely hard.** Small cabinet beds regenerate too often, and the salt runs out fast.
-- **You want the water to be safe to drink, not just soft.** Softening removes hardness, not bacteria, nitrate or lead. The University of Nebraska–Lincoln Extension guide to [water softening](https://extensionpubs.unl.edu/publication/g1491/2014/html/view) lists what a softener cannot remove.
+- **You want the water to be safe to drink, not just soft.** Softening removes hardness, not bacteria, nitrate or lead. The University of Nebraska–Lincoln Extension guide to [water softening](https://extensionpubs.unl.edu/publication/g1491/drinking-water-treatment) lists what a softener cannot remove.
 
 For most tight utility rooms, the best cabinet water softener is the one whose salt you will actually keep topped up. Pick on salt storage and fit first, then check the grain rating at a realistic salt dose.

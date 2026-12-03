@@ -146,6 +146,6 @@ That is a flow problem. It is fixed by a larger valve or a wider tank, not by mo
 
 - **It cannot see inside the tank.** It tells you the bed is underperforming, not whether that is iron fouling, chlorine damage, channelling or a cracked distributor. That needs an inspection.
 - **It depends on an accurate hardness figure.** A wrong raw hardness makes every number in the worksheet wrong.
-- **It says nothing about other contaminants.** A bigger softener removes more hardness, and that is all. As University of Nebraska–Lincoln Extension's guide to [water softening](https://extensionpubs.unl.edu/publication/g1491/2014/html/view) notes, softening does not remove bacteria, hydrogen sulfide, silt or sand, lead, nitrate, pesticides and many other contaminants. If your water has those, a larger softener is not the answer.
+- **It says nothing about other contaminants.** A bigger softener removes more hardness, and that is all. As University of Nebraska–Lincoln Extension's guide to [water softening](https://extensionpubs.unl.edu/publication/g1491/drinking-water-treatment) notes, softening does not remove bacteria, hydrogen sulfide, silt or sand, lead, nitrate, pesticides and many other contaminants. If your water has those, a larger softener is not the answer.
 
 Measure what the softener delivers before deciding what to buy. The test takes about a week and a test kit, and it tells you whether the problem is the size of the softener or the condition of its resin.

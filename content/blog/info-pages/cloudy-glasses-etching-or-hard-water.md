@@ -55,7 +55,7 @@ Your phone's macro mode, or a cheap clip-on macro lens, makes this obvious in a 
 
 **Etching** has no edges. The whole surface carries a uniform frosted quality, like very fine sandblasting, and it looks identical everywhere the water touched. There are no trails and no spots, because the damage is not something that landed on the glass — it is the glass.
 
-**Silica film**, the intermediate stage, shows the strangest signature of all: [an amber to multicoloured sheen like oil on water](https://www.purewaterproducts.com/articles/glassware-wear-and-tear), often with faint coloured lines tracing stress points in the glass. It is genuinely iridescent when you tilt it. This is the stage worth catching, because the conditions that produce silica film are the conditions that go on to etch.
+**Silica film**, the intermediate stage, shows the strangest signature of all: [an amber to multicoloured sheen like oil on water](https://web.archive.org/web/20260330144251/https://www.purewaterproducts.com/articles/glassware-wear-and-tear), often with faint coloured lines tracing stress points in the glass. It is genuinely iridescent when you tilt it. This is the stage worth catching, because the conditions that produce silica film are the conditions that go on to etch.
 
 One practical note on interpretation: if the deposit pattern differs between the top and bottom rack, you have a rinsing problem rather than a water problem. Minerals do not choose a rack.
 
@@ -67,7 +67,7 @@ The mechanism is straightforward once you see it. Dishwasher detergent is strong
 
 Three factors multiply together:
 
-- **Detergent dose.** The dose printed on the box assumes moderately hard water and a full, soiled load. On softened water it is a substantial overdose. Glassware specialists advise dropping to [as little as a third of the fill mark](https://www.purewaterproducts.com/articles/glassware-wear-and-tear).
+- **Detergent dose.** The dose printed on the box assumes moderately hard water and a full, soiled load. On softened water it is a substantial overdose. Glassware specialists advise dropping to [as little as a third of the fill mark](https://web.archive.org/web/20260330144251/https://www.purewaterproducts.com/articles/glassware-wear-and-tear).
 - **Temperature.** Alkaline attack accelerates with heat. Above roughly 140F the rate climbs quickly.
 - **Soil level.** Counterintuitively, pre-rinsing everything spotless makes etching worse. Food soil consumes detergent. A load of clean, empty glasses with a full detergent dose is close to the worst case you can construct.
 

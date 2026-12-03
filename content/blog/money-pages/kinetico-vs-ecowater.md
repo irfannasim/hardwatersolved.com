@@ -133,4 +133,4 @@ The online equivalent of a Kinetico has no non-electric option on Amazon at this
 - **Price-first buyers.** Both are dealer brands. An online softener on a standard valve costs a fraction of either.
 - **Homes that may not need a salt softener.** [Salt-based vs salt-free water treatment](/blog/salt-based-vs-salt-free-water-treatment/) covers whether softening is the right treatment before you choose between brands.
 
-For the full specifications behind the table, see the [Kinetico 2030s data sheet](https://watercenterplaza.com/wp-content/uploads/2019/12/Datasheet_Kinetico_2030s.pdf) and EcoWater's [3700 conditioner spec sheet](https://www.ecowater.com/wp-content/uploads/2024/01/0602927_ECR3702SpecSheet.pdf).
+For the full specifications behind the table, see the [Kinetico 2030s data sheet](https://watercenterplaza.com/wp-content/uploads/2019/12/Datasheet_Kinetico_2030s.pdf) and EcoWater's [3700 conditioner spec sheet](https://newstaging.ecowater.com/wp-content/uploads/2024/01/0602927_ECR3702SpecSheet.pdf).

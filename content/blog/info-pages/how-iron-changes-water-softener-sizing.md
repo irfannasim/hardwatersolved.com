@@ -35,7 +35,7 @@ It is the figure you size the resin bed against and the figure you program into 
 | Source | Multiplier per ppm of iron | Notes |
 |---|---|---|
 | [Hellenbrand residential softener manual](https://www.hellenbrand.com/wp-content/uploads/2015/10/Manual-Owners-PM6-800198.pdf) | 3 | "Add 3 grains of hardness for each ppm of iron present" |
-| [Chandler Systems softener manual](https://csih2o.com/wp-content/uploads/2025/01/HE-Two-Tank-and-Cabinet-Softener.pdf) | 4 | Applied to total iron **and** manganese in ppm |
+| [Chandler Systems softener manual](https://cdn.shopify.com/s/files/1/0765/7596/5253/files/HE_Two_Tank_and_Cabinet_Softener.pdf?v=1791562106) | 4 | Applied to total iron **and** manganese in ppm |
 | Marlo sizing guide (older reference sheet) | 2 | Its worked example sizes on a three-day basis |
 | Many dealer sizing guides | 5 | Usually unsourced; errs large |
 
