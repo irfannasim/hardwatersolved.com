@@ -155,6 +155,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 - [Can a water softener remove iron?](/blog/can-a-water-softener-remove-iron/)
 - [How iron changes water softener sizing](/blog/how-iron-changes-water-softener-sizing/)
 - [Water softener vs iron filter](/blog/water-softener-vs-iron-filter/)
+- [Iron filter types explained: air injection, Birm, Katalox, greensand and chlorine](/blog/types-of-iron-filters-explained/)
 
 **Layout and pretreatment**
 - [Where to install a softener on a well system](/blog/where-to-install-softener-on-well-system/)

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" role="img" aria-labelledby="ifto-title ifto-desc">
+<title id="ifto-title">Iron filter types compared by where the oxidant comes from</title>
+<desc id="ifto-desc">Five iron filter types side by side: air injection uses an air pocket in the tank, Birm uses oxygen already in the water, manganese dioxide media such as Filox and Katalox Light use a coating plus dissolved oxygen, greensand uses a coating that is regenerated with chlorine or permanganate, and chlorine injection pumps chlorine into a contact tank ahead of a filter.</desc>
+<defs>
+<pattern id="ifto-ag" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#e7e5e4"/><circle cx="3" cy="3" r="1.6" fill="#a8a29e"/><circle cx="9" cy="8" r="1.6" fill="#a8a29e"/></pattern>
+<pattern id="ifto-cat" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#e7e5e4"/><circle cx="3" cy="3" r="2.2" fill="#0b2f4a"/><circle cx="9" cy="8" r="2.2" fill="#3a5a72"/></pattern>
+<marker id="ifto-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52697a"/></marker>
+</defs>
+<rect width="760" height="590" fill="#ffffff"/>
+<text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Every iron filter oxidizes, then traps</text>
+<text x="30" y="62" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">What differs between the types is where the oxidant comes from and how it is kept up.</text>
+
+<path class="ln" d="M170,84 L170,364" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path class="ln" d="M310,84 L310,364" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path class="ln" d="M450,84 L450,364" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path class="ln" d="M590,84 L590,364" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+<!-- column titles -->
+<text x="100" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Air injection</text>
+<text x="100" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">one tank (AIO)</text>
+<text x="240" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Birm</text>
+<text x="240" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">catalyst media</text>
+<text x="380" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">MnO₂ media</text>
+<text x="380" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Filox, Katalox Light</text>
+<text x="520" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Greensand</text>
+<text x="520" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">regenerated media</text>
+<text x="660" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Chlorine feed</text>
+<text x="660" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">pump and two tanks</text>
+
+<!-- air injection tank -->
+<rect x="62" y="140" width="76" height="200" rx="16" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<path d="M64,192 L64,156 Q64,142 78,142 L122,142 Q136,142 136,156 L136,192 Z" fill="#f8fafc"/>
+<path class="ln" d="M64,192 L136,192" fill="none" stroke="#3a5a72" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="100" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">air</text>
+<rect x="64" y="244" width="72" height="88" fill="url(#ifto-ag)"/>
+
+<!-- Birm tank -->
+<rect x="202" y="140" width="76" height="200" rx="16" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<text x="240" y="200" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">O₂</text>
+<rect x="204" y="244" width="72" height="88" fill="url(#ifto-cat)"/>
+
+<!-- MnO2 media tank -->
+<rect x="342" y="140" width="76" height="200" rx="16" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<text x="380" y="200" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">O₂</text>
+<rect x="344" y="244" width="72" height="88" fill="url(#ifto-cat)"/>
+
+<!-- greensand tank -->
+<rect x="482" y="140" width="76" height="200" rx="16" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<text x="520" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Cl₂ or</text>
+<text x="520" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">KMnO₄</text>
+<rect x="484" y="244" width="72" height="88" fill="url(#ifto-cat)"/>
+
+<!-- chlorine feed: contact tank then filter -->
+<rect x="598" y="160" width="50" height="180" rx="12" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<text x="623" y="190" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Cl₂</text>
+<circle cx="612" cy="240" r="3" fill="#b45309"/><circle cx="630" cy="258" r="3" fill="#b45309"/><circle cx="616" cy="282" r="3" fill="#b45309"/><circle cx="634" cy="300" r="3" fill="#b45309"/><circle cx="612" cy="318" r="3" fill="#b45309"/>
+<rect x="672" y="160" width="50" height="180" rx="12" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<rect x="674" y="244" width="46" height="88" fill="url(#ifto-ag)"/>
+<path class="ln" d="M649,210 L668,210" fill="none" stroke="#52697a" stroke-width="3" marker-end="url(#ifto-m)"/>
+<text x="623" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#52697a">contact</text>
+<text x="697" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#52697a">filter</text>
+
+<!-- band 1 -->
+<path class="ln" d="M30,372 L730,372" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="30" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">OXIDANT</text>
+<text x="100" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">air pocket in the</text>
+<text x="100" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">top of the tank</text>
+<text x="240" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">oxygen already</text>
+<text x="240" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">in the water</text>
+<text x="380" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">MnO₂ coating plus</text>
+<text x="380" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">oxygen in the water</text>
+<text x="520" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">MnO₂ coating,</text>
+<text x="520" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">used up as it works</text>
+<text x="660" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">chlorine pumped</text>
+<text x="660" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">into the line</text>
+
+<!-- band 2 -->
+<path class="ln" d="M30,440 L730,440" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="30" y="460" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">CHEMICAL TO BUY</text>
+<text x="100" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#15803d">none</text>
+<text x="240" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#15803d">none</text>
+<text x="380" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#15803d">none required;</text>
+<text x="380" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">a dose is optional</text>
+<text x="520" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">chlorine or</text>
+<text x="520" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">permanganate</text>
+<text x="660" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">chlorine solution</text>
+
+<!-- band 3 -->
+<path class="ln" d="M30,508 L730,508" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="30" y="528" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">KEPT WORKING BY</text>
+<text x="100" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">backwash, which</text>
+<text x="100" y="564" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">recharges the air</text>
+<text x="240" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">backwash only</text>
+<text x="380" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">backwash only</text>
+<text x="520" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">regenerating the</text>
+<text x="520" y="564" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">coating, backwash</text>
+<text x="660" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">contact time, then</text>
+<text x="660" y="564" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">filter backwash</text>
+</svg>

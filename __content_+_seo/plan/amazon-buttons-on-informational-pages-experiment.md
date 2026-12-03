@@ -14,6 +14,7 @@
 | `/blog/hard-water-scale-remover-by-surface/` | B00KVPNURO On The Go 8,000-grain standard | "When Scale Removal Becomes a Weekly Job" |
 | `/blog/water-refiner-vs-water-softener/` | B088DMT777 AFWFilters Fleck 5600SXT 48k + backwashing carbon; B0794RLQVC Oceanic 64k Fleck + upflow carbon | "When a Separate Carbon Tank Beats a Refiner", one heading line and two product paragraphs (added 2026-12-03, master plan item 009) |
 | `/blog/sand-and-sediment-in-well-water/` | B07XLP2T2Y iSpring WSP50ARB; B01M66T6P3 Premier Filter-Ag Plus on Fleck 5600SXT | "Filtering What a Sound Well Still Delivers", after the sand paragraph and after the silt paragraph (added 2026-12-03, master plan item 010) |
+| `/blog/types-of-iron-filters-explained/` | B004FVZHLC AFWFilters Air Injection Silver 10; B075QW4RJY WECO KL-1054 Katalox Light | Under "Air Injection: Oxygen From a Pocket of Air" and under "Manganese Dioxide Media: Filox and Katalox Light" (added 2026-12-03, master plan item 011) |
 
 ## The rules for this experiment
 

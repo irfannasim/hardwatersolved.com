@@ -3439,6 +3439,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Cause-by-timing table and SVG decision chain (Wisconsin DNR, Minnesota Dept. of Health, Penn State) that send each sand source to a well-side fix and keep the filter for light sediment from a sound well; SVG cross-section of six entry points
 - **Links:** up H5; across sediment-prefilter-before-a-softener, hard-water-sediment-in-water-heater, black-specks-in-water-after-softener, dissolved-vs-oxidized-iron-in-well-water, well-pump-flow-and-backwashing, why-well-water-chemistry-changes, well-water-treatment-train-order; guide best-sediment-filters-for-well-water; in from sediment-prefilter-before-a-softener, why-well-water-chemistry-changes, H5
 
+### 383. Iron Filter Types Explained: Air Injection, Birm, Katalox, Greensand and Chlorine ✅ Published — 2026-12-03 — /blog/types-of-iron-filters-explained/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H5
+- **Funnel role:** Middle of funnel, after the iron test and before the iron filter guides
+- **Search intent:** How air injection, Birm, Katalox, greensand and chlorine iron filters differ
+- **Focus keyword:** `types of iron filters`
+- **Meta title:** `Types of Iron Filters Explained: 5 Designs Compared`
+- **Slug:** `/blog/types-of-iron-filters-explained/`
+- **Meta description:** `Types of iron filters explained: air injection, Birm, Katalox, greensand and chlorine feed. How each oxidizes iron, the water it needs and its upkeep.`
+- **Source:** master article plan item 011
+- **Unique angle:** Iron filter types sorted by where the oxidant comes from, with a side-by-side table from makers' data sheets converting per-square-foot backwash rates to a 10-inch tank
+- **Links:** up H5; across dissolved-vs-oxidized-iron-in-well-water, can-a-water-softener-remove-iron, can-a-water-softener-remove-manganese, water-softener-vs-iron-filter, well-pump-flow-and-backwashing, iron-filter-before-water-softener, iron-bacteria-in-well-water, low-ph-well-water-treatment, test-iron-and-manganese-before-sizing; guides best-iron-filters-for-well-water, best-air-injection-iron-filters; in from water-softener-vs-iron-filter, can-a-water-softener-remove-iron, iron-filter-before-water-softener, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)
