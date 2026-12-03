@@ -3504,6 +3504,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Full rebed procedure from Fleck, Clack, Morton, Kenmore and DuroSoft instructions, with a distributor-tube cut-height diagram, a before/after tank-loading diagram and a table of what each rebed mistake looks like afterwards
 - **Links:** up H4; across water-softener-resin-life-and-replacement, water-softener-resin-fouling, water-softener-bypass-valve-testing, disposing-of-old-softener-resin-and-components, inside-a-water-softener-mineral-tank, water-softener-startup-procedure, how-to-set-hardness-on-a-water-softener, how-to-check-if-water-softener-is-working, resin-beads-in-household-plumbing, water-softener-leaking-at-control-head; guides best-replacement-water-softener-resin, water-softener-resin-replacement-cost; in from water-softener-resin-life-and-replacement, water-softener-resin-fouling, H4
 
+### 388. Kinetico Water Softener Troubleshooting: Faults on a Softener With No Plug ✅ Published — 2026-12-03 — /blog/kinetico-water-softener-troubleshooting/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H4
+- **Funnel role:** Brand troubleshooting for owners of a dealer-only non-electric softener; links up to the Kinetico review
+- **Search intent:** A Kinetico that gives hard water, will not regenerate, uses no salt or loses pressure: owner checks and when to call the dealer
+- **Focus keyword:** `kinetico water softener troubleshooting`
+- **Meta title:** `Kinetico Water Softener Troubleshooting: Owner Checks`
+- **Slug:** `/blog/kinetico-water-softener-troubleshooting/`
+- **Meta description:** `Kinetico water softener troubleshooting from Kinetico's own manuals: the screwdriver regeneration test, salt bridges, hard water and when to call the dealer.`
+- **Source:** master article plan item 016
+- **Unique angle:** Built only from Kinetico's owner's manuals, 2030s data sheet and warranty: the screwdriver manual-regeneration test as a decision chart and a six-cause hard-water table marking each fix as owner's or dealer's
+- **Links:** up H4 and kinetico-water-softener-review (guide); across electric-vs-non-electric-water-softeners, water-softener-will-not-regenerate, how-to-manually-regenerate-a-water-softener, water-softener-salt-bridge, water-softener-pressure-drop, how-to-winterize-a-water-softener, boil-water-notice-and-your-water-softener; in from electric-vs-non-electric-water-softeners, water-softener-will-not-regenerate, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="kmr-title kmr-desc">
+<title id="kmr-title">Kinetico water softener troubleshooting: the manual regeneration check</title>
+<desc id="kmr-desc">Decision chart for Kinetico water softener troubleshooting based on Kinetico's owner's manuals: put the bypass in service, advance the indicator dot to BRINE with a screwdriver, listen for water, then regenerate the second tank or call the dealer.</desc>
+<defs>
+<marker id="kmr-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3a5a72"/></marker>
+</defs>
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">The screwdriver check on a Kinetico softener</text>
+<rect class="box" x="190" y="66" width="380" height="62" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<text x="380" y="92" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">1. Bypass set to IN SERVICE</text>
+<text x="380" y="114" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Premier: GREEN position. Signature: blue indicator showing</text>
+<path class="ln" d="M380 128 L380 156" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<rect class="box" x="190" y="162" width="380" height="62" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<text x="380" y="188" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2. #2 Phillips: push down, turn clockwise</text>
+<text x="380" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">At least five clicks, until the indicator dot reaches BRINE</text>
+<path class="ln" d="M380 224 L380 252" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<rect class="box" x="230" y="258" width="300" height="50" rx="25" fill="#f8fafc" stroke="#0b2f4a" stroke-width="2"/>
+<text x="380" y="289" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">3. Can you hear water running?</text>
+<path class="ln" d="M230 283 L165 283 L165 344" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<text x="196" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">No</text>
+<path class="ln" d="M530 283 L595 283 L595 344" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<text x="564" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#15803d">Yes</text>
+<rect class="box" x="30" y="350" width="270" height="72" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="165" y="378" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Dot not far enough</text>
+<text x="165" y="401" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Keep turning the screw clockwise</text>
+<path class="ln" d="M165 422 L165 450" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<rect class="box" x="30" y="456" width="270" height="72" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="165" y="484" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Still silent</text>
+<text x="165" y="507" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Put it in bypass, call the dealer</text>
+<rect class="box" x="460" y="350" width="270" height="72" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="595" y="378" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">4. Wait for the flow to stop</text>
+<text x="595" y="401" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Premier 11 to 90 min, Signature 19 to 30</text>
+<path class="ln" d="M595 422 L595 450" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<rect class="box" x="460" y="456" width="270" height="72" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="595" y="484" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">5. Repeat the screwdriver step</text>
+<text x="595" y="507" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">So the second resin tank regenerates</text>
+<path class="ln" d="M595 528 L595 556" stroke="#3a5a72" stroke-width="5" fill="none" marker-end="url(#kmr-ar)"/>
+<rect class="box" x="300" y="562" width="430" height="62" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<text x="515" y="588" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">6. Never advances on its own afterwards?</text>
+<text x="515" y="610" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Kinetico's manual sends you to the dealer at this point</text>
+</svg>

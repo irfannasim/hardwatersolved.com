@@ -167,6 +167,7 @@ This article is the starting point for softener mechanical faults on this site. 
 | Valve starts but never finishes | [Water softener stuck in regeneration](/blog/water-softener-stuck-in-regeneration/) |
 | Water running to the drain around the clock | [Water softener constantly draining](/blog/water-softener-constantly-draining/) |
 | Error code or dead display | [Error code or blank display](/blog/water-softener-error-code-or-blank-display/) |
+| Kinetico or other water-powered softener (no display at all) | [Kinetico water softener troubleshooting](/blog/kinetico-water-softener-troubleshooting/) |
 | Breaker or GFCI keeps tripping | [Water softener tripping a breaker or GFCI](/blog/water-softener-tripping-breaker-or-gfci/) |
 | Grinding, humming or hissing | [Water softener making noise](/blog/water-softener-making-noise/) |
 | Water weeping from the valve body | [Leaking at the control head](/blog/water-softener-leaking-at-control-head/) |

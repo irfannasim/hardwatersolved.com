@@ -114,7 +114,7 @@ The outage argument is the one that most needs checking against your own water s
 
 **Parts.** The common electric valves, Fleck and Clack among them, are fitted by many softener brands and sold by many suppliers. Seals, pistons, motors, circuit boards and transformers are easy to find and priced competitively. Water-powered valves use proprietary internals, so parts and service usually come through that brand's network. That can mean better-trained technicians. It also means less competition on price.
 
-**What wears out.** Electric valves fail in electrical ways: transformers, circuit boards, motors, position sensors. They are cheap to swap when parts are generic. Water-powered valves have no electronics to fail, but their turbines, gear trains and hydraulic seals wear, and sediment reaching the valve is a common enemy. Neither type is maintenance-free. Typical prices for the common fixes are compared in [common water softener repair costs](/blog/water-softener-repair-costs/).
+**What wears out.** Electric valves fail in electrical ways: transformers, circuit boards, motors, position sensors. They are cheap to swap when parts are generic. Water-powered valves have no electronics to fail, but their turbines, gear trains and hydraulic seals wear, and sediment reaching the valve is a common enemy. What an owner can check on one, from the maker's own manuals, is set out in [Kinetico water softener troubleshooting](/blog/kinetico-water-softener-troubleshooting/). Neither type is maintenance-free. Typical prices for the common fixes are compared in [common water softener repair costs](/blog/water-softener-repair-costs/).
 
 ## Side by Side
 
