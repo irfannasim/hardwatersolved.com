@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 11 of 29 done (18 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 12 of 29 done (17 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -77,7 +77,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: how each oxidizing technology works, what water it suits, and its upkeep. The commercial guides rank products and do not explain the technologies.
   - Links to: dissolved-vs-oxidized-iron-in-well-water, can-a-water-softener-remove-iron, water-softener-vs-iron-filter, well-pump-flow-and-backwashing; guides: best-iron-filters-for-well-water, best-air-injection-iron-filters. From: water-softener-vs-iron-filter, can-a-water-softener-remove-iron, iron-filter-before-water-softener.
   - Sources: Penn State Extension iron and manganese; media makers' data sheets (Clack/Watts Birm, Katalox Light, Greensand Plus).
-- [ ] 012 | how-well-water-chlorination-systems-work | How a Well Water Chlorination System Works: Pump, Contact Tank and Carbon | Well water | EVID: "well water chemical injection system" 36/26.5; "best chlorine injection system for well water" 30/38.6; "deep well injection system" 15/63.8; guide page 394 impr / pos 29–39 | B00VTTFPRO (Stenner 45MHP10), B0C4QY29PT (IPW/Watts 120-gallon retention tank); also B073WKQMSC, B00D0I7WN2 | ASIN-OK
+- [x] 012 | how-well-water-chlorination-systems-work | How a Well Water Chlorination System Works: Pump, Contact Tank and Carbon | Well water | EVID: "well water chemical injection system" 36/26.5; "best chlorine injection system for well water" 30/38.6; "deep well injection system" 15/63.8; guide page 394 impr / pos 29–39 | B00VTTFPRO (Stenner 45MHP10), B0C4QY29PT (IPW/Watts 120-gallon retention tank); also B073WKQMSC, B00D0I7WN2 | ASIN-OK | done 4f4f515 2026-12-03
   - Intent: contact time, pump versus pellet feeders, the retention tank, and dechlorinating with carbon afterwards. Not disinfection advice for a contaminated well; that is on hold (041).
   - Links to: well-water-treatment-train-order, shock-chlorination-and-water-softener, how-chlorine-damages-softener-resin; guide: best-chlorine-injection-systems-for-well-water. From: well-water-treatment-train-order, florida-well-water-treatment.
   - Sources: Stenner pump manual; Penn State "Shock chlorination"/"Hydrogen sulfide" (chlorination contact times); EPA.
