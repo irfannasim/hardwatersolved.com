@@ -3465,6 +3465,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Feed pump vs aspirator vs pellet chlorinator, why a T-connected tank adds no contact time when a flow-through tank or pipe coil does, and where to test free vs total chlorine (Nebraska, Penn State, NDSU, Stenner sheet)
 - **Links:** up H5; across iron-bacteria-in-well-water, well-water-treatment-train-order, well-pump-flow-and-backwashing, carbon-filter-before-water-softener, how-chlorine-damages-softener-resin, shock-chlorination-and-water-softener; guide best-chlorine-injection-systems-for-well-water; in from well-water-treatment-train-order, florida-well-water-treatment, H5
 
+### 385. Acid Neutralizer Maintenance: Calcite Top-Ups, Backwash and Rising Hardness ✅ Published — 2026-12-03 — /blog/acid-neutralizer-maintenance/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H5
+- **Funnel role:** Post-purchase upkeep supporting the acid neutralizer guide
+- **Search intent:** How to look after an installed neutralizer: top-ups, backwash, outlet pH, added hardness
+- **Focus keyword:** `acid neutralizer maintenance`
+- **Meta title:** `Acid Neutralizer Maintenance: Calcite, Backwash and pH`
+- **Slug:** `/blog/acid-neutralizer-maintenance/`
+- **Meta description:** `Acid neutralizer maintenance: test outlet pH, top up calcite before the bed runs low, backwash at the right flow and reset the softener for added hardness.`
+- **Source:** master article plan item 013
+- **Unique angle:** Calcite-use table worked from the site's own example well and the neutralization reaction (lb a year and bed drop by pH), Clack backwash rates converted to tank diameters, a tank-level diagram and an outlet-pH decision chart
+- **Links:** up H5; across low-ph-well-water-treatment, how-to-test-well-water-ph, water-softener-vs-acid-neutralizer, well-pump-flow-and-backwashing, sediment-prefilter-before-a-softener, how-to-set-hardness-on-a-water-softener, interpreting-ph-and-hardness-together, why-well-water-chemistry-changes; guide best-acid-neutralizers-for-well-water; in from low-ph-well-water-treatment, how-to-test-well-water-ph, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

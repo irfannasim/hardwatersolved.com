@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="anc-title anc-desc">
+<title id="anc-title">Acid neutralizer maintenance decision chart from the outlet pH reading</title>
+<desc id="anc-desc">Decision chart for acid neutralizer maintenance: an outlet pH below 7 leads to a bed level check and then a calcite top-up or a backwash and flow check, 7 to 8 means the tank is working and the softener should be set from a hardness test, above 8 points to too much Corosex or low flow, and pressure loss calls for a flush or backwash.</desc>
+<defs>
+<marker id="anc-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3a5a72"/></marker>
+</defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">Acid neutralizer check: what the outlet pH tells you</text>
+<rect class="box" x="170" y="56" width="420" height="58" rx="8" fill="#f8fafc" stroke="#0b2f4a" stroke-width="2"/>
+<text x="380" y="80" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Test pH at the sample tap after the tank</text>
+<text x="380" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">with water running hard, on a calibrated meter</text>
+<path class="ln" d="M260 114 L140 162" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<path class="ln" d="M380 114 V162" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<path class="ln" d="M500 114 L620 162" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<rect class="box" x="30" y="168" width="220" height="40" rx="20" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="140" y="194" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Below 7.0</text>
+<rect class="box" x="270" y="168" width="220" height="40" rx="20" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<text x="380" y="194" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">7.0 to 8.0</text>
+<rect class="box" x="510" y="168" width="220" height="40" rx="20" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="620" y="194" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Above 8.0</text>
+<path class="ln" d="M140 208 V238" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<path class="ln" d="M380 208 V238" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<path class="ln" d="M620 208 V238" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<rect class="box" x="30" y="244" width="220" height="58" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="140" y="268" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Is the bed below the</text>
+<text x="140" y="287" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">line you marked?</text>
+<rect class="box" x="270" y="244" width="220" height="96" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="380" y="268" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#15803d">Working</text>
+<text x="380" y="290" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Test hardness between</text>
+<text x="380" y="309" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">the stages and set the</text>
+<text x="380" y="328" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">softener to that reading</text>
+<rect class="box" x="510" y="244" width="220" height="116" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="620" y="268" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">Overcorrecting</text>
+<text x="620" y="290" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Too much Corosex, or</text>
+<text x="620" y="309" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">water standing at low flow.</text>
+<text x="620" y="328" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Lower the Corosex share,</text>
+<text x="620" y="347" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">never over half the bed</text>
+<path class="ln" d="M140 302 V330" fill="none" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M140 330 H85 V366" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<path class="ln" d="M140 330 H195 V366" fill="none" stroke="#3a5a72" stroke-width="3" marker-end="url(#anc-arr)"/>
+<text x="74" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#52697a">Yes</text>
+<text x="206" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+<rect class="box" x="30" y="372" width="108" height="118" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="84" y="396" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0e7490">Top up</text>
+<text x="84" y="418" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">same media,</text>
+<text x="84" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">to your mark,</text>
+<text x="84" y="454" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">then flush</text>
+<rect class="box" x="146" y="372" width="104" height="118" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="198" y="396" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0e7490">Loosen it</text>
+<text x="198" y="418" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">backwash or</text>
+<text x="198" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">flush; check</text>
+<text x="198" y="454" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">peak flow vs</text>
+<text x="198" y="472" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">the rating</text>
+<rect class="box" x="30" y="516" width="700" height="58" rx="8" fill="#f8fafc" stroke="#78716c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="380" y="540" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Separate symptom: pressure loss or cloudy water through the tank</text>
+<text x="380" y="560" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Packed or dirty bed. Backwash, or run a 10 to 15 minute high-flow flush on an upflow tank</text>
+</svg>

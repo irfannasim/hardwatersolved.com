@@ -16,6 +16,7 @@
 | `/blog/sand-and-sediment-in-well-water/` | B07XLP2T2Y iSpring WSP50ARB; B01M66T6P3 Premier Filter-Ag Plus on Fleck 5600SXT | "Filtering What a Sound Well Still Delivers", after the sand paragraph and after the silt paragraph (added 2026-12-03, master plan item 010) |
 | `/blog/types-of-iron-filters-explained/` | B004FVZHLC AFWFilters Air Injection Silver 10; B075QW4RJY WECO KL-1054 Katalox Light | Under "Air Injection: Oxygen From a Pocket of Air" and under "Manganese Dioxide Media: Filox and Katalox Light" (added 2026-12-03, master plan item 011) |
 | `/blog/how-well-water-chlorination-systems-work/` | B00VTTFPRO Stenner 45MHP10; B0C4QY29PT IPW / Watts 120-gallon retention tank | Under "Why the pump is wired to the pressure switch" and "What a retention tank actually is" (added 2026-12-03, master plan item 012) |
+| `/blog/acid-neutralizer-maintenance/` | B0CJ2SXGXQ Oceanic 1.5 cu ft upflow calcite neutralizer; B0FR69254M LiquaGen 7 gpm backwashing calcite neutralizer (both unranked on the guide, and the blocks say so) | "Backwash Settings for a Backwashing Neutralizer" and "What Maintenance Cannot Fix" (added 2026-12-03, master plan item 013) |
 
 ## The rules for this experiment
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-labelledby="anl-title anl-desc">
+<title id="anl-title">Acid neutralizer calcite level: top-up gap and freeboard limits</title>
+<desc id="anl-desc">Cross-section of a calcite acid neutralizer tank showing the gravel support bed, the calcite bed shrinking below the level marked at installation, the top-up gap to refill, and the maximum fill limits for upflow and backwashing tanks.</desc>
+<defs>
+<pattern id="anl-grav" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#e7e5e4"/><circle cx="4" cy="4" r="3" fill="#a8a29e"/><circle cx="12" cy="9" r="3" fill="#a8a29e"/></pattern>
+<pattern id="anl-calc" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f5f5f4"/><circle cx="3" cy="3" r="1.4" fill="#a8a29e"/><circle cx="8" cy="7" r="1.4" fill="#a8a29e"/></pattern>
+<pattern id="anl-gap" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#ffffff"/><rect width="3" height="10" fill="#0e7490" opacity="0.35"/></pattern>
+<clipPath id="anl-clip"><rect x="152" y="94" width="146" height="416" rx="28"/></clipPath>
+</defs>
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">Calcite level: what to top up, and where to stop</text>
+<rect x="190" y="58" width="70" height="34" rx="4" fill="#cbd5e1" stroke="#3a5a72" stroke-width="2"/>
+<rect x="150" y="92" width="150" height="420" rx="30" fill="#dbeafe" stroke="#3a5a72" stroke-width="4"/>
+<rect x="152" y="470" width="146" height="40" fill="url(#anl-grav)" clip-path="url(#anl-clip)"/>
+<rect x="154" y="330" width="142" height="140" fill="url(#anl-calc)"/>
+<rect x="154" y="280" width="142" height="50" fill="url(#anl-gap)"/>
+<rect x="221" y="92" width="8" height="400" fill="#52697a"/>
+<path class="ln" d="M150 198 H300" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
+<path class="ln" d="M150 280 H300" fill="none" stroke="#0b2f4a" stroke-width="2.5" stroke-dasharray="8 5"/>
+<path class="ln" d="M150 330 H300" fill="none" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M330 104 H232" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="340" y="109" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Riser tube: tape over its top while adding media</text>
+<path class="ln" d="M330 150 H302" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="340" y="146" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Freeboard: empty space the bed expands into</text>
+<text x="340" y="164" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">At least 50% of bed depth (Clack calcite sheet)</text>
+<path class="ln" d="M330 198 H302" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+<text x="340" y="203" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626">Upflow tank: never above 3/4 of tank height</text>
+<text x="340" y="221" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">HomePlus upflow neutralizer manual</text>
+<path class="ln" d="M330 280 H302" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="340" y="285" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Level at installation: mark the tank here</text>
+<path class="ln" d="M330 312 H302" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="340" y="317" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0e7490">Top-up: refill this gap with the same media</text>
+<path class="ln" d="M330 400 H302" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="340" y="396" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Calcite bed now: shorter as it dissolves</text>
+<text x="340" y="414" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">The drop since the last check is your use rate</text>
+<path class="ln" d="M330 488 H302" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="340" y="493" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Gravel support bed over the bottom distributor</text>
+<rect class="box" x="30" y="524" width="16" height="16" fill="url(#anl-gap)" stroke="#0e7490" stroke-width="1"/>
+<text x="54" y="537" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Top-up gap</text>
+<rect class="box" x="150" y="524" width="16" height="16" fill="url(#anl-calc)" stroke="#3a5a72" stroke-width="1"/>
+<text x="174" y="537" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Calcite</text>
+<rect class="box" x="250" y="524" width="16" height="16" fill="#dbeafe" stroke="#3a5a72" stroke-width="1"/>
+<text x="274" y="537" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Water (freeboard)</text>
+</svg>

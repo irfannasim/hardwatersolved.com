@@ -48,7 +48,7 @@ Hardness stays put in a glass, so a hardness kit forgives a slow tester. pH does
 
 [Hach](https://sea.hach.com/parameters/ph), a maker of water test equipment, calls the electrode method "the most accurate method for pH measurement" and says the visual indicator method "does not produce exact measurements."
 
-The practical answer for a well owner is a meter **and** a lab. The lab gives the full set of numbers once. The meter gives a fresh pH at the tap to compare with it, and later checks the water leaving a neutralizer as the media wears down. The kit-versus-lab trade-off for every other parameter is in [home water test vs lab test](/blog/home-water-test-vs-lab-test/).
+The practical answer for a well owner is a meter **and** a lab. The lab gives the full set of numbers once. The meter gives a fresh pH at the tap to compare with it, and later checks the water leaving a neutralizer as the media wears down, which is the first check in [acid neutralizer maintenance](/blog/acid-neutralizer-maintenance/). The kit-versus-lab trade-off for every other parameter is in [home water test vs lab test](/blog/home-water-test-vs-lab-test/).
 
 **Choosing a meter.** Check the spec sheet for a stated accuracy of ±0.1 pH or better, automatic temperature compensation with a temperature display, and at least two-point calibration. USGS recommends two-point calibration and warns against point-to-point or nonlinear types. A replaceable electrode also helps: USGS puts a field electrode's useful life at roughly 12 to 18 months.
 

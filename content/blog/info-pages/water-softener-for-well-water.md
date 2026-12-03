@@ -163,6 +163,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 - [When to replace a sediment prefilter](/blog/sediment-prefilter-before-a-softener/)
 - [Sand and sediment in well water: causes and fixes](/blog/sand-and-sediment-in-well-water/)
 - [How a well water chlorination system works](/blog/how-well-water-chlorination-systems-work/)
+- [Acid neutralizer maintenance: calcite top-ups and backwash](/blog/acid-neutralizer-maintenance/)
 
 **Other problems softeners don't fix**
 - [Sulfur smell after a water softener](/blog/sulfur-smell-after-water-softener/)
