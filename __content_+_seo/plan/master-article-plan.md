@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 16 of 29 done (13 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 17 of 29 done (12 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -97,7 +97,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: a water-powered valve that will not regenerate, will not draw brine, or delivers hard water. The faults differ completely from electric valves. The review covers cost, not faults.
   - Links to: electric-vs-non-electric-water-softeners, water-softener-not-using-salt, water-softener-will-not-regenerate; guide: kinetico-water-softener-review. From: electric-vs-non-electric-water-softeners, water-softener-will-not-regenerate.
   - Sources: Kinetico owner's manuals and data sheets (the 2030s sheet is already cited on the site).
-- [ ] 017 | ecowater-water-softener-troubleshooting | EcoWater Softener Troubleshooting: Alerts, HydroLink and Hard Water | Troubleshooting (brand) | CLUSTER: "ecowater water softener" 121/21.9; "ecowater" 79/21.6 | none (dealer brand) | NOEVID for faults
+- [x] 017 | ecowater-water-softener-troubleshooting | EcoWater Softener Troubleshooting: Alerts, HydroLink and Hard Water | Troubleshooting (brand) | CLUSTER: "ecowater water softener" 121/21.9; "ecowater" 79/21.6 | none (dealer brand) | NOEVID for faults | done 1a38504 2026-12-03
   - Intent: EcoWater alerts and messages, HydroLink app alarms, and what an owner can check before calling the dealer. Not in the cross-manufacturer error table.
   - Links to: water-softener-error-code-or-blank-display, water-softener-keeps-losing-settings, water-still-hard-after-installing-softener; guide: ecowater-water-softener-review. From: water-softener-error-code-or-blank-display.
   - Sources: EcoWater owner's manuals and spec sheets (EEC1502 manual already cited).
