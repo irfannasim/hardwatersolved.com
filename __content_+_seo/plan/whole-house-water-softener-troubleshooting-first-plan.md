@@ -3491,6 +3491,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Timing of the return points to the cause; seven checks ordered free to costly, with valve settings (dF1b/AIO vs Fltr, day override, error 2) and air-draw signs from the Oceanic Fleck manuals; SVG check-order chain and air-pocket cycle fault map
 - **Links:** up H5; across sulfur-smell-after-water-softener, iron-bacteria-in-well-water, iron-filter-before-water-softener, well-pump-flow-and-backwashing, why-well-water-chemistry-changes, dissolved-vs-oxidized-iron-in-well-water, florida-well-water-treatment, low-ph-well-water-treatment, types-of-iron-filters-explained, shock-chlorination-and-water-softener; guides best-air-injection-iron-filters, best-chlorine-injection-systems-for-well-water; in from iron-filter-before-water-softener, florida-well-water-treatment, H5
 
+### 387. How to Rebed a Water Softener: Replacing the Resin Step by Step ✅ Published — 2026-12-03 — /blog/how-to-rebed-a-water-softener/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H4
+- **Funnel role:** DIY repair procedure after the resin-life and cost decision; feeds the resin guide
+- **Search intent:** The reader has decided to replace the resin and wants the steps
+- **Focus keyword:** `how to rebed a water softener`
+- **Meta title:** `How to Rebed a Water Softener: Replacing the Resin in 8 Steps`
+- **Slug:** `/blog/how-to-rebed-a-water-softener/`
+- **Meta description:** `How to rebed a water softener: bypass it, lift the valve, empty the old resin, check the distributor tube, refill through a funnel and restart it slowly.`
+- **Source:** master article plan item 015
+- **Unique angle:** Full rebed procedure from Fleck, Clack, Morton, Kenmore and DuroSoft instructions, with a distributor-tube cut-height diagram, a before/after tank-loading diagram and a table of what each rebed mistake looks like afterwards
+- **Links:** up H4; across water-softener-resin-life-and-replacement, water-softener-resin-fouling, water-softener-bypass-valve-testing, disposing-of-old-softener-resin-and-components, inside-a-water-softener-mineral-tank, water-softener-startup-procedure, how-to-set-hardness-on-a-water-softener, how-to-check-if-water-softener-is-working, resin-beads-in-household-plumbing, water-softener-leaking-at-control-head; guides best-replacement-water-softener-resin, water-softener-resin-replacement-cost; in from water-softener-resin-life-and-replacement, water-softener-resin-fouling, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

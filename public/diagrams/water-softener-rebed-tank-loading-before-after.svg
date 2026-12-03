@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" width="760" height="620" role="img" aria-labelledby="rbl-title rbl-desc">
+<title id="rbl-title">Loading a water softener tank during a rebed, before and after pouring the resin</title>
+<desc id="rbl-desc">Two cutaways of a softener mineral tank during a rebed. Before pouring: funnel on the neck, distributor tube taped shut and seated on the floor, water about a quarter full, gravel only if the tank had it. After pouring: tape removed, resin up to the original level, freeboard left empty above it.</desc>
+<defs>
+<pattern id="rbl-resin" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f6ead2"/><circle cx="3" cy="3" r="2.4" fill="#e2b865"/><circle cx="8" cy="8" r="2.4" fill="#e2b865"/></pattern>
+<pattern id="rbl-gravel" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#e7e5e4"/><ellipse cx="4" cy="4" rx="3.5" ry="2.5" fill="#a8a29e"/><ellipse cx="12" cy="9" rx="3.5" ry="2.5" fill="#a8a29e"/></pattern>
+<clipPath id="rbl-clipA"><rect x="62" y="152" width="146" height="406" rx="34"/></clipPath>
+<clipPath id="rbl-clipB"><rect x="402" y="152" width="146" height="406" rx="34"/></clipPath>
+</defs>
+<rect width="760" height="620" fill="#ffffff"/>
+<text x="380" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Loading the tank during a softener rebed</text>
+<text x="135" y="58" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">1. Before you pour</text>
+<text x="475" y="58" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2. After you pour</text>
+
+<!-- Panel A -->
+<g clip-path="url(#rbl-clipA)">
+<rect x="60" y="458" width="150" height="102" fill="#dbeafe"/>
+<rect x="60" y="522" width="150" height="40" fill="url(#rbl-gravel)" opacity="0.85"/>
+</g>
+<rect x="60" y="150" width="150" height="410" rx="36" fill="none" stroke="#3a5a72" stroke-width="4"/>
+<rect x="105" y="124" width="60" height="28" fill="#ffffff" stroke="#3a5a72" stroke-width="4"/>
+<polygon points="75,74 195,74 152,110 152,130 118,130 118,110" fill="#f1f5f9" stroke="#3a5a72" stroke-width="3"/>
+<rect x="129" y="114" width="12" height="414" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<rect x="125" y="106" width="20" height="10" fill="#0b2f4a"/>
+<rect x="118" y="528" width="34" height="20" rx="4" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<path d="M124 532 v12 M130 532 v12 M136 532 v12 M142 532 v12 M148 532 v12" stroke="#0b2f4a" stroke-width="1.5"/>
+<path class="ln" d="M226 84 L186 84" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="234" y="89" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Funnel on the neck</text>
+<path class="ln" d="M226 120 L148 112" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="234" y="118" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Tube top taped shut</text>
+<text x="234" y="136" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">keeps resin out of it</text>
+<path class="ln" d="M226 300 L144 300" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="234" y="296" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Tube centred, basket</text>
+<text x="234" y="314" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">on the tank floor</text>
+<path class="ln" d="M226 476 L190 476" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="234" y="472" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Water first, about</text>
+<text x="234" y="490" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">a quarter full</text>
+<path class="ln" d="M226 540 L196 540" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="234" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Gravel, only if the</text>
+<text x="234" y="554" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">tank had it</text>
+
+<!-- Panel B -->
+<g clip-path="url(#rbl-clipB)">
+<rect x="400" y="300" width="150" height="262" fill="url(#rbl-resin)"/>
+<rect x="400" y="522" width="150" height="40" fill="url(#rbl-gravel)" opacity="0.85"/>
+</g>
+<rect x="400" y="150" width="150" height="410" rx="36" fill="none" stroke="#3a5a72" stroke-width="4"/>
+<rect x="445" y="124" width="60" height="28" fill="#ffffff" stroke="#3a5a72" stroke-width="4"/>
+<rect x="469" y="114" width="12" height="414" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<rect x="458" y="528" width="34" height="20" rx="4" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<path d="M464 532 v12 M470 532 v12 M476 532 v12 M482 532 v12 M488 532 v12" stroke="#0b2f4a" stroke-width="1.5"/>
+<path class="ln" d="M402 300 L548 300" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="6 4"/>
+<path class="ln" d="M566 118 L486 118" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="574" y="123" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Tape removed</text>
+<path class="ln" d="M560 160 L568 160 L568 292 L560 292" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="580" y="222" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Freeboard:</text>
+<text x="580" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">leave it empty</text>
+<path class="ln" d="M566 320 L548 306" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="574" y="326" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0e7490">Stop at the original</text>
+<text x="574" y="344" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0e7490">resin level</text>
+<path class="ln" d="M566 420 L530 420" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="574" y="425" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">New resin bed</text>
+<path class="ln" d="M566 540 L536 540" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="574" y="545" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Gravel, if fitted</text>
+
+<!-- Legend -->
+<rect x="150" y="584" width="18" height="18" fill="url(#rbl-resin)" stroke="#3a5a72" stroke-width="1"/>
+<text x="176" y="598" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Resin</text>
+<rect x="250" y="584" width="18" height="18" fill="#dbeafe" stroke="#3a5a72" stroke-width="1"/>
+<text x="276" y="598" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Water cushion</text>
+<rect x="400" y="584" width="18" height="18" fill="url(#rbl-gravel)" stroke="#3a5a72" stroke-width="1"/>
+<text x="426" y="598" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Gravel underbed (optional)</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="rbf-title rbf-desc">
+<title id="rbf-title">How to rebed a water softener</title>
+<desc id="rbf-desc">Illustration of a water softener mineral tank being rebedded: the control valve lifted off, a funnel on the tank neck around the distributor tube, and new resin filling the tank.</desc>
+<defs>
+<pattern id="rbf-resin" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#f6ead2"/><circle cx="4" cy="4" r="3.4" fill="#e2b865"/><circle cx="11" cy="11" r="3.4" fill="#e2b865"/></pattern>
+<clipPath id="rbf-clip"><rect x="472" y="262" width="176" height="326" rx="40"/></clipPath>
+</defs>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="72" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" text-anchor="middle" fill="#0b2f4a">How to rebed a water softener</text>
+<text x="600" y="114" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">Valve off, old resin out, tube checked, new resin in</text>
+<g clip-path="url(#rbf-clip)"><rect x="470" y="400" width="180" height="200" fill="url(#rbf-resin)"/></g>
+<rect x="470" y="260" width="180" height="330" rx="42" fill="none" stroke="#3a5a72" stroke-width="5"/>
+<rect x="530" y="232" width="60" height="30" fill="#ffffff" stroke="#3a5a72" stroke-width="5"/>
+<polygon points="490,160 630,160 576,206 576,236 544,236 544,206" fill="#f1f5f9" stroke="#3a5a72" stroke-width="4"/>
+<circle cx="520" cy="176" r="6" fill="#e2b865"/><circle cx="540" cy="186" r="6" fill="#e2b865"/><circle cx="582" cy="184" r="6" fill="#e2b865"/><circle cx="602" cy="174" r="6" fill="#e2b865"/><circle cx="532" cy="172" r="6" fill="#e2b865"/><circle cx="592" cy="194" r="6" fill="#e2b865"/>
+<rect x="553" y="166" width="14" height="404" fill="#ffffff" stroke="#0b2f4a" stroke-width="2.5"/>
+<rect x="540" y="566" width="40" height="18" rx="4" fill="#ffffff" stroke="#0b2f4a" stroke-width="2.5"/>
+<rect class="box" x="730" y="250" width="160" height="96" rx="14" fill="#f8fafc" stroke="#0b2f4a" stroke-width="4"/>
+<rect x="796" y="346" width="28" height="30" fill="#f8fafc" stroke="#0b2f4a" stroke-width="4"/>
+<text x="810" y="310" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Valve</text>
+<text x="810" y="418" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Lifted off</text>
+<text x="440" y="318" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="end" fill="#0b2f4a">Distributor tube</text>
+<path class="ln" d="M448 310 L551 310" fill="none" stroke="#52697a" stroke-width="2"/>
+<text x="440" y="508" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="end" fill="#0b2f4a">New resin</text>
+<path class="ln" d="M448 500 L500 500" fill="none" stroke="#52697a" stroke-width="2"/>
+<text x="440" y="190" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="end" fill="#0b2f4a">Funnel</text>
+<path class="ln" d="M448 182 L500 168" fill="none" stroke="#52697a" stroke-width="2"/>
+</svg>

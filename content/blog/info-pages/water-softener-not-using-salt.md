@@ -173,6 +173,7 @@ This article is the starting point for softener mechanical faults on this site. 
 | Pressure dropped after installation | [Low water pressure after a water softener](/blog/low-water-pressure-after-water-softener/) |
 | Pipes banging when taps close | [Water hammer after a water softener](/blog/water-hammer-after-water-softener/) |
 | Sputtering taps after a service | [Air in faucets after softener service](/blog/air-in-faucets-after-softener-service/) |
+| Worn-out resin that needs replacing | [How to rebed a water softener](/blog/how-to-rebed-a-water-softener/) |
 
 ## What This Diagnosis Cannot Tell You
 

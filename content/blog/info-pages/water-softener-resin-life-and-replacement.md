@@ -147,7 +147,7 @@ Some beds should be replaced regardless of what the capacity log says.
 5. **Pull a resin sample** and look at colour and whole-bead condition in daylight.
 6. **Rule out the cheap causes first** — bypass valve, hardness setting, salt bridge, meter — before accepting that the resin is the problem.
 7. **Identify the age of the control valve.** This is the number that decides re-bed against replace.
-8. **Quote both.** The gap is usually smaller than expected.
+8. **Quote both,** or price the job yourself with [how to rebed a water softener](/blog/how-to-rebed-a-water-softener/). The gap is usually smaller than expected.
 9. **Price the pretreatment into the same job.** Carbon for chlorinated supplies, iron filtration for well water.
 10. **Restart the capacity log the week the new bed goes in.** That baseline is what makes the next decision easy.
 

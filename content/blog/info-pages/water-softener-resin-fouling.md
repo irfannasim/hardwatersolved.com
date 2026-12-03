@@ -145,6 +145,6 @@ Every fouling agent has a corresponding upstream fix, and every one of them cost
 7. **Fix the upstream cause first.** Cleaning ahead of pretreatment is a repeating expense.
 8. **Run one full cleaner treatment** if the fouling is in the recoverable group, following the product instructions exactly.
 9. **Measure gallons between the next two regenerations** and compare. That is the only honest verdict on whether the cleaning worked.
-10. **If capacity does not recover, price a re-bed against a replacement unit** using the age of the control valve as the deciding factor.
+10. **If capacity does not recover, price a re-bed against a replacement unit** using the age of the control valve as the deciding factor. If the re-bed wins, [how to rebed a water softener](/blog/how-to-rebed-a-water-softener/) walks through the job.
 
 The mistake that costs most is treating fouling as a resin problem. It is a source-water problem that shows up in the resin, and the bed is simply where the evidence accumulates.

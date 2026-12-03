@@ -18,6 +18,7 @@
 | `/blog/how-well-water-chlorination-systems-work/` | B00VTTFPRO Stenner 45MHP10; B0C4QY29PT IPW / Watts 120-gallon retention tank | Under "Why the pump is wired to the pressure switch" and "What a retention tank actually is" (added 2026-12-03, master plan item 012) |
 | `/blog/acid-neutralizer-maintenance/` | B0CJ2SXGXQ Oceanic 1.5 cu ft upflow calcite neutralizer; B0FR69254M LiquaGen 7 gpm backwashing calcite neutralizer (both unranked on the guide, and the blocks say so) | "Backwash Settings for a Backwashing Neutralizer" and "What Maintenance Cannot Fix" (added 2026-12-03, master plan item 013) |
 | `/blog/air-injection-iron-filter-troubleshooting/` | B004FVZHLC AFWFilters Air Injection Silver 10; B0C93PNSS1 Oceanic AIO 12x52 | End of "A Backwash Too Weak for the Well" and in "Iron or Sulfide Above What the Unit Is Rated For" (added 2026-12-03, master plan item 014) |
+| `/blog/how-to-rebed-a-water-softener/` | B01N7G2UHT ResinTech CG10 | "Before You Start: Measure the Tank and Gather the Parts", after the parts list (added 2026-12-03, master plan item 015) |
 
 ## The rules for this experiment
 
