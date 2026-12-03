@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 10 of 29 done (19 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 11 of 29 done (18 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -73,7 +73,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: why a well delivers sand, silt or grit (pump setting, screen, new well, pressure tank) and which fix fits each. sediment-prefilter-before-a-softener covers only the prefilter choice and its upkeep.
   - Links to: sediment-prefilter-before-a-softener, well-pump-flow-and-backwashing, why-well-water-chemistry-changes; guide: best-sediment-filters-for-well-water. From: sediment-prefilter-before-a-softener, why-well-water-chemistry-changes, water-softener-for-well-water (hub).
   - Sources: university extension private-well guides (Penn State, Virginia Tech); EPA private wells; maker manuals for the spin-down and backwashing filters.
-- [ ] 011 | types-of-iron-filters-explained | Iron Filter Types Explained: Air Injection, Greensand, Katalox and Chlorine | Well water | EVID: "best water softener for iron removal" 45/48.7; "best water softener for high iron" 28/74.3; "high iron water softener" 18/52.8; plus cluster "best iron filter…" 351/44.1 | B004FVZHLC (AFWFilters Air Injection Silver 10), B0C93PNSS1 (Oceanic AIO 12x52); also B0082BKX3I, B0083ESJAS, B075QW4RJY | ASIN-OK
+- [x] 011 | types-of-iron-filters-explained | Iron Filter Types Explained: Air Injection, Greensand, Katalox and Chlorine | Well water | EVID: "best water softener for iron removal" 45/48.7; "best water softener for high iron" 28/74.3; "high iron water softener" 18/52.8; plus cluster "best iron filter…" 351/44.1 | B004FVZHLC (AFWFilters Air Injection Silver 10), B0C93PNSS1 (Oceanic AIO 12x52); also B0082BKX3I, B0083ESJAS, B075QW4RJY | ASIN-OK | done 40eb2eb 2026-12-03
   - Intent: how each oxidizing technology works, what water it suits, and its upkeep. The commercial guides rank products and do not explain the technologies.
   - Links to: dissolved-vs-oxidized-iron-in-well-water, can-a-water-softener-remove-iron, water-softener-vs-iron-filter, well-pump-flow-and-backwashing; guides: best-iron-filters-for-well-water, best-air-injection-iron-filters. From: water-softener-vs-iron-filter, can-a-water-softener-remove-iron, iron-filter-before-water-softener.
   - Sources: Penn State Extension iron and manganese; media makers' data sheets (Clack/Watts Birm, Katalox Light, Greensand Plus).
