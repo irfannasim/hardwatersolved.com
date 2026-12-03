@@ -169,6 +169,7 @@ This article is the starting point for softener mechanical faults on this site. 
 | Error code or dead display | [Error code or blank display](/blog/water-softener-error-code-or-blank-display/) |
 | Kinetico or other water-powered softener (no display at all) | [Kinetico water softener troubleshooting](/blog/kinetico-water-softener-troubleshooting/) |
 | EcoWater error code, salt message or HydroLink alert | [EcoWater water softener troubleshooting](/blog/ecowater-water-softener-troubleshooting/) |
+| RainSoft EC5 showing LOW SALT, NO SALT or MOTOR/SWITCH | [RainSoft EC5 troubleshooting](/blog/rainsoft-water-softener-troubleshooting/) |
 | Breaker or GFCI keeps tripping | [Water softener tripping a breaker or GFCI](/blog/water-softener-tripping-breaker-or-gfci/) |
 | Grinding, humming or hissing | [Water softener making noise](/blog/water-softener-making-noise/) |
 | Water weeping from the valve body | [Leaking at the control head](/blog/water-softener-leaking-at-control-head/) |

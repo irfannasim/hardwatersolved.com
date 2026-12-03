@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="rsl-title rsl-desc">
+<title id="rsl-title">RainSoft EC5 salt level scale and salt alerts</title>
+<desc id="rsl-desc">A RainSoft EC5 brine tank with its salt level scale from 0 to 5, where each level is 50 pounds, showing the bag salt and block salt maximums, the LOW SALT alert at 30 pounds or less and the NO SALT alarm at zero.</desc>
+<defs>
+<pattern id="rsl-salt" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="4.5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/><circle cx="15" cy="15" r="4.5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/></pattern>
+</defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">RainSoft EC5 salt level: what the numbers mean</text>
+<text x="380" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Each level is 50 lb. Bag salt and potassium chloride use levels 1 to 5, block salt levels 1 to 4.</text>
+<rect x="110" y="110" width="190" height="380" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<rect x="113" y="235" width="184" height="252" fill="url(#rsl-salt)"/>
+<rect x="262" y="118" width="22" height="366" fill="#ffffff" stroke="#52697a" stroke-width="2"/>
+<path class="ln" d="M110 130 L124 130 M110 200 L124 200 M110 270 L124 270 M110 340 L124 340 M110 410 L124 410 M110 480 L124 480" fill="none" stroke="#0b2f4a" stroke-width="2"/>
+<text x="96" y="135" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0b2f4a">5</text>
+<text x="96" y="205" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0b2f4a">4</text>
+<text x="96" y="275" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0b2f4a">3</text>
+<text x="96" y="345" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0b2f4a">2</text>
+<text x="96" y="415" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0b2f4a">1</text>
+<text x="96" y="485" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0b2f4a">0</text>
+<text x="205" y="515" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Brine tank, salt at level 3.5</text>
+<path class="ln" d="M300 130 L336 130" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="344" y="135" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a"><tspan font-weight="bold">5.0 = 250 lb:</tspan> most bag salt the tank holds</text>
+<path class="ln" d="M300 200 L336 200" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="344" y="205" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a"><tspan font-weight="bold">4.0 = 200 lb:</tspan> most block salt the tank holds</text>
+<path class="ln" d="M300 235 L336 235" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="344" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a"><tspan font-weight="bold">3.5 = 175 lb:</tspan> the manual's example screen</text>
+<path class="ln" d="M300 410 L336 410" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="344" y="415" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a"><tspan font-weight="bold">1.0 = 50 lb</tspan></text>
+<path class="ln" d="M300 438 L336 438" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<text x="344" y="443" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626"><tspan font-weight="bold">30 lb or less:</tspan> LOW SALT alert</text>
+<path class="ln" d="M300 480 L336 480" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<text x="344" y="485" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626"><tspan font-weight="bold">0:</tspan> NO SALT alarm until salt is added and level reset</text>
+<rect class="box" x="30" y="534" width="700" height="50" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="380" y="555" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">The number is the level you entered minus the salt the control calculates each regeneration used.</text>
+<text x="380" y="574" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Set it again every time you add salt, and save with ENTER.</text>
+</svg>

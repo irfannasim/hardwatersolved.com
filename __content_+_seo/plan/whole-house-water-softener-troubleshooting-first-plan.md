@@ -3530,6 +3530,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Decision table from EcoWater's own manuals mapping each series to its code style, salt warning and Wi-Fi alerts; flags the 1500/2800 vs 3700 conflict on adding iron to hardness and the 8-minute reset as the owner/dealer line
 - **Links:** up H4 and ecowater-water-softener-review (guide); across water-softener-error-code-or-blank-display, water-softener-keeps-losing-settings, water-softener-constantly-draining, water-softener-salt-bridge, water-softener-settings-calculator, water-still-hard-after-installing-softener, how-to-clean-a-water-softener-injector, when-to-call-a-water-softener-technician; in from water-softener-error-code-or-blank-display, H4
 
+### 390. RainSoft Water Softener Troubleshooting: EC5 Messages, Salt and Service ✅ Published — 2026-12-03 — /blog/rainsoft-water-softener-troubleshooting/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H4
+- **Funnel role:** Owner support (brand troubleshooting); links up to the RainSoft review
+- **Search intent:** What RainSoft EC5 alarms and messages mean, what the owner can check, what needs the dealer
+- **Focus keyword:** `rainsoft water softener troubleshooting`
+- **Meta title:** `RainSoft Water Softener Troubleshooting: EC5 Alarms & Salt`
+- **Slug:** `/blog/rainsoft-water-softener-troubleshooting/`
+- **Meta description:** `RainSoft water softener troubleshooting from the EC5 manual: what LOW SALT, NO SALT and MOTOR/SWITCH mean, what you can check, and what needs the dealer.`
+- **Source:** master article plan item 018
+- **Unique angle:** The EC5 manual's whole 7-symptom troubleshooting table re-sorted into owner checks and dealer jobs, tied to the warranty clauses; a salt-level diagram showing the displayed level is a calculated count
+- **Links:** up H4 and rainsoft-water-softener-review (guide); across water-softener-error-code-or-blank-display, how-to-read-a-water-softener-warranty, water-softener-salt-bridge, low-water-pressure-after-water-softener, water-softener-constantly-draining, how-to-sanitize-a-water-softener, iron-filter-before-water-softener; in from water-softener-error-code-or-blank-display, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)
