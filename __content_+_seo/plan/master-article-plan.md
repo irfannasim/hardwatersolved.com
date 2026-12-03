@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 17 of 29 done (12 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 18 of 29 done (11 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -101,7 +101,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: EcoWater alerts and messages, HydroLink app alarms, and what an owner can check before calling the dealer. Not in the cross-manufacturer error table.
   - Links to: water-softener-error-code-or-blank-display, water-softener-keeps-losing-settings, water-still-hard-after-installing-softener; guide: ecowater-water-softener-review. From: water-softener-error-code-or-blank-display.
   - Sources: EcoWater owner's manuals and spec sheets (EEC1502 manual already cited).
-- [ ] 018 | rainsoft-water-softener-troubleshooting | RainSoft EC5 Troubleshooting: Messages, Salt and Service | Troubleshooting (brand) | CLUSTER: "rainsoft water softener" 93/15.4 | none (dealer brand) | NOEVID for faults
+- [x] 018 | rainsoft-water-softener-troubleshooting | RainSoft EC5 Troubleshooting: Messages, Salt and Service | Troubleshooting (brand) | CLUSTER: "rainsoft water softener" 93/15.4 | none (dealer brand) | NOEVID for faults | done 7760406 2026-12-03
   - Intent: EC5 display messages, salt and regeneration faults, and which fixes need a dealer under the warranty rules.
   - Links to: water-softener-error-code-or-blank-display, how-to-read-a-water-softener-warranty; guide: rainsoft-water-softener-review. From: water-softener-error-code-or-blank-display.
   - Sources: RainSoft EC5 owner's manual (part 16842 rev. J, already cited).
