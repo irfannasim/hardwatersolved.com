@@ -1,8 +1,8 @@
 # Informational pages with Amazon buttons (experiment, started 2026-12-02)
 
-**Decision:** the site owner, 2026-12-02. Until now no informational page carried an Amazon button. Content plan Linking Rules 3 and 5, and the Publishing Strategy, kept product links on commercial pages only. These six informational pages now carry a "Recommended product" block with 1 or 2 Amazon buttons, as a measured exception. The aim is to compare their Amazon clicks and sales with the other informational pages.
+**Decision:** the site owner, 2026-12-02. Until now no informational page carried an Amazon button. Content plan Linking Rules 3 and 5, and the Publishing Strategy, kept product links on commercial pages only. These informational pages now carry a "Recommended product" block with 1 or 2 Amazon buttons, as a measured exception. The aim is to compare their Amazon clicks and sales with the other informational pages.
 
-## The six pages
+## The pages
 
 | Page | ASINs (product name as on the site) | Placement |
 |---|---|---|
@@ -12,6 +12,7 @@
 | `/blog/how-to-test-well-water-ph/` | B005SR0P6E AFWFilters calcite acid neutralizer | End of "What Your Well Water pH Reading Means" |
 | `/blog/brine-tank-smells/` | B07F9XKKS7 AFWFilters 18x33 black round with float and air check | "When the Tank Itself Should Go" |
 | `/blog/hard-water-scale-remover-by-surface/` | B00KVPNURO On The Go 8,000-grain standard | "When Scale Removal Becomes a Weekly Job" |
+| `/blog/water-refiner-vs-water-softener/` | B088DMT777 AFWFilters Fleck 5600SXT 48k + backwashing carbon; B0794RLQVC Oceanic 64k Fleck + upflow carbon | "When a Separate Carbon Tank Beats a Refiner", one heading line and two product paragraphs (added 2026-12-03, master plan item 009) |
 
 ## The rules for this experiment
 

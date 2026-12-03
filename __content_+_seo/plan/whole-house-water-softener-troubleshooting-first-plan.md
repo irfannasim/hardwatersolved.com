@@ -3409,6 +3409,25 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 
 ---
 
+# Batch Additions 3 — Master Article Plan, Day 1 (2026-12-03)
+
+*Added from `plan/master-article-plan.md` (Day 1, items 009 to 018; the master plan is the queue and tick-box record). Numbering continues from 380.*
+
+### 381. Water Refiner vs Water Softener: What a Refiner Adds ✅ Published — 2026-12-03 — /blog/water-refiner-vs-water-softener/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H7
+- **Funnel role:** Middle of funnel, between softener types and the EcoWater and combo guides
+- **Search intent:** What an (EcoWater) water refiner is, and whether a household needs one or a softener alone
+- **Focus keyword:** `water refiner vs water softener`
+- **Meta title:** `Water Refiner vs Water Softener: What the Carbon Adds`
+- **Slug:** `/blog/water-refiner-vs-water-softener/`
+- **Meta description:** `Water refiner vs water softener: a refiner is a softener with carbon for chlorine taste. When it earns its place, and when a softener alone is enough.`
+- **Source:** master article plan item 009
+- **Unique angle:** EcoWater's own refiner and conditioner spec sheets side by side (same 47 lb bed), and the carbon life each sheet claims against the service cycle NSF certified (about half); SVG of the three ways makers build a refiner
+- **Links:** up H7 (salt-based-vs-salt-free-water-treatment); across carbon-filter-and-water-softener-together, carbon-filter-before-water-softener, how-chloramine-affects-a-water-softener, chlorine-taste-after-water-softener, standard-vs-chlorine-resistant-softener-resin, what-nsf-ansi-44-means; guides ecowater-water-softener-review, best-water-softener-and-filter-combos, ecopure-water-softener-review; in from ecowater-water-softener-review, carbon-filter-before-water-softener, H7
+
+---
+
 # Part 2 — Commercial Intent Layer (112 articles)
 
 *Added 2026-09-29. Part 1 (articles 001–260) is the informational layer and is fully published. Part 2 adds the commercial layer the informational articles hand off to.*

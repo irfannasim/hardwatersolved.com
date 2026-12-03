@@ -136,7 +136,7 @@ Carbon is not a disinfection step. If the utility issues a boil-water notice, th
 | Nothing, plus a planned re-bed | No | No | The resin table above |
 | Whole-house carbon before the softener | **Yes** | Every tap | Highest up front |
 
-A softener cannot remove chlorine by itself, whatever the salt, setting or resin. Only carbon, or a technology built for the job, takes it out.
+A softener cannot remove chlorine by itself, whatever the salt, setting or resin. Only carbon, or a technology built for the job, takes it out. Softeners sold with the carbon already inside, which EcoWater calls refiners, are compared with a plain softener in [water refiner vs water softener](/blog/water-refiner-vs-water-softener/).
 
 ## Your Decision, In Order
 

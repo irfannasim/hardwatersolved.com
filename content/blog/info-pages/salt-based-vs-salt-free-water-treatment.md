@@ -146,6 +146,7 @@ Choose salt-based when you want the hardness gone and can see the evidence in yo
 If you have settled on salt-based, these cover the choices within it:
 
 - [Single-tank vs twin-tank softeners](/blog/single-tank-vs-twin-tank-water-softeners/): whether you need soft water during regeneration.
+- [Water refiner vs water softener](/blog/water-refiner-vs-water-softener/): what the carbon in a "refiner" adds, and when a softener alone is enough.
 - [Metered vs timer-based softeners](/blog/metered-vs-timer-based-water-softeners/): why regenerating on use saves salt and water.
 - [Upflow vs downflow regeneration](/blog/upflow-vs-downflow-regeneration/): how brine direction affects salt efficiency.
 - [Proportional brining vs fixed salt dosing](/blog/proportional-brining-vs-fixed-salt-dosing/): what the valve feature is worth.
