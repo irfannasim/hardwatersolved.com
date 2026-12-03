@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 13 of 29 done (16 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 14 of 29 done (15 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -85,7 +85,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: how often to top up calcite, how to tell the media is spent (pH test), backwash settings, and the hardness it adds. low-ph-well-water-treatment covers choosing a tank, not looking after one.
   - Links to: low-ph-well-water-treatment, how-to-test-well-water-ph, water-softener-vs-acid-neutralizer; guide: best-acid-neutralizers-for-well-water. From: low-ph-well-water-treatment, how-to-test-well-water-ph.
   - Sources: Virginia Cooperative Extension 442-665; AFWFilters neutralizer instructions; Clack/Fleck backwash settings.
-- [ ] 014 | air-injection-iron-filter-troubleshooting | Air Injection Iron Filter Troubleshooting: Iron or Smell Coming Back | Well water | CLUSTER: best-air-injection-iron-filters 100/10.1; iron head terms above | B004FVZHLC, B0C93PNSS1 | ASIN-OK, NEEDS-ASIN (iron and H2S test kits)
+- [x] 014 | air-injection-iron-filter-troubleshooting | Air Injection Iron Filter Troubleshooting: Iron or Smell Coming Back | Well water | CLUSTER: best-air-injection-iron-filters 100/10.1; iron head terms above | B004FVZHLC, B0C93PNSS1 | ASIN-OK, NEEDS-ASIN (iron and H2S test kits) | done e6cb19b 2026-12-03
   - Intent: the air pocket not re-forming, backwash too weak for the well, media fouled, iron or sulfide above the rating.
   - Links to: well-pump-flow-and-backwashing, types-of-iron-filters-explained (011), iron-bacteria-in-well-water; guide: best-air-injection-iron-filters. From: iron-filter-before-water-softener, florida-well-water-treatment.
   - Sources: AFWFilters and Oceanic air injection manuals (Fleck 2510 AiQ / 5600SXT); Penn State iron and hydrogen sulfide guides.
