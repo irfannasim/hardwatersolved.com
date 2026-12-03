@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 9 of 29 done (20 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 10 of 29 done (19 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -69,7 +69,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: what a "refiner" is (softener plus carbon or filtration stage), and whether a household needs one or a softener alone. No page on the site uses the word.
   - Links to: carbon-filter-and-water-softener-together, how-chloramine-affects-a-water-softener, chlorine-taste-after-water-softener; guides: ecowater-water-softener-review, best-water-softener-and-filter-combos. From: ecowater-water-softener-review (commercial → informational is allowed), carbon-filter-before-water-softener, salt-based-vs-salt-free-water-treatment.
   - Sources: EcoWater refiner spec sheets (already cited on ecowater-water-softener-review); NSF/ANSI 42 and 44 scope pages.
-- [ ] 010 | sand-and-sediment-in-well-water | Sand and Sediment in Well Water: Causes and Fixes | Well water | EVID: "sediment filtering columns" 115/62.4; "well water sediment filtration" 58/76.8; "well water sediment filter" 33/65.7; "best sediment filter for well water" 32/39.1 | B07XLP2T2Y (iSpring WSP50ARB), B0CL9Q42LV (WECO SEDFLUSH), B01M66T6P3 (Digital Filter-Ag 20) | ASIN-OK
+- [x] 010 | sand-and-sediment-in-well-water | Sand and Sediment in Well Water: Causes and Fixes | Well water | EVID: "sediment filtering columns" 115/62.4; "well water sediment filtration" 58/76.8; "well water sediment filter" 33/65.7; "best sediment filter for well water" 32/39.1 | B07XLP2T2Y (iSpring WSP50ARB), B0CL9Q42LV (WECO SEDFLUSH), B01M66T6P3 (Digital Filter-Ag 20) | ASIN-OK | done 744f8a3 2026-12-03
   - Intent: why a well delivers sand, silt or grit (pump setting, screen, new well, pressure tank) and which fix fits each. sediment-prefilter-before-a-softener covers only the prefilter choice and its upkeep.
   - Links to: sediment-prefilter-before-a-softener, well-pump-flow-and-backwashing, why-well-water-chemistry-changes; guide: best-sediment-filters-for-well-water. From: sediment-prefilter-before-a-softener, why-well-water-chemistry-changes, water-softener-for-well-water (hub).
   - Sources: university extension private-well guides (Penn State, Virginia Tech); EPA private wells; maker manuals for the spin-down and backwashing filters.
