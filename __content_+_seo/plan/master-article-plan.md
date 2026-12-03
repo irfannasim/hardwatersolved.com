@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 14 of 29 done (15 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 15 of 29 done (14 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -89,7 +89,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: the air pocket not re-forming, backwash too weak for the well, media fouled, iron or sulfide above the rating.
   - Links to: well-pump-flow-and-backwashing, types-of-iron-filters-explained (011), iron-bacteria-in-well-water; guide: best-air-injection-iron-filters. From: iron-filter-before-water-softener, florida-well-water-treatment.
   - Sources: AFWFilters and Oceanic air injection manuals (Fleck 2510 AiQ / 5600SXT); Penn State iron and hydrogen sulfide guides.
-- [ ] 015 | how-to-rebed-a-water-softener | How to Rebed a Water Softener: Replacing the Resin Step by Step | Installation & maintenance | EVID: "can i fix resin fouling in a water softener myself?" 52/9.3; "resin replacement water softener" 24/76.6 | B09KYGS915 (AFWFilters 10% crosslink refill kit 1.5 cu ft), B00KO0CSN8 (LiquaGen 2 cu ft with funnel); also B01N7G2UHT, B0DKPHHNM4 | ASIN-OK
+- [x] 015 | how-to-rebed-a-water-softener | How to Rebed a Water Softener: Replacing the Resin Step by Step | Installation & maintenance | EVID: "can i fix resin fouling in a water softener myself?" 52/9.3; "resin replacement water softener" 24/76.6 | B09KYGS915 (AFWFilters 10% crosslink refill kit 1.5 cu ft), B00KO0CSN8 (LiquaGen 2 cu ft with funnel); also B01N7G2UHT, B0DKPHHNM4 | ASIN-OK | done e3e99a7 2026-12-03
   - Intent: the procedure: bypass, depressurize, remove the head, empty, distributor tube, gravel, refill with the funnel, start-up. The resin life page covers *when* and the cost page covers *cost*; neither gives the steps. The distributor tube swap is merged in here.
   - Links to: water-softener-resin-life-and-replacement, inside-a-water-softener-mineral-tank, water-softener-startup-procedure, disposing-of-old-softener-resin-and-components; guide: best-replacement-water-softener-resin. From: water-softener-resin-life-and-replacement, water-softener-resin-fouling.
   - Sources: Pentair Fleck and Clack service manuals; resin makers' handling sheets (ResinTech, Purolite/Aldex).
