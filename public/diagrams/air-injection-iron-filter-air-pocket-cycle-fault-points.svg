@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 610" width="760" height="610" role="img" aria-labelledby="aipc-title aipc-desc">
+<title id="aipc-title">Air injection iron filter cycle: how the air pocket is rebuilt and where it fails</title>
+<desc id="aipc-desc">Four stages of an air injection iron filter regeneration, drawn on the same tank: backwash lifts the media, the air draw empties the tank and pulls air in through the air check, the rapid rinse squeezes that air into a pocket at the top, and in service raw water falls through the pocket so the media can trap the oxidized iron. A red note under each stage names the fault that breaks it.</desc>
+<defs>
+<marker id="aipc-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+<marker id="aipc-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e7490"/></marker>
+<marker id="aipc-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52697a"/></marker>
+<pattern id="aipc-media" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#e7e5e4"/><circle cx="3" cy="3" r="1.8" fill="#a8a29e"/><circle cx="9" cy="8" r="1.8" fill="#78716c"/></pattern>
+<pattern id="aipc-loose" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#dbeafe"/><circle cx="4" cy="4" r="1.8" fill="#a8a29e"/><circle cx="12" cy="11" r="1.8" fill="#78716c"/></pattern>
+</defs>
+<rect width="760" height="610" fill="#ffffff"/>
+<text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">How an air injection iron filter rebuilds its air pocket</text>
+<text x="30" y="62" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">The same tank at each step of the cycle. Red notes show where each step can fail.</text>
+<text x="115" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">1. Backwash</text>
+<rect x="85" y="116" width="60" height="30" rx="4" fill="#3a5a72"/>
+<rect x="70" y="150" width="90" height="250" rx="14" fill="#dbeafe"/>
+<rect x="73" y="236" width="84" height="160" rx="10" fill="url(#aipc-loose)"/>
+<rect x="70" y="150" width="90" height="250" rx="14" fill="none" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M95 385 L95 172" stroke="#c2410c" stroke-width="5" fill="none" marker-end="url(#aipc-o)"/>
+<path class="ln" d="M135 385 L135 172" stroke="#c2410c" stroke-width="5" fill="none" marker-end="url(#aipc-o)"/>
+<path class="ln" d="M169 275 L239 275" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aipc-g)"/>
+<text x="115" y="430" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Water flows up,</text>
+<text x="115" y="448" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">lifts the bed and</text>
+<text x="115" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">flushes rust to drain</text>
+<text x="115" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">Weak flow: the bed</text>
+<text x="115" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">never fully lifts</text>
+<text x="295" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2. Air draw</text>
+<rect x="265" y="116" width="60" height="30" rx="4" fill="#3a5a72"/>
+<rect x="250" y="150" width="90" height="250" rx="14" fill="#ffffff"/>
+<rect x="251" y="282" width="88" height="117" rx="12" fill="#dbeafe"/>
+<rect x="253" y="300" width="84" height="96" rx="10" fill="url(#aipc-media)"/>
+<circle cx="267" cy="170" r="4" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="313" cy="182" r="4" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="287" cy="205" r="4" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="323" cy="228" r="4" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="265" cy="240" r="4" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="303" cy="258" r="4" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<rect x="250" y="150" width="90" height="250" rx="14" fill="none" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M211 131 L259 131" stroke="#52697a" stroke-width="3" fill="none" marker-end="url(#aipc-g)"/>
+<text x="229" y="119" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">air</text>
+<path class="ln" d="M295 300 L295 375" stroke="#78716c" stroke-width="5" fill="none" marker-end="url(#aipc-g)"/>
+<path class="ln" d="M349 275 L419 275" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aipc-g)"/>
+<text x="295" y="430" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Tank drains while</text>
+<text x="295" y="448" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">air is pulled in</text>
+<text x="295" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">through the air check</text>
+<text x="295" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">No air sound: air</text>
+<text x="295" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">check or settings</text>
+<text x="475" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">3. Rapid rinse</text>
+<rect x="445" y="116" width="60" height="30" rx="4" fill="#3a5a72"/>
+<rect x="430" y="150" width="90" height="250" rx="14" fill="#dbeafe"/>
+<rect x="431" y="151" width="88" height="50" rx="12" fill="#ffffff"/>
+<line x1="431" y1="201" x2="519" y2="201" stroke="#52697a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="475" y="181" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">air</text>
+<rect x="433" y="300" width="84" height="96" rx="10" fill="url(#aipc-media)"/>
+<rect x="430" y="150" width="90" height="250" rx="14" fill="none" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M455 212 L455 290" stroke="#c2410c" stroke-width="5" fill="none" marker-end="url(#aipc-o)"/>
+<path class="ln" d="M495 212 L495 290" stroke="#c2410c" stroke-width="5" fill="none" marker-end="url(#aipc-o)"/>
+<path class="ln" d="M529 275 L599 275" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aipc-g)"/>
+<text x="475" y="430" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Water refills the</text>
+<text x="475" y="448" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">tank and squeezes</text>
+<text x="475" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">the air to the top</text>
+<text x="475" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Some air reaches</text>
+<text x="475" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">taps at first</text>
+<text x="655" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">4. Service</text>
+<rect x="625" y="116" width="60" height="30" rx="4" fill="#3a5a72"/>
+<rect x="610" y="150" width="90" height="250" rx="14" fill="#dbeafe"/>
+<rect x="611" y="151" width="88" height="50" rx="12" fill="#ffffff"/>
+<line x1="611" y1="201" x2="699" y2="201" stroke="#52697a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="655" y="181" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">air</text>
+<rect x="613" y="300" width="84" height="96" rx="10" fill="url(#aipc-media)"/>
+<rect x="610" y="150" width="90" height="250" rx="14" fill="none" stroke="#3a5a72" stroke-width="3"/>
+<path class="ln" d="M655 208 L655 292" stroke="#c2410c" stroke-width="5" fill="none"/>
+<path class="ln" d="M655 292 L655 386" stroke="#0e7490" stroke-width="5" fill="none" marker-end="url(#aipc-t)"/>
+<text x="655" y="430" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Raw water falls</text>
+<text x="655" y="448" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">through the pocket;</text>
+<text x="655" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">media traps the rust</text>
+<text x="655" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">Pocket used up</text>
+<text x="655" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">before next backwash</text>
+<rect x="30" y="538" width="22" height="6" fill="#c2410c"/><text x="60" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">raw well water</text>
+<rect x="180" y="538" width="22" height="6" fill="#0e7490"/><text x="210" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">filtered water</text>
+<rect x="320" y="538" width="22" height="6" fill="#78716c"/><text x="350" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">to drain</text>
+<rect x="430" y="534" width="22" height="14" fill="url(#aipc-media)"/><text x="460" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">filter media</text>
+<text x="30" y="582" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">The pocket shrinks in service, so the makers set the backwash every 1 to 3 days.</text>
+</svg>

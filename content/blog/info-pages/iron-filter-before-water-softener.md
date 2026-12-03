@@ -121,7 +121,7 @@ The softener's drain flow is added on top of that. The Whirlpool manual lists a 
 4. **Keep both clear of the household's first water use in the morning.** A regeneration still running at 6:00 a.m. sends untreated water to the first shower.
 5. **If a backwashing sediment filter is a third unit,** put it first (midnight, say), then the iron filter, then the softener.
 
-The key-press sequences for changing regeneration time on common controls are in [how to manually regenerate a water softener](/blog/how-to-manually-regenerate-a-water-softener/). Check the clock on each unit after any power cut, because a control that resets to its default puts you back at 2:00 a.m. on both.
+The key-press sequences for changing regeneration time on common controls are in [how to manually regenerate a water softener](/blog/how-to-manually-regenerate-a-water-softener/). Check the clock on each unit after any power cut, because a control that resets to its default puts you back at 2:00 a.m. on both. If iron starts coming through an air injection filter after a reset, [check its valve type and air draw as well](/blog/air-injection-iron-filter-troubleshooting/).
 
 ## Measure Your Pump Before Choosing the Iron Filter Size
 

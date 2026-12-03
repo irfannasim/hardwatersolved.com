@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" width="760" height="700" role="img" aria-labelledby="aitc-title aitc-desc">
+<title id="aitc-title">Air injection iron filter troubleshooting: the order to check</title>
+<desc id="aitc-desc">Decision chain for an air injection iron filter that lets iron or a sulfur smell back through. Seven checks run in order, from the cheapest to rule out (water heater, iron bacteria, missed backwash, no air draw, pocket used up) to the costliest (backwash flow and a load above the rating). If every check passes, the media is fouled or worn out.</desc>
+<defs>
+<marker id="aitc-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52697a"/></marker>
+<marker id="aitc-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+</defs>
+<rect width="760" height="700" fill="#ffffff"/>
+<text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">Iron or smell back after an air injection filter?</text>
+<text x="30" y="62" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Check in this order: the quick checks first, the costly ones last.</text>
+<rect class="box" x="30" y="86" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="115" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">1.</tspan> Rotten-egg smell only at hot taps?</text>
+<path class="ln" d="M410 110 L476 110" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="100" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">Yes</text>
+<rect class="box" x="480" y="86" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="115" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Water heater anode rod, not the filter</text>
+<path class="ln" d="M90 134 L90 159" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="153" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+<rect class="box" x="30" y="162" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="191" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">2.</tspan> Orange slime in the toilet tanks?</text>
+<path class="ln" d="M410 186 L476 186" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="176" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">Yes</text>
+<rect class="box" x="480" y="162" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="182" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Iron bacteria</text>
+<text x="492" y="200" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">disinfect the well first</text>
+<path class="ln" d="M90 210 L90 235" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="229" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+<rect class="box" x="30" y="238" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="267" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">3.</tspan> Did the last backwash run on schedule?</text>
+<path class="ln" d="M410 262 L476 262" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">No</text>
+<rect class="box" x="480" y="238" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="267" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Clock, power cut, error code, settings</text>
+<path class="ln" d="M90 286 L90 311" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="305" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">Yes</text>
+<rect class="box" x="30" y="314" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="343" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">4.</tspan> Air heard drawing in during the air draw?</text>
+<path class="ln" d="M410 338 L476 338" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="328" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">No</text>
+<rect class="box" x="480" y="314" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="343" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Air check, its screen or valve type</text>
+<path class="ln" d="M90 362 L90 387" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="381" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">Yes</text>
+<rect class="box" x="30" y="390" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="419" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">5.</tspan> Back only on the days before a backwash?</text>
+<path class="ln" d="M410 414 L476 414" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="404" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">Yes</text>
+<rect class="box" x="480" y="390" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="410" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Pocket used up</text>
+<text x="492" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">backwash more often</text>
+<path class="ln" d="M90 438 L90 463" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="457" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+<rect class="box" x="30" y="466" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="495" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">6.</tspan> Well holds the backwash flow all cycle?</text>
+<path class="ln" d="M410 490 L476 490" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">No</text>
+<rect class="box" x="480" y="466" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="495" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Backwash too weak for this tank</text>
+<path class="ln" d="M90 514 L90 539" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="533" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">Yes</text>
+<rect class="box" x="30" y="542" width="380" height="48" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="44" y="571" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0b2f4a"><tspan font-weight="bold">7.</tspan> Iron, H2S and Mn inside the unit rating?</text>
+<path class="ln" d="M410 566 L476 566" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#aitc-r)"/>
+<text x="445" y="556" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">No</text>
+<rect class="box" x="480" y="542" width="250" height="48" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="492" y="562" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Load above rating</text>
+<text x="492" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">bigger unit or chlorine</text>
+<path class="ln" d="M90 590 L90 615" stroke="#52697a" stroke-width="2.5" fill="none" marker-end="url(#aitc-g)"/>
+<text x="104" y="609" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">Yes</text>
+<rect class="box" x="30" y="618" width="700" height="48" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="44" y="638" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0e7490">Every check passes:</text>
+<text x="44" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">the media is fouled or worn out, and the tank is due for fresh media.</text>
+</svg>

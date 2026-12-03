@@ -3478,6 +3478,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Calcite-use table worked from the site's own example well and the neutralization reaction (lb a year and bed drop by pH), Clack backwash rates converted to tank diameters, a tank-level diagram and an outlet-pH decision chart
 - **Links:** up H5; across low-ph-well-water-treatment, how-to-test-well-water-ph, water-softener-vs-acid-neutralizer, well-pump-flow-and-backwashing, sediment-prefilter-before-a-softener, how-to-set-hardness-on-a-water-softener, interpreting-ph-and-hardness-together, why-well-water-chemistry-changes; guide best-acid-neutralizers-for-well-water; in from low-ph-well-water-treatment, how-to-test-well-water-ph, H5
 
+### 386. Air Injection Iron Filter Troubleshooting: Iron or Smell Coming Back ✅ Published — 2026-12-03 — /blog/air-injection-iron-filter-troubleshooting/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H5
+- **Funnel role:** Owner troubleshooting; sends borderline loads to the air injection and chlorine guides
+- **Search intent:** An air injection filter lets iron or a sulfur smell back through: cause and fix
+- **Focus keyword:** `air injection iron filter troubleshooting`
+- **Meta title:** `Air Injection Iron Filter Troubleshooting: 7 Checks in Order`
+- **Slug:** `/blog/air-injection-iron-filter-troubleshooting/`
+- **Meta description:** `Air injection iron filter troubleshooting for iron or a sulfur smell coming back: check settings, air draw, backwash flow, rating and media, in that order.`
+- **Source:** master article plan item 014
+- **Unique angle:** Timing of the return points to the cause; seven checks ordered free to costly, with valve settings (dF1b/AIO vs Fltr, day override, error 2) and air-draw signs from the Oceanic Fleck manuals; SVG check-order chain and air-pocket cycle fault map
+- **Links:** up H5; across sulfur-smell-after-water-softener, iron-bacteria-in-well-water, iron-filter-before-water-softener, well-pump-flow-and-backwashing, why-well-water-chemistry-changes, dissolved-vs-oxidized-iron-in-well-water, florida-well-water-treatment, low-ph-well-water-treatment, types-of-iron-filters-explained, shock-chlorination-and-water-softener; guides best-air-injection-iron-filters, best-chlorine-injection-systems-for-well-water; in from iron-filter-before-water-softener, florida-well-water-treatment, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

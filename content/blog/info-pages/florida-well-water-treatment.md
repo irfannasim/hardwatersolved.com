@@ -120,7 +120,7 @@ UV is the last whole-house stage if the coliform test was positive, because iron
 
 **Filtering a smell that comes from bacteria.** If the smell is worst after the water has been standing and fades as it runs, Florida DOH points to sulfur bacteria in the well or plumbing. A whole-house filter downstream does not reach them. Shock chlorination of the well comes first.
 
-**Choosing an iron filter on the iron result alone.** On a well with sulfide, the sulfide uses up part of the same oxidizing capacity. A filter sized for the iron alone can let both iron and odor through.
+**Choosing an iron filter on the iron result alone.** On a well with sulfide, the sulfide uses up part of the same oxidizing capacity. A filter sized for the iron alone can let both iron and odor through. If an air injection filter is already installed and the smell or iron is back, [work through these checks in order](/blog/air-injection-iron-filter-troubleshooting/) before replacing it.
 
 **Sizing the softener on raw water.** A neutralizer upstream adds hardness, and an iron filter removes most of the iron. The softener sees neither raw number. Sample between stages and set the softener to the water it actually receives.
 

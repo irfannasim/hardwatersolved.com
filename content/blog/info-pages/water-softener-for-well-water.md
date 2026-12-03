@@ -160,6 +160,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 **Layout and pretreatment**
 - [Where to install a softener on a well system](/blog/where-to-install-softener-on-well-system/)
 - [Iron filter before water softener: pretreatment order](/blog/iron-filter-before-water-softener/)
+- [Air injection iron filter troubleshooting](/blog/air-injection-iron-filter-troubleshooting/)
 - [When to replace a sediment prefilter](/blog/sediment-prefilter-before-a-softener/)
 - [Sand and sediment in well water: causes and fixes](/blog/sand-and-sediment-in-well-water/)
 - [How a well water chlorination system works](/blog/how-well-water-chlorination-systems-work/)

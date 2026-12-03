@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="aitf-title aitf-desc">
+<title id="aitf-title">Air injection iron filter troubleshooting</title>
+<desc id="aitf-desc">Illustration of an air injection iron filter tank with its control valve, the air pocket at the top and the filter media below, with the four things to check when iron or a sulfur smell comes back: valve settings, air pocket, backwash and media.</desc>
+<defs>
+<pattern id="aitf-media" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#e7e5e4"/><circle cx="5" cy="5" r="2.6" fill="#a8a29e"/><circle cx="13" cy="12" r="2.6" fill="#78716c"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="74" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Air injection iron filter troubleshooting</text>
+<text x="600" y="116" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">Iron or smell coming back: find the step that failed</text>
+<rect x="545" y="152" width="110" height="48" rx="6" fill="#3a5a72"/>
+<rect x="520" y="206" width="160" height="390" rx="24" fill="#dbeafe"/>
+<rect x="523" y="209" width="154" height="84" rx="20" fill="#ffffff"/>
+<line x1="523" y1="293" x2="677" y2="293" stroke="#52697a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="600" y="260" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">air</text>
+<rect x="526" y="400" width="148" height="190" rx="18" fill="url(#aitf-media)"/>
+<rect x="520" y="206" width="160" height="390" rx="24" fill="none" stroke="#3a5a72" stroke-width="5"/>
+<rect class="box" x="250" y="226" width="200" height="52" rx="26" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="350" y="261" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Air pocket</text>
+<rect class="box" x="250" y="436" width="200" height="52" rx="26" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="350" y="471" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Backwash</text>
+<rect class="box" x="750" y="150" width="200" height="52" rx="26" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="850" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Settings</text>
+<rect class="box" x="750" y="476" width="200" height="52" rx="26" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="850" y="511" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Media</text>
+<path class="ln" d="M450 252 L520 252" fill="none" stroke="#52697a" stroke-width="2"/>
+<path class="ln" d="M450 462 L520 462" fill="none" stroke="#52697a" stroke-width="2"/>
+<path class="ln" d="M750 176 L655 176" fill="none" stroke="#52697a" stroke-width="2"/>
+<path class="ln" d="M750 502 L680 502" fill="none" stroke="#52697a" stroke-width="2"/>
+</svg>
