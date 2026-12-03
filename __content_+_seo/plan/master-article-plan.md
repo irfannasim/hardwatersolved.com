@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 15 of 29 done (14 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 16 of 29 done (13 open). On hold: 12. Dropped/merged: 33.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -93,7 +93,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: the procedure: bypass, depressurize, remove the head, empty, distributor tube, gravel, refill with the funnel, start-up. The resin life page covers *when* and the cost page covers *cost*; neither gives the steps. The distributor tube swap is merged in here.
   - Links to: water-softener-resin-life-and-replacement, inside-a-water-softener-mineral-tank, water-softener-startup-procedure, disposing-of-old-softener-resin-and-components; guide: best-replacement-water-softener-resin. From: water-softener-resin-life-and-replacement, water-softener-resin-fouling.
   - Sources: Pentair Fleck and Clack service manuals; resin makers' handling sheets (ResinTech, Purolite/Aldex).
-- [ ] 016 | kinetico-water-softener-troubleshooting | Kinetico Water Softener Troubleshooting: Non-Electric Faults | Troubleshooting (brand) | CLUSTER: "kinetico water softener" 699/18.2; "how long does a kinetico water softener last" 24/14.4; "kinetico 2030s" 20/23.1 | none (dealer brand) | NOEVID for faults
+- [x] 016 | kinetico-water-softener-troubleshooting | Kinetico Water Softener Troubleshooting: Non-Electric Faults | Troubleshooting (brand) | CLUSTER: "kinetico water softener" 699/18.2; "how long does a kinetico water softener last" 24/14.4; "kinetico 2030s" 20/23.1 | none (dealer brand) | NOEVID for faults | done 775f1c0 2026-12-03
   - Intent: a water-powered valve that will not regenerate, will not draw brine, or delivers hard water. The faults differ completely from electric valves. The review covers cost, not faults.
   - Links to: electric-vs-non-electric-water-softeners, water-softener-not-using-salt, water-softener-will-not-regenerate; guide: kinetico-water-softener-review. From: electric-vs-non-electric-water-softeners, water-softener-will-not-regenerate.
   - Sources: Kinetico owner's manuals and data sheets (the 2030s sheet is already cited on the site).
