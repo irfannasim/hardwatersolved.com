@@ -126,7 +126,7 @@ Print it, tape it to the filter housing, and fill a line in every two weeks for 
 **How to read a filled log:**
 
 - **Straight-line rise.** Steady sediment load. Divide 8 psi by the weekly rise and you have your real change interval.
-- **Flat, then a jump.** Event-driven sediment such as rain, pump work or mains flushing. Check after those events rather than on a schedule.
+- **Flat, then a jump.** Event-driven sediment such as rain, pump work or mains flushing. Check after those events rather than on a schedule. If the jump came with pump work or rain on a well, find [where the sand in the well water is coming from](/blog/sand-and-sediment-in-well-water/) first.
 - **Rapid rise from new, cartridge orange.** Oxidised iron, not silt. The answer is an iron filter, not more cartridges.
 - **No rise at all over a year.** The water is clean, or the cartridge is being bypassed. Look at it: a white cartridge after a year on a well is suspicious. Check it is seated and the O-ring is in place.
 

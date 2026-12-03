@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="swd-title swd-desc">
+<title id="swd-title">Sand in well water: a decision chain to find the source before buying a filter</title>
+<desc id="swd-desc">Five yes-or-no questions about grit or cloudiness at the taps. Hot-only flakes and softener beads are not well sand; muddy water after rain, a new well or pump, or worsening sand with falling output point to a well fault; only steady light sediment calls for a filter stage alone.</desc>
+<defs>
+<marker id="swd-ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a5a72"/></marker>
+</defs>
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">Grit in well water: find the source before the filter</text>
+<text x="30" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Work down the questions. The first Yes points to the source.</text>
+<rect class="box" x="30" y="78" width="360" height="40" rx="8" fill="#f8fafc" stroke="#0b2f4a" stroke-width="2"/>
+<text x="210" y="103" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Grit, sand or cloudiness at the taps</text>
+<path class="ln" d="M210 118 V140" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+
+<rect class="box" x="30" y="146" width="360" height="44" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="173" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Pale grit from the hot taps only?</text>
+<path class="ln" d="M390 168 H432" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="411" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="440" y="143" width="290" height="50" rx="8" fill="#ffffff" stroke="#52697a" stroke-width="2.5"/>
+<text x="585" y="164" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Heater sediment, not well sand</text>
+<text x="585" y="183" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Flush the water heater</text>
+<path class="ln" d="M210 190 V220" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="222" y="211" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+
+<rect class="box" x="30" y="226" width="360" height="44" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="253" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Round beads, and only after the softener?</text>
+<path class="ln" d="M390 248 H432" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="411" y="237" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="440" y="223" width="290" height="50" rx="8" fill="#ffffff" stroke="#52697a" stroke-width="2.5"/>
+<text x="585" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Softener resin escaping</text>
+<text x="585" y="263" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Repair the softener, not the well</text>
+<path class="ln" d="M210 270 V300" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="222" y="291" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+
+<rect class="box" x="30" y="306" width="360" height="44" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="333" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Muddy or cloudy after heavy rain?</text>
+<path class="ln" d="M390 328 H432" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="411" y="317" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="440" y="303" width="290" height="50" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="585" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Surface water reaching the well</text>
+<text x="585" y="343" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Bacteria test; inspect the wellhead</text>
+<path class="ln" d="M210 350 V380" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="222" y="371" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+
+<rect class="box" x="30" y="386" width="360" height="44" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="413" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Started with a new well, pump or fixture?</text>
+<path class="ln" d="M390 408 H432" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="411" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="440" y="383" width="290" height="50" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="585" y="404" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Development or overpumping</text>
+<text x="585" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Call the driller; check pump vs yield</text>
+<path class="ln" d="M210 430 V460" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="222" y="451" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+
+<rect class="box" x="30" y="466" width="360" height="44" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="493" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Getting worse while the well yields less?</text>
+<path class="ln" d="M390 488 H432" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="411" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="440" y="463" width="290" height="50" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="585" y="484" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Screen or well wall failing</text>
+<text x="585" y="503" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Contractor and a downhole camera</text>
+<path class="ln" d="M210 510 V540" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#swd-ar)"/>
+<text x="222" y="531" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#52697a">No</text>
+
+<rect class="box" x="30" y="546" width="700" height="50" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="380" y="567" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Steady, light sediment from a sound well: a filter stage is the fix</text>
+<text x="380" y="586" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Spin-down screen for sand; a finer stage after it for silt and cloudiness</text>
+
+<rect x="30" y="612" width="14" height="14" fill="#ffffff" stroke="#52697a" stroke-width="2.5"/>
+<text x="52" y="624" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Not well sediment</text>
+<rect x="250" y="612" width="14" height="14" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="272" y="624" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Fix the well first</text>
+<rect x="470" y="612" width="14" height="14" fill="#ffffff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="492" y="624" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">A filter stage is the answer</text>
+</svg>

@@ -3426,6 +3426,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** EcoWater's own refiner and conditioner spec sheets side by side (same 47 lb bed), and the carbon life each sheet claims against the service cycle NSF certified (about half); SVG of the three ways makers build a refiner
 - **Links:** up H7 (salt-based-vs-salt-free-water-treatment); across carbon-filter-and-water-softener-together, carbon-filter-before-water-softener, how-chloramine-affects-a-water-softener, chlorine-taste-after-water-softener, standard-vs-chlorine-resistant-softener-resin, what-nsf-ansi-44-means; guides ecowater-water-softener-review, best-water-softener-and-filter-combos, ecopure-water-softener-review; in from ecowater-water-softener-review, carbon-filter-before-water-softener, H7
 
+### 382. Sand and Sediment in Well Water: Causes and Fixes ✅ Published — 2026-12-03 — /blog/sand-and-sediment-in-well-water/
+- **Publish in:** Batch Additions 3 (master plan Day 1)
+- **Hub:** H5
+- **Funnel role:** Informational troubleshooting that feeds the sediment filter guide
+- **Search intent:** Why a well delivers sand or silt, and which fix fits each cause
+- **Focus keyword:** `sand in well water`
+- **Meta title:** `Sand in Well Water: 6 Causes and the Fix for Each`
+- **Slug:** `/blog/sand-and-sediment-in-well-water/`
+- **Meta description:** `Sand in well water usually means the well, not the plumbing: poor development, a worn screen or overpumping. Find the cause first, then size the filter.`
+- **Source:** master article plan item 010
+- **Unique angle:** Cause-by-timing table and SVG decision chain (Wisconsin DNR, Minnesota Dept. of Health, Penn State) that send each sand source to a well-side fix and keep the filter for light sediment from a sound well; SVG cross-section of six entry points
+- **Links:** up H5; across sediment-prefilter-before-a-softener, hard-water-sediment-in-water-heater, black-specks-in-water-after-softener, dissolved-vs-oxidized-iron-in-well-water, well-pump-flow-and-backwashing, why-well-water-chemistry-changes, well-water-treatment-train-order; guide best-sediment-filters-for-well-water; in from sediment-prefilter-before-a-softener, why-well-water-chemistry-changes, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

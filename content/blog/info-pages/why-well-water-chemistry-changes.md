@@ -74,7 +74,7 @@ The causes in the two sections above come and go. These tend to leave the water 
 
 ![Cross-section of a private well showing six causes of well water chemistry change: recharge, drought drawdown, pumping cone, a new well nearby, a cracked casing and road salt or septic seepage](/diagrams/well-water-chemistry-change-causes-cross-section.svg "Seasonal causes swing back; casing, drilling and land-use changes usually do not")
 
-**Nearby drilling, blasting and construction.** A new well next door, road cuts, quarry blasting or large-scale excavation can change the flow paths that feed your well. The first sign is often sediment or cloudiness. Sometimes the water just tastes or stains differently. CDC lists "land disturbances" near the well as a reason to test.
+**Nearby drilling, blasting and construction.** A new well next door, road cuts, quarry blasting or large-scale excavation can change the flow paths that feed your well. The first sign is often sediment or cloudiness. [Sand and sediment in well water](/blog/sand-and-sediment-in-well-water/) covers how to trace it to its source. Sometimes the water just tastes or stains differently. CDC lists "land disturbances" near the well as a reason to test.
 
 **A failing casing, cap or grout seal.** Steel casing corrodes, grout shrinks, and caps crack or get knocked by mowers. Each gives shallow groundwater or surface water a route into the well that bypasses the soil's filtering. The typical signature is a well that was stable for years and now changes after every heavy rain.
 

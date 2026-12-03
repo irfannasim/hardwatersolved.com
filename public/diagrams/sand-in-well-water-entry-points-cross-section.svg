@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-labelledby="swe-title swe-desc">
+<title id="swe-title">Where sand and silt get into a private well: six entry points</title>
+<desc id="swe-desc">Cross-section of a screened well in sand and gravel and an open-hole well in sandstone, numbered at six places sand in well water comes from: poor development, enlarged screen holes, sediment build-up, a sloughing sandstone wall, a cap or casing defect, and overpumping.</desc>
+<defs>
+<pattern id="swe-sand" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#efe2c4"/><circle cx="3" cy="4" r="1.6" fill="#c8a15a"/><circle cx="10" cy="10" r="1.6" fill="#c8a15a"/></pattern>
+<pattern id="swe-gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#e6d3ad"/><circle cx="5" cy="5" r="3.5" fill="#ffffff" stroke="#a8916a" stroke-width="1"/><circle cx="12" cy="12" r="3" fill="#ffffff" stroke="#a8916a" stroke-width="1"/></pattern>
+<pattern id="swe-rock" width="24" height="16" patternUnits="userSpaceOnUse"><rect width="24" height="16" fill="#e7dcc8"/><path d="M0 8 H24 M12 0 V8 M0 16 H24 M4 8 V16" stroke="#cdbb9c" stroke-width="1" fill="none"/></pattern>
+</defs>
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0b2f4a">Where sand and silt get into a private well</text>
+<text x="30" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Two common well types, not to scale. Numbers match the key.</text>
+<rect x="30" y="130" width="450" height="380" fill="#f5efe3"/>
+<rect x="30" y="360" width="215" height="150" fill="url(#swe-sand)"/>
+<rect x="260" y="280" width="220" height="230" fill="url(#swe-rock)"/>
+<line x1="30" y1="130" x2="480" y2="130" stroke="#78716c" stroke-width="2"/>
+<text x="476" y="122" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">Ground</text>
+<rect x="104" y="370" width="72" height="120" fill="url(#swe-gravel)"/>
+<rect x="120" y="104" width="40" height="276" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<rect x="122" y="200" width="36" height="178" fill="#dbeafe"/>
+<rect x="120" y="380" width="40" height="100" fill="#dbeafe" stroke="#3a5a72" stroke-width="3" stroke-dasharray="6 4"/>
+<rect x="122" y="462" width="36" height="18" fill="#c8a15a"/>
+<rect x="118" y="480" width="44" height="6" fill="#3a5a72"/>
+<path class="ln" d="M140 96 V410" fill="none" stroke="#3a5a72" stroke-width="4"/>
+<rect x="129" y="410" width="22" height="40" rx="3" fill="#3a5a72"/>
+<rect x="114" y="94" width="52" height="10" fill="#3a5a72"/>
+<path class="ln" d="M161 140 L166 146 L158 152 L165 158" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<rect x="330" y="104" width="40" height="196" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<rect x="332" y="200" width="36" height="100" fill="#dbeafe"/>
+<path d="M330 300 L326 330 L332 360 L322 390 L330 420 L324 450 L330 490 L370 490 L376 450 L368 420 L378 390 L368 360 L374 330 L370 300 Z" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M350 96 V420" fill="none" stroke="#3a5a72" stroke-width="4"/>
+<rect x="339" y="420" width="22" height="40" rx="3" fill="#3a5a72"/>
+<rect x="324" y="94" width="52" height="10" fill="#3a5a72"/>
+<circle cx="334" cy="372" r="3" fill="#b45309"/>
+<circle cx="338" cy="392" r="3" fill="#b45309"/>
+<circle cx="366" cy="376" r="3" fill="#b45309"/>
+<circle cx="362" cy="398" r="3" fill="#b45309"/>
+<circle cx="342" cy="486" r="3" fill="#b45309"/>
+<circle cx="356" cy="486" r="3" fill="#b45309"/>
+<path class="ln" d="M88 430 H104" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="75" cy="430" r="13" fill="#dc2626"/>
+<text x="75" y="435" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<path class="ln" d="M192 410 H162" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="205" cy="410" r="13" fill="#dc2626"/>
+<text x="205" y="415" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<path class="ln" d="M192 471 H160" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="205" cy="471" r="13" fill="#dc2626"/>
+<text x="205" y="476" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<path class="ln" d="M407 390 H380" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="420" cy="390" r="13" fill="#dc2626"/>
+<text x="420" y="395" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<path class="ln" d="M192 150 H170" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="205" cy="150" r="13" fill="#dc2626"/>
+<text x="205" y="155" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<path class="ln" d="M407 440 H362" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<circle cx="420" cy="440" r="13" fill="#dc2626"/>
+<text x="420" y="445" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="140" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Screened well, sand and gravel</text>
+<text x="352" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Open hole in sandstone</text>
+<text x="500" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Key</text>
+<circle cx="513" cy="121" r="11" fill="#dc2626"/><text x="513" y="126" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="532" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">New well not fully</text>
+<text x="532" y="144" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">developed, or screen</text>
+<text x="532" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">slots too coarse</text>
+<circle cx="513" cy="187" r="11" fill="#dc2626"/><text x="513" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="532" y="192" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Older well: screen holes</text>
+<text x="532" y="210" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">enlarged by incrustation</text>
+<text x="532" y="228" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">or corrosion</text>
+<circle cx="513" cy="253" r="11" fill="#dc2626"/><text x="513" y="258" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="532" y="258" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Fine sediment builds up;</text>
+<text x="532" y="276" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">a shrinking well depth</text>
+<text x="532" y="294" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">is a warning sign</text>
+<circle cx="513" cy="319" r="11" fill="#dc2626"/><text x="513" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="532" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Sandstone hole scoured</text>
+<text x="532" y="342" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">by heavier pumping, so</text>
+<text x="532" y="360" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">sand sloughs off</text>
+<circle cx="513" cy="385" r="11" fill="#dc2626"/><text x="513" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="532" y="390" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Cap or casing defect lets</text>
+<text x="532" y="408" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">surface water in: cloudy</text>
+<text x="532" y="426" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">after heavy rain</text>
+<circle cx="513" cy="451" r="11" fill="#dc2626"/><text x="513" y="456" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="532" y="456" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Pump or fixture drawing</text>
+<text x="532" y="474" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">more than the well was</text>
+<text x="532" y="492" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">built to deliver</text>
+</svg>
