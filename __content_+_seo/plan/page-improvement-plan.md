@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 4 of 15 done (11 open).**
+**Progress: 5 of 15 done (10 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -85,7 +85,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** keep the existing "Culligan Alternatives on Amazon" picks; add none.
   - **Risk:** the lineup and warranty vary by franchise and change often. Every model named must appear on a current Culligan document; no dealer prices unless sourced and dated. Overlaps `culligan-water-softener-cost` and `culligan-water-softener-rental-cost`; keep price detail there, not here.
 
-- [ ] P005 | water-softener-before-or-after-water-heater | Position 6.3 but CTR 0.23% against a 1.08% norm: the seoTitle gives the whole answer ("Before") in the search result, so nobody clicks | 1
+- [x] P005 | water-softener-before-or-after-water-heater | Position 6.3 but CTR 0.23% against a 1.08% norm: the seoTitle gives the whole answer ("Before") in the search result, so nobody clicks | 1 | done 519c09a 2026-12-04
   - **GSC:** 879 impressions, 2 clicks, CTR 0.23%, position 6.31. Query: "water softener before or after water heater" 7 / pos 7.4.
   - **Missing vs intent:** nothing in the content. The problem is the snippet: "Water Softener Before or After the Water Heater? Before" answers the question in the title.
   - **Edits:**
