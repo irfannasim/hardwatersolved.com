@@ -1,14 +1,17 @@
 ---
-title: "EcoWater Water Softener Review: What Each Tier Unlocks"
-seoTitle: "EcoWater Water Softener Review: Smart Features vs Cost"
-seoDescription: "This EcoWater water softener review checks what the Wi-Fi features actually do, what each tier adds, and the warranty conditions that apply to each one."
+title: "EcoWater Water Softener and Refiner Review: What Each Tier Unlocks"
+seoTitle: "EcoWater Water Softener and Refiner Review: Each Tier"
+seoDescription: "EcoWater water softener and refiner review: what each tier adds, what a refiner's carbon does, what HydroLink Plus Wi-Fi does, and each tier's warranty."
 excerpt: "EcoWater sells softeners from a basic timer model to Wi-Fi refiners with built-in carbon, and the jump between tiers buys more than an app: the valve warranty moves from as little as one year to ten. This review maps each series to the features and warranty it adds, shows what HydroLink Plus does and does not do, and explains how EcoWater relates to the retail brands sold under other names."
 date: "2026-10-01"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Reviews"
-featuredImage: "https://images.pexels.com/photos/248528/pexels-photo-248528.jpeg"
-ogImageAlt: "Hand holding a smartphone open to a home management app, the kind of phone alert an EcoWater softener with HydroLink Plus Wi-Fi sends for low salt and excess water use"
+featuredImage: "/diagrams/ecowater-water-softener-review-featured.svg"
+ogImageAlt: "Illustration comparing an EcoWater 3700 Series conditioner tank holding only resin with an EcoWater refiner tank that adds a carbon layer above the resin, with the certified flow and iron rating of each R30 model"
 faqs:
+  - question: "What is an EcoWater water refiner?"
+    answer: "It is an EcoWater softener with coconut-shell carbon added. EcoWater sells its 3700 Series as ECR conditioners, which are softeners, and ERR water refining systems, whose spec sheet says the carbon reduces chlorine taste and odor, extends resin life and removes the need for a separate carbon filter. The resin, regeneration and brine tank work as in a conditioner. On the R30 sheets the refiner is certified at 8 gpm against the conditioner's 11, lists no iron rating, and covers its carbon for use on a municipal water supply."
   - question: "Which EcoWater softeners have Wi-Fi?"
     answer: "On EcoWater's current spec sheets, HydroLink Plus Wi-Fi monitoring is listed on the Compact Series (100, 200 and 300 Boost), the 3700 Series conditioners and the 3700 Series refiners. The 1100 Series uses an electronic timer, and the 1500 and 2800 Series sheets describe demand electronics without listing Wi-Fi. Ask the dealer to confirm the exact model, because features differ between series."
   - question: "What does EcoWater HydroLink Plus actually do?"
@@ -23,7 +26,7 @@ faqs:
     answer: "Both are dealer brands with certified equipment, and both depend heavily on the local dealer. EcoWater's warranty varies more between series, so a fair comparison is the specific EcoWater series quoted against Culligan's specific model, with each one's capacity at the programmed salt dose and its labor terms side by side."
 ---
 
-This **EcoWater water softener review** starts from the thing most quotes skip: EcoWater sells several different series, and the step from one to the next changes far more than the app. On EcoWater's own spec sheets, HydroLink Plus Wi-Fi appears from the Compact and 3700 Series up, and the same step lengthens the valve warranty from one to three years to ten. That warranty jump is the best reason to pay for a higher tier. The phone alerts are useful, but they only notify you; they do not shut anything off.
+This **EcoWater water softener review** starts from the thing most quotes skip: EcoWater sells several different series, from a timer softener up to the 3700 Series refiner with built-in carbon, and the step from one to the next changes far more than the app. On EcoWater's own spec sheets, HydroLink Plus Wi-Fi appears from the Compact and 3700 Series up, and the same step lengthens the valve warranty from one to three years to ten. That warranty jump is the best reason to pay for a higher tier. The phone alerts are useful, but they only notify you; they do not shut anything off.
 
 EcoWater is a dealer brand, part of Berkshire Hathaway's Marmon Group, and publishes no prices, so this review maps what each tier unlocks and leaves the price comparison to two quotes from the same dealer.
 
@@ -52,6 +55,18 @@ EcoWater is a dealer brand, part of Berkshire Hathaway's Marmon Group, and publi
 *"All other parts" carry 5 years on the Compact and 3700 Series. Sources: EcoWater spec sheets 0602982 Rev. A 12/17 (1100), 0602943 Rev. D 11/18 (1500), 7401207 Rev. A 07/24 (2800), 0602936 Rev. B 12/17 (Compact), 0602926 Rev. F 11/18 and 0602927 Rev. B 02/17 (3700 conditioners), 0602978 Rev. H 7/23 (3700 refiner).*
 
 ![Chart of EcoWater water softener tiers from the 1100 timer model to the 3700 refiner, showing the valve body warranty and smart features each tier adds](/diagrams/ecowater-softener-tiers-smart-features-and-warranty-ladder.svg "The step that adds Wi-Fi is also the step that adds a 10-year valve warranty")
+
+## EcoWater Refiner vs EcoWater Softener
+
+An EcoWater **refiner** is an EcoWater softener with activated carbon added. EcoWater sells its 3700 Series as two families: ECR "conditioners", which are softeners, and ERR "water refining systems". The ERR3702 spec sheet (0602978 Rev. H, 7/23) describes the extra part as "Coconut-Shell Carbon with Lifetime Warranty" that "reduces chlorine taste and odor, extends resin life and eliminates the need for a separate carbon filter and filter changes." The resin bed, counter-current regeneration, brine tank and demand meter are the same as in a conditioner. The Compact Series has a refiner too, the 300 Refiner Boost.
+
+Comparing the R30 refiner with the R30 conditioner, which share a 47 lb resin bed, three lines on the sheets differ:
+
+- **Flow:** the refiner is certified at 8 gpm, the conditioner at 11.
+- **Iron:** the conditioner lists 12 ppm of clear-water iron; the refiner sheet gives no iron rating.
+- **Where the carbon applies:** the refiner's media warranty covers the carbon "to reduce chlorine taste and odor from a municipal water supply."
+
+So a refiner earns its place on chlorinated city water where you want chlorine taste reduced at every tap. On a well, or where flow matters most, ask about the conditioner. The full side-by-side, including how long the carbon is rated to last, is in [water refiner vs water softener](/blog/water-refiner-vs-water-softener/).
 
 ## What HydroLink Plus Actually Does
 

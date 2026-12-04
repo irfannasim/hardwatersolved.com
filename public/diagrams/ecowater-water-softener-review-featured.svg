@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ewr-title ewr-desc">
+<title id="ewr-title">EcoWater conditioner vs EcoWater refiner</title>
+<desc id="ewr-desc">Illustration comparing two EcoWater 3700 Series R30 units from their spec sheets: the ECR conditioner tank holds only softening resin and is certified at 11 gpm with a 12 ppm iron rating; the ERR refiner tank adds a layer of coconut-shell carbon above the same resin for chlorine taste and odor, is certified at 8 gpm and lists no iron rating.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="66" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">EcoWater softener or refiner?</text>
+<text x="600" y="106" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">A refiner is the same softener with carbon added</text>
+<rect class="box" x="380" y="140" width="90" height="230" rx="36" fill="#ecfeff" stroke="#0e7490" stroke-width="4"/>
+<text x="425" y="268" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0e7490">Resin</text>
+<rect class="box" x="730" y="140" width="90" height="230" rx="36" fill="#ecfeff" stroke="#7c3aed" stroke-width="4"/>
+<path d="M734 230 L816 230 L816 176 Q816 144 775 144 Q734 144 734 176 Z" fill="#334155"/>
+<text x="775" y="308" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0e7490">Resin</text>
+<text x="860" y="196" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#334155">carbon</text>
+<text x="425" y="414" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Conditioner (ECR)</text>
+<text x="775" y="414" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#7c3aed">Refiner (ERR)</text>
+<text x="425" y="456" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">11 gpm certified</text>
+<text x="775" y="456" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">8 gpm certified</text>
+<text x="425" y="492" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">Iron: 12 ppm</text>
+<text x="775" y="492" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">Iron: not rated</text>
+<text x="425" y="528" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">No chlorine claim</text>
+<text x="775" y="528" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">Chlorine taste, odor</text>
+<text x="600" y="588" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">3700 Series R30 spec sheets, same 47 lb resin bed</text>
+</svg>
