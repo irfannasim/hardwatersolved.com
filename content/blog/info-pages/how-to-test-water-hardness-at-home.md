@@ -1,10 +1,10 @@
 ---
 title: "How to Test Water Hardness at Home"
-seoTitle: "How to Test Water Hardness at Home: 3 Proven Methods"
-seoDescription: "How to test water hardness at home three ways — strips, a titration kit, or your utility report. Plus the sampling mistake that makes most home results useless."
+seoTitle: "How to Test Water Hardness at Home: 3 Methods Compared"
+seoDescription: "Hard water testing at home, three ways: test strips, a titration drop kit or your utility's report. How accurate each is, and sampling mistakes to avoid."
 excerpt: "Most home hardness tests fail on technique, not on the kit. Here are the three ways to get a number, what each one is actually accurate to, and where in the house to draw the sample."
 date: "2026-09-07"
-updatedDate: "2026-09-25"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Water Testing"
 featuredImage: "https://images.pexels.com/photos/11066339/pexels-photo-11066339.jpeg"
@@ -49,7 +49,7 @@ The fastest option and accurate enough for most purposes.
 
 Four things that quietly ruin strip results: wet hands when you pull a strip from the bottle (the whole batch reacts), leaving the cap off, storing them in a humid bathroom, and using a bottle more than a year old. If your strips have been open a while and the reading looks implausibly low, that's usually why.
 
-Strips read in bands — commonly 0, 25, 50, 120, 250, 425 ppm — so a result is a range, not a point. That's fine for telling soft from hard. It's not fine for telling 8 gpg from 12 gpg, which is a meaningful difference when it comes to sizing.
+Strips read in bands — commonly 0, 25, 50, 120, 250, 425 ppm — so a result is a range, not a point. That's fine for telling soft from hard. It's not fine for telling 8 gpg from 12 gpg, which is a meaningful difference when it comes to sizing. Strips and drop kits are tested side by side in [hardness test strips vs drop test kits](/blog/hardness-test-strips-vs-drop-test-kits/).
 
 ![Person filling a drinking glass at a modern kitchen sink for a water hardness sample](https://images.pexels.com/photos/6853432/pexels-photo-6853432.jpeg)
 
@@ -61,7 +61,7 @@ You get a vial and a bottle of indicator solution. Fill the vial to the marked l
 
 Two habits make the difference. Count out loud, because it's easy to lose track around drop twelve. And hold the dropper vertically — a tilted dropper produces larger drops and inflates your reading by 10–20 percent.
 
-This is the method to use if you're deciding on equipment. The difference between 9 and 13 gpg changes both the capacity you need and the salt you'll use every year, and a strip simply cannot resolve it.
+This is the method to use if you're deciding on equipment. The difference between 9 and 13 gpg changes both the capacity you need and the salt you'll use every year, and a strip simply cannot resolve it. When a home kit is enough and when a certified lab is worth paying for is covered in [home water test vs lab test](/blog/home-water-test-vs-lab-test/).
 
 ## Method 3: Your Utility's Water Quality Report
 
@@ -75,7 +75,7 @@ Two caveats worth knowing before you rely on it:
 
 **It won't be in grains per gallon.** Reports use mg/L as calcium carbonate. Divide by 17.1 to convert, so 171 mg/L becomes 10 gpg.
 
-Private well owners have no report to fall back on. The [CDC's guidance on home water treatment](https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html) is direct about the order of operations: test first, then choose treatment based on what the test shows.
+Private well owners have no report to fall back on. The [CDC's guidance on home water treatment](https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html) is direct about the order of operations: test first, then choose treatment based on what the test shows. Where on a well system to draw the sample, and why one reading is not enough, is in [how to test well water hardness](/blog/how-to-test-well-water-hardness/).
 
 ## The Sampling Mistakes That Ruin Results
 
