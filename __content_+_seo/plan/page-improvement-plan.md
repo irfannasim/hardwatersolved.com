@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 8 of 15 done (7 open).**
+**Progress: 9 of 15 done (6 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -132,7 +132,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** keep the existing three; add none. B0GMYSW7MG is one of them; it was matched on 2026-12-04, but its manufacturer and warranty details stay off the page (see P006).
   - **Risk:** if the production pages differ from the staging copies, any spec quoted from staging must be re-checked or removed.
 
-- [ ] P009 | best-budget-water-softeners | Position 16.4 on 1,135 impressions; searchers say "affordable" and "cheap", the page says neither, and it ranks 55–60 for "affordable water softener" | 2
+- [x] P009 | best-budget-water-softeners | Position 16.4 on 1,135 impressions; searchers say "affordable" and "cheap", the page says neither, and it ranks 55–60 for "affordable water softener" | 2 | done 09705f9 2026-12-04
   - **GSC:** 1,135 impressions, 3 clicks, CTR 0.26%, position 16.39. Queries (inferred): "affordable top water refiners" 172 / pos 4.3; "affordable water softeners" 33 / 60.5; "affordable water softener" 27 / 55.6; "best budget water softener" 26 / 8.4; "cheapest water softener" 13 / 13.4.
   - **Missing vs intent:** "affordable" does not appear on the page. Inbound links: 2.
   - **Edits:**
