@@ -3614,6 +3614,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** The whole WaterBoss owner's-manual troubleshooting table, E1 to E5 included, sorted into owner checks and HelpLine jobs; the display used as the diagnostic tool (waterMizer leak check and an SVG of the numbered regeneration readout)
 - **Links:** up H4; across water-softener-error-code-or-blank-display, water-softener-stuck-in-regeneration, water-softener-salt-bridge, how-to-clean-a-water-softener-brine-tank, brine-tank-full-of-water-or-overflowing, water-softener-drain-line-requirements, sediment-prefilter-before-a-softener, water-softener-resin-fouling, iron-filter-before-water-softener, how-to-read-a-water-softener-warranty; guide waterboss-water-softener-review; in from water-softener-error-code-or-blank-display, water-softener-salt-types-compared, H4
 
+### 396. Aquasure Harmony Troubleshooting: Aquatrol Settings and Faults ✅ Published — 2026-12-04 — /blog/aquasure-harmony-troubleshooting/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H4
+- **Funnel role:** Support for owners of an Aquasure Harmony (brand troubleshooting)
+- **Search intent:** Programming the Aquatrol control and fixing the Harmony's common faults
+- **Focus keyword:** `aquasure harmony troubleshooting`
+- **Meta title:** `Aquasure Harmony Troubleshooting: Aquatrol Settings & Faults`
+- **Slug:** `/blog/aquasure-harmony-troubleshooting/`
+- **Meta description:** `Aquasure Harmony troubleshooting from the owner's manual: the 8 Aquatrol screens, two defaults that cause trouble, RESET, and the 10 faults sorted.`
+- **Source:** master article plan item 025
+- **Unique angle:** SVG map of the eight Aquatrol screens with their factory defaults; flags two defaults that look like faults (Timer mode with a 72-hour override, and the SET-8 brine fill default against the manual's own 6, 8 and 10 minute table); sorts the manual's ten-row fault table into owner checks and Aquasure or installer jobs
+- **Links:** up H4; across how-to-set-hardness-on-a-water-softener, water-softener-settings-calculator, water-softener-error-code-or-blank-display, metered-vs-timer-based-water-softeners, what-time-should-a-water-softener-regenerate, water-softener-keeps-losing-settings, water-softener-salt-bridge, brine-tank-full-of-water-or-overflowing; guide aquasure-harmony-review; in from how-to-set-hardness-on-a-water-softener, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

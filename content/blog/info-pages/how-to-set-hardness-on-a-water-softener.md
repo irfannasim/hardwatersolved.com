@@ -97,7 +97,7 @@ Button names differ, but most residential valves keep hardness in an installer m
 | **Pentair whole-house softening system** (retail model) | In the installer level, **SCROLL** past unit size to "WATER HARD: 20 GRN" and set it with the arrows (range 1 to 99) | Salt level, time of day, then an optional advanced menu with regeneration time (2 a.m. default), reserve and day override |
 | **Controls set up by gallons instead of hardness** | Some sellers configure the control to ask for gallons between regenerations. You then do the division yourself: usable capacity ÷ hardness, minus a reserve | Day override and regeneration time |
 
-That last row matters for the units problem. A valve that takes gallons has no hardness field at all. The same mistake happens in your calculation instead. Dividing 24,000 grains by 342 instead of by 20 gives you 70 gallons just as surely as typing 342 into the valve.
+That last row matters for the units problem. A valve that takes gallons has no hardness field at all. The Aquasure Harmony's Aquatrol control is one of these: its [SET-3 C-U screen](/blog/aquasure-harmony-troubleshooting/) asks for gallons between regenerations. The same mistake happens in your calculation instead. Dividing 24,000 grains by 342 instead of by 20 gives you 70 gallons just as surely as typing 342 into the valve.
 
 Other families, such as Fleck and Autotrol controls, use their own button combinations and may split settings between a user menu and a master menu. Their manuals list them. Do not guess key combinations on a master menu. Some of those screens change cycle times and capacity, not just hardness.
 

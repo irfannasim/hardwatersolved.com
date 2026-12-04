@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ahf-title ahf-desc">
+<title id="ahf-title">Aquasure Harmony troubleshooting: the Aquatrol control display</title>
+<desc id="ahf-desc">Illustration of an Aquatrol softener control display reading 11:30 and SET- 1TIME, the first programming screen, above the four buttons the Aquasure Harmony manual names: Settings, Up, Down and Cycle.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="74" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Aquasure Harmony troubleshooting</text>
+<text x="600" y="116" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">Aquatrol settings first, then the fault table</text>
+<rect x="320" y="156" width="560" height="404" rx="20" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<rect class="box" x="370" y="190" width="460" height="170" rx="12" fill="#0b2f4a" stroke="#3a5a72" stroke-width="3"/>
+<text x="600" y="258" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="bold" text-anchor="middle" fill="#a5f3fc">11:30</text>
+<text x="600" y="328" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" text-anchor="middle" fill="#ffffff">SET- 1TIME</text>
+<rect class="box" x="358" y="398" width="110" height="64" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="3"/>
+<text x="413" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Settings</text>
+<rect class="box" x="482" y="398" width="110" height="64" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="3"/>
+<text x="537" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Up</text>
+<rect class="box" x="606" y="398" width="110" height="64" rx="10" fill="#ffffff" stroke="#0b2f4a" stroke-width="3"/>
+<text x="661" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Down</text>
+<rect class="box" x="730" y="398" width="110" height="64" rx="10" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="785" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0e7490">Cycle</text>
+<text x="600" y="520" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">Settings + Up together opens the menu</text>
+</svg>

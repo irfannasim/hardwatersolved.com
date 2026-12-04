@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" width="760" height="700" role="img" aria-labelledby="aqm-title aqm-desc">
+<title id="aqm-title">Aquasure Harmony Aquatrol programming menu, SET-1 to SET-8, with factory defaults</title>
+<desc id="aqm-desc">Map of the eight Aquatrol control screens on an Aquasure Harmony softener: the owner sets time, regeneration mode and gallons in SET-1 to SET-3, while SET-4 to SET-8 hold the factory regeneration time and cycle minutes, which run backwash, brine draw, rapid rinse and brine fill in that order.</desc>
+<defs><marker id="aqm-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52697a"/></marker></defs>
+<rect width="760" height="700" fill="#ffffff"/>
+<text x="380" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Aquatrol menu: Settings + Up together opens SET-1</text>
+<text x="380" y="62" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Settings button accepts and moves on. Cycle button saves and returns to service.</text>
+<text x="40" y="94" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0e7490">You set these (SET-1 to SET-3)</text>
+<rect class="box" x="40" y="104" width="680" height="48" rx="6" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<rect class="box" x="48" y="111" width="132" height="34" rx="4" fill="#0b2f4a"/>
+<text x="114" y="133" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET- 1TIME</text>
+<text x="196" y="133" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Time of day</text>
+<text x="540" y="124" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">12:00</text>
+<text x="540" y="142" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">24-hour clock</text>
+<rect class="box" x="40" y="160" width="680" height="48" rx="6" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<rect class="box" x="48" y="167" width="132" height="34" rx="4" fill="#0b2f4a"/>
+<text x="114" y="189" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET- 2TYPE</text>
+<text x="196" y="189" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Regeneration mode: T, M or TM</text>
+<text x="540" y="180" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">T (Timer)</text>
+<text x="540" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">manual recommends TM</text>
+<rect class="box" x="40" y="216" width="680" height="48" rx="6" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<rect class="box" x="48" y="223" width="132" height="34" rx="4" fill="#0b2f4a"/>
+<text x="114" y="245" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET-3 C-U</text>
+<text x="196" y="245" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Unit (GAL, L, M3), then gallons</text>
+<text x="540" y="236" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">01000 GAL</text>
+<text x="540" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">hidden in Timer mode</text>
+<text x="40" y="294" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#52697a">Factory preset: the manual says keep these (SET-4 to SET-8)</text>
+<rect class="box" x="40" y="304" width="680" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect class="box" x="48" y="311" width="132" height="34" rx="4" fill="#52697a"/>
+<text x="114" y="333" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET-4 T-H</text>
+<text x="196" y="333" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Regeneration time, hours override</text>
+<text x="540" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">02:00</text>
+<text x="540" y="342" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">H-072 Timer, H-OFF meter</text>
+<rect class="box" x="40" y="360" width="680" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect class="box" x="48" y="367" width="132" height="34" rx="4" fill="#52697a"/>
+<text x="114" y="389" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET-5 -BW-</text>
+<text x="196" y="389" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Backwash time, minutes</text>
+<text x="540" y="389" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">015</text>
+<rect class="box" x="40" y="416" width="680" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect class="box" x="48" y="423" width="132" height="34" rx="4" fill="#52697a"/>
+<text x="114" y="445" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET-6 -BD-</text>
+<text x="196" y="445" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Brine draw time, minutes</text>
+<text x="540" y="445" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">060</text>
+<rect class="box" x="40" y="472" width="680" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect class="box" x="48" y="479" width="132" height="34" rx="4" fill="#52697a"/>
+<text x="114" y="501" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET-7 -RR-</text>
+<text x="196" y="501" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Rapid rinse time, minutes</text>
+<text x="540" y="501" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">010</text>
+<rect class="box" x="40" y="528" width="680" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect class="box" x="48" y="535" width="132" height="34" rx="4" fill="#52697a"/>
+<text x="114" y="557" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">SET-8 -BF-</text>
+<text x="196" y="557" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Brine fill time, minutes</text>
+<text x="540" y="548" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">012</text>
+<text x="540" y="566" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7c3aed">table: 6, 8 or 10 by model</text>
+<text x="40" y="614" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">During a regeneration, SET-5 to SET-8 run in this order:</text>
+<rect class="box" x="40" y="628" width="110" height="46" rx="6" fill="#f5f5f4" stroke="#78716c" stroke-width="2"/>
+<text x="95" y="656" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">BW 15 min</text>
+<rect class="box" x="180" y="628" width="110" height="46" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="235" y="656" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">BD 60 min</text>
+<rect class="box" x="320" y="628" width="110" height="46" rx="6" fill="#f5f5f4" stroke="#78716c" stroke-width="2"/>
+<text x="375" y="656" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">RR 10 min</text>
+<rect class="box" x="460" y="628" width="110" height="46" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="515" y="656" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">BF 12 min</text>
+<rect class="box" x="600" y="628" width="120" height="46" rx="6" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<text x="660" y="656" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0e7490">Service</text>
+<line class="ln" x1="153" y1="651" x2="176" y2="651" stroke="#52697a" stroke-width="3" marker-end="url(#aqm-ar)"/>
+<line class="ln" x1="293" y1="651" x2="316" y2="651" stroke="#52697a" stroke-width="3" marker-end="url(#aqm-ar)"/>
+<line class="ln" x1="433" y1="651" x2="456" y2="651" stroke="#52697a" stroke-width="3" marker-end="url(#aqm-ar)"/>
+<line class="ln" x1="573" y1="651" x2="596" y2="651" stroke="#52697a" stroke-width="3" marker-end="url(#aqm-ar)"/>
+</svg>

@@ -171,6 +171,7 @@ This article is the starting point for softener mechanical faults on this site. 
 | EcoWater error code, salt message or HydroLink alert | [EcoWater water softener troubleshooting](/blog/ecowater-water-softener-troubleshooting/) |
 | RainSoft EC5 showing LOW SALT, NO SALT or MOTOR/SWITCH | [RainSoft EC5 troubleshooting](/blog/rainsoft-water-softener-troubleshooting/) |
 | WaterBoss showing E1 to E5, or hard water and brine faults | [WaterBoss water softener troubleshooting](/blog/waterboss-water-softener-troubleshooting/) |
+| Aquasure Harmony (Aquatrol control) settings or faults | [Aquasure Harmony troubleshooting](/blog/aquasure-harmony-troubleshooting/) |
 | Breaker or GFCI keeps tripping | [Water softener tripping a breaker or GFCI](/blog/water-softener-tripping-breaker-or-gfci/) |
 | Grinding, humming or hissing | [Water softener making noise](/blog/water-softener-making-noise/) |
 | Water weeping from the valve body | [Leaking at the control head](/blog/water-softener-leaking-at-control-head/) |
