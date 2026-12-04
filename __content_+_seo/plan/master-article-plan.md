@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 22 of 28 done (6 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 23 of 28 done (5 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -124,7 +124,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: one calendar for a whole train (sediment, iron filter, neutralizer, softener, carbon, UV). water-softener-maintenance-schedule covers the softener only.
   - Links to: water-softener-maintenance-schedule, well-water-treatment-train-order, uv-water-system-maintenance (019), acid-neutralizer-maintenance (013). From: water-softener-maintenance-schedule, well-water-treatment-train-order.
   - Sources: the makers' manuals already cited for each stage.
-- [ ] 024 | waterboss-water-softener-troubleshooting | WaterBoss Softener Troubleshooting: Settings, Brine and Sediment Faults | Troubleshooting (brand) | NOEVID (WaterBoss review) | none (Model 900 ASIN not verified) | NOEVID
+- [x] 024 | waterboss-water-softener-troubleshooting | WaterBoss Softener Troubleshooting: Settings, Brine and Sediment Faults | Troubleshooting (brand) | NOEVID (WaterBoss review) | none (Model 900 ASIN not verified) | NOEVID | done e5a4016 2026-12-04
   - Intent: WaterBoss-specific settings, sediment and brine faults. The review covers buying, not fixing.
   - Links to: water-softener-not-using-salt, water-softener-error-code-or-blank-display; guide: waterboss-water-softener-review. From: water-softener-not-using-salt.
   - Sources: WaterBoss owner's manual (already cited).
