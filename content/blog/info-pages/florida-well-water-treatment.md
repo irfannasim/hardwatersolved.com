@@ -126,7 +126,7 @@ UV is the last whole-house stage if the coliform test was positive, because iron
 
 ## What This Order Cannot Fix
 
-- **Salty or brackish water.** USGS says that near Florida's east and west coasts, dissolved solids in the Upper Floridan rise where fresh groundwater mixes with saltwater. An iron filter and a softener do not remove that salt. If your total dissolved solids or chloride result is high, discuss it with the lab or a water treatment professional before buying this train.
+- **Salty or brackish water.** USGS says that near Florida's east and west coasts, dissolved solids in the Upper Floridan rise where fresh groundwater mixes with saltwater. An iron filter and a softener do not remove that salt. If your total dissolved solids or chloride result is high, discuss it with the lab or a water treatment professional before buying this train, and see [salty-tasting well water](/blog/salty-tasting-well-water/) for how to tell saltwater intrusion from softener brine.
 - **Contaminants that cause no smell or stain.** This train is built for sulfur, iron, hardness and color. It does not replace the yearly bacteria and nitrate tests Florida DOH recommends, or any test your county health department suggests for local concerns.
 - **Water that changes over time.** Drought, heavy pumping or a new pump setting can change what a well delivers. Retest after any change in taste, odor or color, as Florida DOH advises. Common causes are covered in [why well water chemistry changes](/blog/why-well-water-chemistry-changes/).
 

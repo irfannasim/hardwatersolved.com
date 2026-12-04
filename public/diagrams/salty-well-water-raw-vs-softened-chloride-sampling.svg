@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="swc-title swc-desc">
+<title id="swc-title">Salty well water: where to take the raw and softened samples and how to read the chloride pair</title>
+<desc id="swc-desc">Plumbing line from the well and pressure tank to a raw sample tap, the water softener and a softened cold tap, followed by four outcomes that compare chloride in the raw and softened samples to tell source chloride from softener brine.</desc>
+<defs>
+<marker id="swc-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker>
+<marker id="swc-arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+</defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Two samples, one comparison: chloride raw vs softened</text>
+<rect class="box" x="30" y="80" width="110" height="64" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="85" y="118" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Well</text>
+<rect class="box" x="180" y="80" width="120" height="64" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="240" y="108" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Pressure</text>
+<text x="240" y="127" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">tank</text>
+<rect class="box" x="410" y="80" width="120" height="64" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="470" y="108" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Water</text>
+<text x="470" y="127" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">softener</text>
+<path class="ln" d="M140 112 L174 112" fill="none" stroke="#c2410c" stroke-width="5" marker-end="url(#swc-arr)"/>
+<path class="ln" d="M300 112 L404 112" fill="none" stroke="#c2410c" stroke-width="5" marker-end="url(#swc-arr)"/>
+<path class="ln" d="M530 112 L634 112" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#swc-arr2)"/>
+<text x="690" y="117" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">House</text>
+<path class="ln" d="M352 112 L352 168" fill="none" stroke="#c2410c" stroke-width="3"/>
+<path class="ln" d="M582 112 L582 168" fill="none" stroke="#0e7490" stroke-width="3"/>
+<rect class="box" x="272" y="172" width="160" height="58" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="352" y="197" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#c2410c">Sample A: raw</text>
+<text x="352" y="217" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">before the softener</text>
+<rect class="box" x="502" y="172" width="160" height="58" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+<text x="582" y="197" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0e7490">Sample B: softened</text>
+<text x="582" y="217" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">kitchen cold tap</text>
+<text x="380" y="270" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#52697a">Ask the lab for chloride, sodium, sulfate, TDS and hardness on both</text>
+<rect class="box" x="30" y="292" width="340" height="132" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="46" y="320" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">1. A high, B about the same</text>
+<text x="46" y="346" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Chloride is in the well water.</text>
+<text x="46" y="368" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">The softener passes it through.</text>
+<text x="46" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Find the source</text>
+<rect class="box" x="390" y="292" width="340" height="132" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="406" y="320" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">2. A normal, B much higher</text>
+<text x="406" y="346" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Chloride was added after the well.</text>
+<text x="406" y="368" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Brine is reaching the taps.</text>
+<text x="406" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed">Fix the softener</text>
+<rect class="box" x="30" y="440" width="340" height="132" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="46" y="468" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">3. A high, B higher still</text>
+<text x="46" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Both at once: salty source and</text>
+<text x="46" y="516" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">brine carry-over on top.</text>
+<text x="46" y="546" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Fix the softener, then the source</text>
+<rect class="box" x="390" y="440" width="340" height="132" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="406" y="468" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">4. Both normal, taste remains</text>
+<text x="406" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Check sulfate and TDS, or resample</text>
+<text x="406" y="516" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">B right after a regeneration.</text>
+<text x="406" y="546" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#3a5a72">Retest at the right moment</text>
+</svg>

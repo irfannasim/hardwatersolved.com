@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="stf-title stf-desc">
+<title id="stf-title">Salty-tasting well water: source chloride or softener brine?</title>
+<desc id="stf-desc">Illustration of a glass of well water between two possible causes of a salty taste: chloride already in the well water, and brine from a water softener reaching the tap.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="76" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Salty-tasting well water</text>
+<text x="600" y="120" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="middle" fill="#52697a">In the well, or added by the softener?</text>
+<path d="M520 230 L680 230 L662 540 L538 540 Z" fill="#ffffff" stroke="#3a5a72" stroke-width="4"/>
+<path d="M528 300 L672 300 L662 536 L538 536 Z" fill="#dbeafe"/>
+<text x="600" y="430" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#0b2f4a">chloride</text>
+<rect class="box" x="252" y="250" width="220" height="104" rx="16" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="362" y="292" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#c2410c">In the well</text>
+<text x="362" y="326" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">source chloride</text>
+<rect class="box" x="728" y="250" width="220" height="104" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="838" y="292" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#7c3aed">From softener</text>
+<text x="838" y="326" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">brine carry-over</text>
+<path class="ln" d="M472 330 L522 380" fill="none" stroke="#c2410c" stroke-width="5"/>
+<path class="ln" d="M728 330 L678 380" fill="none" stroke="#7c3aed" stroke-width="5"/>
+<rect class="box" x="267" y="390" width="190" height="56" rx="28" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="362" y="427" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" fill="#0b2f4a">Raw sample</text>
+<rect class="box" x="733" y="390" width="210" height="56" rx="28" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="838" y="427" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" fill="#0b2f4a">Softened sample</text>
+</svg>

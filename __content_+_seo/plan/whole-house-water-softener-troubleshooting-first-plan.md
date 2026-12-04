@@ -3575,6 +3575,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Decision table and SVG chart from UGA, EPA, NDSU, Penn State and Minnesota Health: chemical, fuel and sewage odors go straight to the health department and a lab; musty, earthy and fishy odors get four checks in order (drain, fixtures, plumbing and softener, then pressure tank or well) before any treatment
 - **Links:** up H5; across sulfur-smell-after-water-softener, brine-tank-smells, how-to-sanitize-a-water-softener, iron-bacteria-in-well-water, why-well-water-chemistry-changes, can-a-water-softener-remove-tannins, water-test-panel-before-treatment, shock-chlorination-and-water-softener, how-well-water-chlorination-systems-work, well-water-treatment-train-order; guide best-carbon-prefilters-for-water-softeners; in from sulfur-smell-after-water-softener, brine-tank-smells, H5
 
+### 393. Salty-Tasting Well Water: Chloride, Saltwater Intrusion or the Softener? ✅ Published — 2026-12-04 — /blog/salty-tasting-well-water/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H5
+- **Funnel role:** Informational diagnosis that leads to the RO guide when the chloride is in the source
+- **Search intent:** Why well water tastes salty, and whether the cause is the aquifer, road salt or the softener
+- **Focus keyword:** `salty tasting well water`
+- **Meta title:** `Salty-Tasting Well Water: 2 Samples That Find the Cause`
+- **Slug:** `/blog/salty-tasting-well-water/`
+- **Meta description:** `Salty-tasting well water is chloride from the aquifer, road salt or softener brine. Two lab samples, raw and softened, show which one you need to fix.`
+- **Source:** master article plan item 022
+- **Unique angle:** Chloride, not sodium, is the marker: a working softener adds sodium but no chloride, so raw against softened chloride (plus sulfate, TDS and hardness) separates source chloride from brine carry-over; each source matched to timing clues from USGS, EPA and four state agencies; SVG of saltwater upconing
+- **Links:** up H5; across why-softened-water-tastes-salty, sodium-in-softened-water, how-does-a-whole-house-water-softener-work, home-water-test-vs-lab-test, why-well-water-chemistry-changes, florida-well-water-treatment, reverse-osmosis-and-water-softener-together; guide best-ro-systems-to-pair-with-a-water-softener; in from why-softened-water-tastes-salty, florida-well-water-treatment, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

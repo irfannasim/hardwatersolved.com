@@ -64,7 +64,7 @@ If you genuinely do have very hard water and want the sodium figure down, the an
 
 Start with fault 5. It takes two minutes and it tells you whether to open the softener at all.
 
-**The bypass test.** Put the unit in bypass, run a cold tap until the standing water is cleared, and taste. Salty in bypass means the softener is innocent — the salinity is in the source. On a well that points at road salt intrusion, a saline aquifer or seawater intrusion in coastal areas; on a municipal supply it points at the utility. Either way it is a water testing problem, not a softener problem, and [a certified laboratory test rather than a home kit](/blog/home-water-test-vs-lab-test/) is the right next step because you need chloride and sodium as actual numbers.
+**The bypass test.** Put the unit in bypass, run a cold tap until the standing water is cleared, and taste. Salty in bypass means the softener is innocent — the salinity is in the source. On a well that points at road salt intrusion, a saline aquifer or seawater intrusion in coastal areas ([salty-tasting well water](/blog/salty-tasting-well-water/) shows how to tell them apart); on a municipal supply it points at the utility. Either way it is a water testing problem, not a softener problem, and [a certified laboratory test rather than a home kit](/blog/home-water-test-vs-lab-test/) is the right next step because you need chloride and sodium as actual numbers.
 
 If the taste disappears in bypass, continue.
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="cup-title cup-desc">
+<title id="cup-title">Saltwater intrusion at a coastal well: lateral encroachment and upconing</title>
+<desc id="cup-desc">Cross-section of a coastal aquifer with fresh groundwater lying above saltwater, a transition zone between them, saltwater moving inland from the sea and rising in a cone beneath a pumping well, the two ways a coastal well turns salty.</desc>
+<defs>
+<marker id="cup-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#dc2626"/></marker>
+<marker id="cup-arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+</defs>
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="380" y="38" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">How a coastal well turns salty</text>
+<path d="M30 140 L560 140 L600 170 L730 170 L730 470 L30 470 Z" fill="#dbeafe"/>
+<path d="M560 140 L600 170 L730 170 L730 140 Z" fill="#bfdbfe"/>
+<path d="M30 140 L560 140 L600 170 L730 170" fill="none" stroke="#3a5a72" stroke-width="2"/>
+<path d="M30 470 L30 400 C200 395 260 330 300 330 C340 330 380 380 480 330 C560 290 640 240 730 220 L730 470 Z" fill="#fecaca"/>
+<path class="ln" d="M30 400 C200 395 260 330 300 330 C340 330 380 380 480 330 C560 290 640 240 730 220" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="294" y="80" width="12" height="262" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<rect class="box" x="246" y="62" width="108" height="34" rx="6" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="300" y="84" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Pumping well</text>
+<text x="640" y="160" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Sea</text>
+<text x="80" y="128" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Land surface</text>
+<rect class="box" x="60" y="190" width="180" height="58" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="150" y="215" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0e7490">Fresh groundwater</text>
+<text x="150" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">lighter, sits on top</text>
+<rect class="box" x="560" y="390" width="150" height="58" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="635" y="415" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Saltwater</text>
+<text x="635" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">denser, underneath</text>
+<path class="ln" d="M300 384 L300 352" fill="none" stroke="#dc2626" stroke-width="5" marker-end="url(#cup-arr)"/>
+<rect class="box" x="60" y="420" width="196" height="40" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="158" y="445" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">1. Upconing under well</text>
+<path class="ln" d="M256 436 L292 400" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<path class="ln" d="M600 300 L500 340" fill="none" stroke="#dc2626" stroke-width="5" marker-end="url(#cup-arr)"/>
+<rect class="box" x="470" y="230" width="196" height="40" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="568" y="255" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2. Moves inland</text>
+<rect class="box" x="350" y="416" width="170" height="40" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path class="ln" d="M430 416 L425 364" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="435" y="441" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Transition zone</text>
+<path class="ln" d="M150 248 L150 290" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#cup-arr2)"/>
+<text x="166" y="285" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">recharge from rain</text>
+<text x="380" y="500" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Schematic, not to scale. Based on USGS Circular 1262.</text>
+</svg>

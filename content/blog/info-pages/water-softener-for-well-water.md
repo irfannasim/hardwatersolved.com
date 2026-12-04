@@ -170,6 +170,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 **Other problems softeners don't fix**
 - [Sulfur smell after a water softener](/blog/sulfur-smell-after-water-softener/)
 - [Musty, earthy or fishy well water: non-sulfur odors traced](/blog/well-water-musty-or-earthy-smell/)
+- [Salty-tasting well water: chloride, saltwater intrusion or the softener?](/blog/salty-tasting-well-water/)
 - [Florida well water: sulfur, iron and hardness together](/blog/florida-well-water-treatment/)
 - [Reading pH and hardness together](/blog/interpreting-ph-and-hardness-together/)
 
