@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 5 of 15 done (10 open).**
+**Progress: 6 of 15 done (9 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -98,7 +98,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
 
 ## Batch 2
 
-- [ ] P006 | whirlpool-water-softener-review | Position 10.5 on 1,643 impressions; the page answers "who makes it" well but its H1 is 99 characters, no section answers "are they any good", and it has one inbound link | 2
+- [x] P006 | whirlpool-water-softener-review | Position 10.5 on 1,643 impressions; the page answers "who makes it" well but its H1 is 99 characters, no section answers "are they any good", and it has one inbound link | 2 | done 4d6380f 2026-12-04
   - **GSC:** 1,643 impressions, 14 clicks, CTR 0.85%, position 10.46. Queries (inferred): "whirlpool water softener" 324 / pos 17.1; "whirlpool water softener reviews" 53 / 11.1; "are whirlpool water softeners any good" 20 / 8.5; "who makes whirlpool water softeners" 13 / 8.4.
   - **Missing vs intent:** the H1 is 99 characters. No H2 answers "are they any good" in those words. Inbound links: 1.
   - **Edits:**
