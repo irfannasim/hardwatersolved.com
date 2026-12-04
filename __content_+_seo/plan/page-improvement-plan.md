@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 0 of 15 done (15 open).**
+**Progress: 1 of 15 done (14 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -32,7 +32,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
 
 ## Batch 1 (highest expected value)
 
-- [ ] P001 | where-can-a-water-softener-drain | Ranks 8.7 on 2,354 impressions but never uses the searchers' words "discharge", "backwash" or "options", and leaves "do I need a drain at all" and "on the lawn" to pages it does not link to | 1
+- [x] P001 | where-can-a-water-softener-drain | Ranks 8.7 on 2,354 impressions but never uses the searchers' words "discharge", "backwash" or "options", and leaves "do I need a drain at all" and "on the lawn" to pages it does not link to | 1 | done 01d5f73 2026-12-04
   - **GSC:** 2,354 impressions, 33 clicks, CTR 1.40%, position 8.67. Queries (inferred): "where to discharge water softener backwash" 86 / pos 20.9; "water softener drain options" 45 / 20.4; "water softener drain" 41 / 14.9; "do water softeners need a drain" 36 / 20.4; "water softener discharge on lawn" 23 / 19.0; "water softener discharge options" 23 / 29.8; "where to drain water softener" 20 / 9.4. The *Dropped/merged* row "Softener discharge options and lawn discharge" points here.
   - **Missing vs intent:** title, H1, H2s and first paragraph all say "drain"; "discharge" and "backwash" appear in none of them. No H2 answers whether a softener needs a drain at all, and none covers the lawn. `can-you-reuse-water-softener-discharge` answers the lawn question but has **0 inbound links** on the site. Featured image is a stock photo.
   - **Edits:**
