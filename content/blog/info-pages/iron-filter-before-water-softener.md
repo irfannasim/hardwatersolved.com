@@ -39,7 +39,7 @@ In practice, sediment and iron are one decision. The same wells tend to produce 
 
 ![Well water treatment train showing pressure tank, sediment screen, pH neutralizer, iron filter, then water softener and UV in order](/diagrams/well-water-treatment-train-iron-filter-before-softener.svg "Each stage protects the one after it; the iron filter always sits ahead of the softener.")
 
-Manufacturers put it the same way. Whirlpool's softener installation manual says "any other installed water conditioning equipment should be installed between the water inlet and water softener." Its installation diagram shows the sediment filter ahead of the softener and adds that the softener "will not remove sediment." Where the softener sits relative to the pressure tank and water heater is laid out in [where to install a softener on a well system](/blog/where-to-install-softener-on-well-system/).
+Manufacturers put it the same way. Whirlpool's softener installation manual says "any other installed water conditioning equipment should be installed between the water inlet and water softener." Its installation diagram shows the sediment filter ahead of the softener and adds that the softener "will not remove sediment." Each Whirlpool model's clear-water iron limit, from 3 to 12 ppm, is listed in the [Whirlpool water softener review](/blog/whirlpool-water-softener-review/). Where the softener sits relative to the pressure tank and water heater is laid out in [where to install a softener on a well system](/blog/where-to-install-softener-on-well-system/).
 
 **Why reversing it fails both ways.** If the softener comes first:
 
