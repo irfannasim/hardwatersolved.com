@@ -60,7 +60,7 @@ The Harmony owner's manual lists every component that ships with the system. Her
 | Shutoff valves, pipe, fittings | No | No |
 | Drain air gap | No | No |
 
-On paper the Aquasure box is the more complete kit. It is the only one of the two that lists the brine line, the drain line and the transformer. The Fleck system's listing is the only one that names a brine tank safety float, a part the Harmony manual does not mention. Ask Aquasure whether one is fitted before you put the brine tank anywhere a slow overflow would do damage.
+On paper the Aquasure box is the more complete kit. It is the only one of the two that lists the brine line, the drain line and the transformer. The Fleck system's listing is the only one that names a brine tank safety float. The Harmony manual does not list one among its system components, but its troubleshooting table does mention it: for a softener that fails to draw brine because there is no water in the brine tank, the correction reads "Check for restriction in B.L.FC. Ensure Safety float is not stuck." Ask Aquasure whether one is fitted before you put the brine tank anywhere a slow overflow would do damage.
 
 ![Installation layout for an Aquasure Harmony water softener showing parts in the box versus parts the buyer must add: shutoffs, outlet fittings, air gap, salt and site extras](/diagrams/aquasure-harmony-in-box-vs-add-at-install-layout.svg "Everything between the valve and the drain ships in the box; everything that connects it to your house does not")
 
