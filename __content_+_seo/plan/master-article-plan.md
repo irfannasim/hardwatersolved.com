@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 21 of 28 done (7 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 22 of 28 done (6 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -120,7 +120,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: telling chloride in the source apart from softener brine carry-over. why-softened-water-tastes-salty covers only the softener cause.
   - Links to: why-softened-water-tastes-salty, florida-well-water-treatment, reverse-osmosis-and-water-softener-together; guide: best-ro-systems-to-pair-with-a-water-softener. From: why-softened-water-tastes-salty, florida-well-water-treatment.
   - Sources: USGS on saltwater intrusion; EPA secondary standard for chloride; state health guidance.
-- [ ] 023 | well-water-treatment-maintenance-calendar | Well Water Treatment Maintenance Calendar: Every Stage, Every Season | Well water | NOEVID | none | —
+- [x] 023 | well-water-treatment-maintenance-calendar | Well Water Treatment Maintenance Calendar: Every Stage, Every Season | Well water | NOEVID | none | — | done 1477e7b 2026-12-04
   - Intent: one calendar for a whole train (sediment, iron filter, neutralizer, softener, carbon, UV). water-softener-maintenance-schedule covers the softener only.
   - Links to: water-softener-maintenance-schedule, well-water-treatment-train-order, uv-water-system-maintenance (019), acid-neutralizer-maintenance (013). From: water-softener-maintenance-schedule, well-water-treatment-train-order.
   - Sources: the makers' manuals already cited for each stage.
