@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="wdf-title wdf-desc">
+<title id="wdf-title">Where a water softener can drain: 7 discharge options</title>
+<desc id="wdf-desc">Illustration of the seven water softener drain destinations in three groups: laundry tub, standpipe, floor drain and sewer or septic connections are generally accepted and end in the sewer or septic; dry wells and outdoor discharge are restricted in many states and end in the ground; a sump pit is frequently prohibited because the pump sends water to the yard or storm sewer.</desc>
+<defs>
+<marker id="wdf-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#78716c"/></marker>
+</defs>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="72" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Where can a water softener drain?</text>
+<text x="600" y="114" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">7 discharge options, sorted by where the water ends up</text>
+<rect x="255" y="148" width="220" height="70" rx="10" fill="#0e7490"/>
+<text x="365" y="178" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">Generally</text>
+<text x="365" y="205" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">accepted</text>
+<rect x="490" y="148" width="220" height="70" rx="10" fill="#52697a"/>
+<text x="600" y="178" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">Restricted</text>
+<text x="600" y="205" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">in many states</text>
+<rect x="725" y="148" width="220" height="70" rx="10" fill="#dc2626"/>
+<text x="835" y="178" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">Frequently</text>
+<text x="835" y="205" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">prohibited</text>
+<rect class="box" x="255" y="236" width="220" height="50" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="365" y="269" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">1 Laundry tub</text>
+<rect class="box" x="255" y="298" width="220" height="50" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="365" y="331" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">2 Standpipe</text>
+<rect class="box" x="255" y="360" width="220" height="50" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="365" y="393" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">3 Floor drain</text>
+<rect class="box" x="255" y="422" width="220" height="50" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="365" y="455" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">4 Sewer line</text>
+<rect class="box" x="490" y="236" width="220" height="50" rx="8" fill="#ffffff" stroke="#52697a" stroke-width="3"/>
+<text x="600" y="269" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">5 Dry well</text>
+<rect class="box" x="490" y="298" width="220" height="50" rx="8" fill="#ffffff" stroke="#52697a" stroke-width="3"/>
+<text x="600" y="331" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">6 Outdoors</text>
+<rect class="box" x="725" y="236" width="220" height="50" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="835" y="269" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">7 Sump pit</text>
+<path class="ln" d="M365 480 L365 520" fill="none" stroke="#78716c" stroke-width="4" marker-end="url(#wdf-arr)"/>
+<path class="ln" d="M600 356 L600 520" fill="none" stroke="#78716c" stroke-width="4" marker-end="url(#wdf-arr)"/>
+<path class="ln" d="M835 294 L835 520" fill="none" stroke="#78716c" stroke-width="4" marker-end="url(#wdf-arr)"/>
+<rect class="box" x="255" y="530" width="220" height="70" rx="10" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="365" y="560" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">Ends in</text>
+<text x="365" y="587" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">sewer or septic</text>
+<rect class="box" x="490" y="530" width="220" height="70" rx="10" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="600" y="560" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">Ends in</text>
+<text x="600" y="587" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">the ground</text>
+<rect class="box" x="725" y="530" width="220" height="70" rx="10" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="835" y="560" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">Ends in yard</text>
+<text x="835" y="587" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">or storm sewer</text>
+</svg>

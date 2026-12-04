@@ -93,7 +93,7 @@ That matters practically. A greywater exemption or permit lets you irrigate with
 
 ## Why "Mostly No" Is Also the Law in Many Places
 
-Leaving the chemistry aside, where softener discharge may go is usually regulated. Many local codes require it to go to a sewer or an approved septic system through an air gap. Some prohibit it from reaching storm drains, dry wells or the ground surface, because that bypasses all treatment. Some states restrict it from septic systems too. Massachusetts bars treatment-device backwash from on-site systems entirely.
+Leaving the chemistry aside, where softener discharge may go is usually regulated. Many local codes require it to go to a sewer or an approved septic system through an air gap. Some prohibit it from reaching storm drains, dry wells or the ground surface, because that bypasses all treatment. Some states restrict it from septic systems too. Massachusetts bars treatment-device backwash from on-site systems entirely. Which destinations are generally accepted, restricted or prohibited is ranked in [where a water softener can drain](/blog/where-can-a-water-softener-drain/).
 
 So "can I reuse it" often becomes "can I discharge it anywhere except the sewer," and the answer to that is local. If you are on septic, the county health department decides. The practical detail for septic homes is in [water softener planning for a home with septic](/blog/water-softener-with-septic-system/).
 

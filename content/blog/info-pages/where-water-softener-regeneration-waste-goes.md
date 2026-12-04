@@ -65,7 +65,7 @@ The drain line ends at a floor drain, standpipe, laundry tub or similar receptor
 - **the community sewer**, which leads to a municipal wastewater treatment plant, or
 - **a septic tank and drainfield**, on homes without sewer service.
 
-Dry wells, yard discharge and sump pits exist too. Most are restricted or prohibited because they put the brine straight into the ground or the storm system. [Where a water softener can drain](/blog/where-can-a-water-softener-drain/) goes through each destination and which ones are generally accepted.
+Dry wells, yard discharge and sump pits exist too. Most are restricted or prohibited because they put the brine straight into the ground or the storm system. [Where a water softener can drain](/blog/where-can-a-water-softener-drain/) goes through each destination and which ones are generally accepted. Using the discharge on the lawn or garden instead is checked in [can you reuse water softener discharge](/blog/can-you-reuse-water-softener-discharge/).
 
 ![Two paths for water softener discharge: through the sewer, screens, settling, biological treatment and disinfection to a river, or through a septic tank and drainfield to groundwater](/diagrams/softener-brine-chloride-path-municipal-plant-vs-septic.svg "Both paths remove solids and organics. Neither removes the chloride")
 
