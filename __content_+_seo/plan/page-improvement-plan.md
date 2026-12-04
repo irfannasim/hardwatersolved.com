@@ -142,7 +142,8 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** keep the existing four; add none.
   - **Risk:** the page's costs are ownership estimates (salt, water, power, illustrative install, parts from the brand's store), not Amazon prices; keep them labelled as estimates and never add a purchase price.
 
-- [ ] P010 | how-to-test-water-hardness-at-home | A hub with 40 inbound links ranks at position 64.7: the page is thin (1,367 words, one stock photo) next to three sibling testing pages that cover parts of it in more depth | 2
+- [ ] P010 | how-to-test-water-hardness-at-home | A hub with 40 inbound links ranks at position 64.7: the page is thin (1,367 words, one stock photo) next to three sibling testing pages that cover parts of it in more depth | 2 | partially done bbc3447 2026-12-04, pending indexing check
+  - **Status 2026-12-04: partially done, pending indexing check.** Done in bbc3447: seoTitle and meta, one link from each method section to its deeper sibling, and a link back from `how-to-test-well-water-hardness`. Not done: the decision and hardness-scale SVGs, the gpg ↔ mg/L table and the "Testing Without a Kit" section. Do those, then tick this item, only after the owner confirms in Search Console (URL Inspection) that the page is indexed and canonical.
   - **GSC:** 315 impressions, 1 click, CTR 0.32%, position 64.71. Query: "hard water testing" 20 / pos 78.7. The *Dropped/merged* row "Hard water testing" points here.
   - **Missing vs intent:** the siblings `hardness-test-strips-vs-drop-test-kits`, `home-water-test-vs-lab-test` and `how-to-test-well-water-hardness` each go deeper on one method, so this hub reads as a summary of them. No diagram, no gpg/ppm conversion, no no-kit (soap) test section despite an FAQ asking for one.
   - **Edits:**
