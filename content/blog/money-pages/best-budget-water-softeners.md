@@ -30,15 +30,15 @@ That is the point of ranking on ownership cost. Over a decade, salt, regeneratio
 
 ## How the Ten-Year Cost Was Worked Out
 
-> **Methodology.** Every pick is a metered, salt-based softener listed on Amazon.com. Each one is costed for a family of four on 15 gpg chlorinated city water, using the same inputs as our [total cost of owning a water softener](/blog/total-cost-of-owning-a-water-softener/) model: 300 gallons a day, 3,000 grains removed per pound of salt, $7 a bag and $12 per 1,000 gallons of water and sewer. Installation is an illustrative $400 for a plumber fitting the unit into an existing loop. Parts were costed from the brand's own parts store. Nothing was physically tested. **Excluded:** timer-only units, salt-free conditioners, and units shown as unavailable on Amazon.
+> **Methodology.** Every pick is a metered, salt-based softener listed on Amazon.com. Each one is costed for a family of four on 15 gpg chlorinated city water, using the same inputs as our [total cost of owning a water softener](/blog/total-cost-of-owning-a-water-softener/) model: 300 gallons a day, 3,000 grains removed per pound of salt, $7 a bag and $12 per 1,000 gallons of water and sewer. Installation is an illustrative $400 for a plumber fitting the unit into an existing loop. Parts were costed from the brand's own parts store. Nothing was physically tested. **Excluded:** timer-only units, salt-free conditioners, and units we could not confirm a stable listing or full specifications for.
 >
 > **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
 Three cheap units that turn up on other lists did not make it:
 
-- **Whirlpool WHES18.** It would be a natural budget pick, but Amazon showed it as unavailable when we checked.
-- **GE GXSF30V.** GE lists it as no longer manufactured, and Amazon showed it as unavailable when we checked. A discontinued valve is exactly the risk this page is about.
-- **Tier1 24,000-grain compact.** Its ceramic-disc valve, which has no seals to wear, is interesting, and the Amazon listing is live. We could not confirm the valve warranty terms today, so it is not ranked.
+- **Whirlpool WHES18.** It would be a natural budget pick, but we could not confirm a stable listing or its full specifications, so it is not ranked.
+- **GE GXSF30V.** GE lists it as no longer manufactured, so it is not ranked. A discontinued valve is exactly the risk this page is about.
+- **Tier1 24,000-grain compact.** Its ceramic-disc valve, which has no seals to wear, is interesting, but we could not confirm the valve warranty terms, so it is not ranked.
 
 ## The Best Budget Water Softeners, Costed Over Ten Years
 
@@ -121,7 +121,7 @@ Over ten years, what separates it from the Harmony 32k is what lasts and what ca
 
 The running cost hardly varies between metered units, so the extra cost of a cheap softener shows up in four places.
 
-1. **Parts you cannot buy.** A valve whose maker stops selling the board, or never published a parts list, turns a circuit-board repair into a new softener. GE's cabinet softeners are now listed as no longer manufactured. Owners will depend on whatever stock third-party sellers have left.
+1. **Parts you cannot buy.** A valve whose maker stops selling the board, or never published a parts list, turns a circuit-board repair into a new softener. GE's cabinet softeners are now listed as no longer manufactured. Owners will depend on third-party sellers for parts.
 2. **A timer instead of a meter.** A time-clock valve regenerates on schedule whether the resin needs it or not. That can add hundreds of dollars of salt and water over ten years, more than the saving on the box. None of the picks here is a timer unit.
 3. **Undersizing.** A bed too small for the house regenerates every day or two. Salt per grain stays similar, but the valve cycles far more often and wears faster. Size from usable grains with [how to size a water softener](/blog/how-to-size-a-water-softener/).
 4. **Paid maintenance.** A $150 annual service visit costs $1,500 over ten years, likely more than the softener itself. All four picks are simple enough to look after yourself. A typical owner's maintenance budget is set out in [annual water softener maintenance cost](/blog/annual-water-softener-maintenance-cost/).
