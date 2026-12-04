@@ -84,7 +84,7 @@ Work top down. Nothing comes out until what is on top of it has gone.
 11. **Hold the brine well up to the light.** You should be able to see through the small openings at its base. This is the check the whole job exists for.
 12. **Rinse and free the float.** It should slide along its rod without catching anywhere along its travel.
 
-**On bleach.** Dish soap handles ordinary residue. A dilute bleach rinse is sometimes suggested for biological growth or a persistent smell, but it has to be rinsed out completely and some manufacturers take a dim view of it. Check your manual, and never mix it with anything else.
+**On bleach.** Dish soap handles ordinary residue. A dilute bleach rinse is sometimes suggested for biological growth or a persistent smell, but it has to be rinsed out completely and some manufacturers take a dim view of it. Check your manual, and never mix it with anything else. Disinfecting the softener itself, with a measured dose drawn through the resin, is a different job: see [how to sanitize or disinfect a water softener](/blog/how-to-sanitize-a-water-softener/).
 
 ## Reading What Came Out
 

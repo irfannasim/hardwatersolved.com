@@ -1,9 +1,10 @@
 ---
-title: "How to Sanitize a Water Softener"
-seoTitle: "How to Sanitize a Water Softener: Safe Bleach Dose, 7 Steps"
-seoDescription: "How to sanitize a water softener without harming the resin: the bleach dose by tank size, the upper limit, 7 steps, and the test before you drink."
+title: "How to Sanitize or Disinfect a Water Softener"
+seoTitle: "How to Sanitize or Disinfect a Water Softener: Bleach Dose"
+seoDescription: "How to sanitize or disinfect a water softener: the bleach dose by tank size, where it goes in the brine tank, 7 steps, and the test before you drink."
 excerpt: "Sanitizing a softener is simple, and the dose is where people go wrong. The manufacturer figure is 1.2 fluid ounces of 5.25% bleach per cubic foot of resin, poured into the brine well before a regeneration. This page turns that into a dosing table by tank size with the ceiling marked, gives one procedure for both a new install and a contaminated system, and ends with the checks that decide when the water is back in drinking service."
 date: "2026-09-26"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
 featuredImage: "https://images.pexels.com/photos/1005731/pexels-photo-1005731.jpeg"
@@ -13,8 +14,8 @@ faqs:
     answer: "Follow your manual first. Where it gives no figure, the Fleck 5800 SXT service manual specifies 1.2 fluid ounces (35.5 mL) of 5.25% household bleach per cubic foot of polystyrene resin, added to the brine well. A common 1 cubic foot softener therefore gets about 2.4 tablespoons. If your bleach is stronger, such as 8.25%, use proportionally less: about 0.76 fluid ounce per cubic foot."
   - question: "Can too much bleach damage a water softener?"
     answer: "Yes. Chlorine is an oxidizer, and softener resin is a polymer that it breaks down. DuPont describes hypochlorite cleaning of ion exchange resin as a very intense treatment that must be carefully controlled to prevent resin damage. Pouring a cup or more into a household softener, or leaving bleach to soak in the resin tank, is a common self-inflicted cause of a swollen, mushy bed."
-  - question: "Where do you pour bleach in a water softener?"
-    answer: "Into the brine well, the narrow tube inside the brine tank that holds the brine valve, not onto the salt and not into the resin tank. The brine tank needs water in it so the solution is drawn into the softener during the brine draw. Then start a manual regeneration so the brine carries the bleach through the resin and out to drain."
+  - question: "Can I put bleach in my water softener brine tank?"
+    answer: "Yes, a measured dose, but into the brine well, the narrow tube inside the brine tank that holds the brine valve, not onto the salt and not into the resin tank. The brine tank needs water in it so the solution is drawn into the softener during the brine draw. Then start a manual regeneration so the brine carries the bleach through the resin and out to drain."
   - question: "How often should you sanitize a water softener?"
     answer: "After installation, after any service that opens the system, after a flood or a positive bacteria test, and after the well is shock chlorinated. Hellenbrand's manual says every water softener should be disinfected after installation. Beyond those events, the Fleck manual notes that some softeners need periodic disinfection depending on the water, so a softener that develops a musty or sulfur smell is a candidate."
   - question: "Is it safe to drink water after sanitizing a water softener?"
@@ -23,7 +24,7 @@ faqs:
     answer: "Only if your manufacturer allows it. Resin makers do publish hydrogen peroxide procedures for industrial ion exchange plants, with controlled concentration and contact time, but most household softener manuals specify chlorine bleach. Using an unapproved chemical can void a warranty, and strong peroxide also damages resin."
 ---
 
-**How to sanitize a water softener:** pour a measured dose of plain unscented bleach into the brine well and run a manual regeneration. The standard manufacturer dose is **1.2 fluid ounces of 5.25% bleach per cubic foot of resin**. The brine draw carries it through the resin, the rinses flush it to drain, and a chlorine check at a tap tells you when the water is back to normal. More bleach is not better. It is the most common way people damage the resin they are trying to protect.
+**How to sanitize (disinfect) a water softener:** pour a measured dose of plain unscented bleach into the brine well and run a manual regeneration. The standard manufacturer dose is **1.2 fluid ounces of 5.25% bleach per cubic foot of resin**. The brine draw carries it through the resin, the rinses flush it to drain, and a chlorine check at a tap tells you when the water is back to normal. More bleach is not better. It is the most common way people damage the resin they are trying to protect.
 
 The same procedure covers a new softener and one that has been contaminated. The difference is what comes before it and what test ends it.
 
@@ -89,6 +90,16 @@ The procedure in the middle is the same for both. Only the preparation and the f
 7. **Return to service, or wait for the lab.** For commissioning, you are done once the chlorine is back to normal. For contamination, collect a coliform sample from a tap after the softener and send it to a certified laboratory, as described under verification below.
 
 **Never combine bleach with a resin or iron cleaner in the same regeneration.** Bleach labels warn against mixing with acids or ammonia, and many resin and rust cleaners are acidic. If you need both, run them in separate regenerations and let the first finish completely.
+
+## Can You Add Bleach to the Brine Tank?
+
+Yes, if it is the measured dose, it goes into the brine well, and a regeneration follows straight away. That is the only way the bleach reaches the resin, because the softener can only take it in through the brine draw. The Fleck manual's condition is that the salt tank "should have water in it" so the solution is carried into the softener, and both the Fleck and Hellenbrand procedures add the dose at regeneration time rather than leaving it in the tank.
+
+What does not work:
+
+- **Pouring it over the salt.** That wastes most of the dose. The brine well holds the brine valve, which is where the softener draws from.
+- **Adding more because the tank is large.** The dose depends on the volume of resin, not on the size of the brine tank or how much salt is in it. Use the table above.
+- **Using it to clean the tank itself.** Disinfecting the softener does not remove sludge, sediment or biofilm from the brine tank. Emptying and scrubbing it is a separate job, done before sanitizing after a contamination, and set out in [how to clean a water softener brine tank](/blog/how-to-clean-a-water-softener-brine-tank/).
 
 ## If the Smell Came Back: Sulfur and Musty Odors
 
