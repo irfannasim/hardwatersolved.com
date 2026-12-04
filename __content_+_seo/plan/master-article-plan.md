@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 24 of 28 done (4 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 25 of 28 done (3 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -132,7 +132,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: programming the Aquatrol head and fixing its common faults. The review covers buying, not fixing.
   - Links to: how-to-set-hardness-on-a-water-softener, water-softener-settings-calculator; guide: aquasure-harmony-review. From: how-to-set-hardness-on-a-water-softener.
   - Sources: Aquasure Harmony Series owner's manual (already cited).
-- [ ] 026 | hague-watermax-troubleshooting | Hague WaterMax Troubleshooting: What an Owner Can Check | Troubleshooting (brand) | NOEVID | none (dealer brand) | NOEVID
+- [x] 026 | hague-watermax-troubleshooting | Hague WaterMax Troubleshooting: What an Owner Can Check | Troubleshooting (brand) | NOEVID | none (dealer brand) | NOEVID | done d46588f 2026-12-04
   - Intent: owner-level checks on a three-compartment tank before a dealer visit.
   - Links to: water-softener-error-code-or-blank-display, when-to-call-a-water-softener-technician; guide: hague-watermax-review. From: when-to-call-a-water-softener-technician.
   - Sources: Hague WaterMax owner's manual (60-series manual already cited).
