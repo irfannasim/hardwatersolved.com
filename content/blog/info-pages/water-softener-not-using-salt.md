@@ -173,6 +173,7 @@ This article is the starting point for softener mechanical faults on this site. 
 | WaterBoss showing E1 to E5, or hard water and brine faults | [WaterBoss water softener troubleshooting](/blog/waterboss-water-softener-troubleshooting/) |
 | Aquasure Harmony (Aquatrol control) settings or faults | [Aquasure Harmony troubleshooting](/blog/aquasure-harmony-troubleshooting/) |
 | Hague WaterMax: what to check before the dealer visit | [Hague WaterMax troubleshooting](/blog/hague-watermax-troubleshooting/) |
+| Fleck 2510SXT, 5810/5812 or 9100SXT showing an error code | [Fleck 2510SXT, 5810 and 9100SXT error codes](/blog/fleck-2510-5810-9100-error-codes/) |
 | Breaker or GFCI keeps tripping | [Water softener tripping a breaker or GFCI](/blog/water-softener-tripping-breaker-or-gfci/) |
 | Grinding, humming or hissing | [Water softener making noise](/blog/water-softener-making-noise/) |
 | Water weeping from the valve body | [Leaking at the control head](/blog/water-softener-leaking-at-control-head/) |

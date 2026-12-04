@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 780" width="760" height="780" role="img" aria-labelledby="fco-title fco-desc">
+<title id="fco-title">Fleck SXT error code: the order of owner checks</title>
+<desc id="fco-desc">Decision chart for a Fleck 2510SXT, 5810/5812 or 9100SXT error code from the Pentair manuals: bypass first if the drain is running, wait out UD, send code 3 to the dealer, run a manual regeneration for code 2, otherwise unplug and plug back in, then call the dealer if the code returns.</desc>
+<defs>
+<marker id="fco-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0b2f4a"/></marker>
+</defs>
+<rect width="760" height="780" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Fleck SXT error code: what to check, in order</text>
+<rect class="box" x="40" y="66" width="360" height="56" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="220" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Code on the In Service display</text>
+<path class="ln" d="M220 122 L220 150" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<rect class="box" x="40" y="158" width="360" height="64" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="220" y="196" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Water running to the drain nonstop?</text>
+<path class="ln" d="M400 190 L460 190" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="428" y="176" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="470" y="158" width="260" height="64" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="490" y="184" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Put the valve in bypass,</text>
+<text x="490" y="206" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">then carry on down the list</text>
+<path class="ln" d="M220 222 L220 250" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="236" y="241" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">No</text>
+<rect class="box" x="40" y="258" width="360" height="64" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="220" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">UD or UD---- showing?</text>
+<path class="ln" d="M400 290 L460 290" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="428" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="470" y="258" width="260" height="64" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="490" y="284" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Wait. The valve finds its</text>
+<text x="490" y="306" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">position by itself</text>
+<path class="ln" d="M220 322 L220 350" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="236" y="341" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">No</text>
+<rect class="box" x="40" y="358" width="360" height="64" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="220" y="396" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Code 3 (memory error)?</text>
+<path class="ln" d="M400 390 L460 390" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="428" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="470" y="358" width="260" height="64" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="490" y="384" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Dealer: master reset and</text>
+<text x="490" y="406" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">reprogramming</text>
+<path class="ln" d="M220 422 L220 450" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="236" y="441" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">No</text>
+<rect class="box" x="40" y="458" width="360" height="64" rx="10" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="220" y="496" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">Code 2 (no regeneration in 99 days)?</text>
+<path class="ln" d="M400 490 L460 490" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="428" y="476" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Yes</text>
+<rect class="box" x="470" y="458" width="260" height="64" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="490" y="484" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Hold Extra Cycle 5 s, then</text>
+<text x="490" y="506" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">open a tap: flow indicator?</text>
+<path class="ln" d="M220 522 L220 550" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<text x="236" y="541" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">No</text>
+<rect class="box" x="40" y="558" width="690" height="74" rx="10" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<text x="385" y="588" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Codes 0, 1 and 4: unplug, plug back in, watch it find position</text>
+<text x="385" y="614" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">On a 5810 or 5812, code 1 clears with any button press</text>
+<path class="ln" d="M200 632 L200 662" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<path class="ln" d="M570 632 L570 662" fill="none" stroke="#0b2f4a" stroke-width="5" marker-end="url(#fco-ar)"/>
+<rect class="box" x="40" y="670" width="320" height="80" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<text x="200" y="700" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#15803d">Code gone</text>
+<text x="200" y="726" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Watch the next regeneration</text>
+<rect class="box" x="410" y="670" width="320" height="80" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="570" y="700" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">Code comes back</text>
+<text x="570" y="726" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Bypass, then call the dealer</text>
+</svg>

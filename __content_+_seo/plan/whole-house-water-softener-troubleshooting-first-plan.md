@@ -3640,6 +3640,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Hague's own troubleshooting table split into owner checks and dealer jobs for both the 60 Series and the Signature Series; a flow-indicator leak and metering test, and SVG of the brine water depth to expect for each salt setting and mode from Hague's Salt Depths table
 - **Links:** up H4; across water-softener-error-code-or-blank-display, when-to-call-a-water-softener-technician, how-to-clean-a-water-softener-brine-tank, water-softener-salt-bridge, brine-tank-full-of-water-or-overflowing, water-softener-drain-line-requirements, water-softener-stuck-in-regeneration, how-to-read-a-water-softener-warranty; guide hague-watermax-review; in from when-to-call-a-water-softener-technician, water-softener-error-code-or-blank-display, H4
 
+### 398. Fleck 2510SXT, 5810 and 9100SXT Error Codes: What Each Manual Says ✅ Published — 2026-12-04 — /blog/fleck-2510-5810-9100-error-codes/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H4
+- **Funnel role:** Valve troubleshooting that leads to the replacement valve guide when the valve is finished
+- **Search intent:** What a Fleck 2510SXT, 5810/5812 or 9100SXT error code means and what to do
+- **Focus keyword:** `fleck error codes`
+- **Meta title:** `Fleck Error Codes: 2510SXT, 5810 and 9100SXT Explained`
+- **Slug:** `/blog/fleck-2510-5810-9100-error-codes/`
+- **Meta description:** `Fleck error codes for the 2510SXT, 5810/5812 and 9100SXT from Pentair's manuals: what 0 to 4 and UD mean, what you can check, and when to call a dealer.`
+- **Source:** master article plan item 027
+- **Unique angle:** Side-by-side table from three Pentair manuals showing where the codes differ (code 0 is a six-minute cam test on the 2510/9100 but six seconds on the 5810/5812; code 1 non-critical and code 4 only on the 5810/5812; UD recovers or becomes ER 0 on the 9100), with an SVG owner/dealer decision chart
+- **Links:** up H4, water-softener-error-code-or-blank-display; across servicing-a-water-softener-control-valve, water-softener-bypass-valve-testing, water-softener-stuck-in-regeneration, air-injection-iron-filter-troubleshooting, when-to-call-a-water-softener-technician; guides fleck-9100sxt-review, best-water-softener-replacement-valves; in from water-softener-error-code-or-blank-display, air-injection-iron-filter-troubleshooting, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

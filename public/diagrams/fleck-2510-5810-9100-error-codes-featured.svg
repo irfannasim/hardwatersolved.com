@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="fef-title fef-desc">
+<title id="fef-title">Fleck 2510SXT, 5810/5812 and 9100SXT error codes</title>
+<desc id="fef-desc">Illustration of three Fleck SXT control displays showing error code 0 the way each Pentair manual prints it: 0 on the 2510SXT, ---0 on the 5810 and 5812, and ER 0 on the 9100SXT.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="74" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Fleck SXT error codes</text>
+<text x="600" y="116" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">One code number, three different manuals</text>
+<rect x="256" y="170" width="208" height="300" rx="16" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<rect class="box" x="276" y="196" width="168" height="100" rx="8" fill="#dbeafe" stroke="#0b2f4a" stroke-width="3"/>
+<text x="360" y="264" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" text-anchor="middle" fill="#dc2626">0</text>
+<circle cx="316" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="360" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="404" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="360" y="430" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2510SXT</text>
+<rect x="496" y="170" width="208" height="300" rx="16" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<rect class="box" x="516" y="196" width="168" height="100" rx="8" fill="#dbeafe" stroke="#0b2f4a" stroke-width="3"/>
+<text x="600" y="264" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" text-anchor="middle" fill="#dc2626">---0</text>
+<circle cx="556" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="600" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="644" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="600" y="430" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#0b2f4a">5810 / 5812</text>
+<rect x="736" y="170" width="208" height="300" rx="16" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<rect class="box" x="756" y="196" width="168" height="100" rx="8" fill="#dbeafe" stroke="#0b2f4a" stroke-width="3"/>
+<text x="840" y="264" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" text-anchor="middle" fill="#dc2626">ER 0</text>
+<circle cx="796" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="840" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<circle cx="884" cy="348" r="18" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<text x="840" y="430" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#0b2f4a">9100SXT</text>
+<text x="600" y="540" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">Read the table for your valve, not another Fleck's</text>
+</svg>
