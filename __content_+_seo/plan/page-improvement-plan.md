@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 7 of 15 done (8 open).**
+**Progress: 8 of 15 done (7 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -121,7 +121,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** keep the existing alternatives; add none.
   - **Risk:** installed prices from one dealer are not national prices. Either source a second price or present the figure as one dealer's quote, dated.
 
-- [ ] P008 | ecowater-water-softener-review | Position 25.4 on 2,290 impressions; most impressions are for "EcoWater refiner", which the page never covers, and its only source is a staging-site URL | 2
+- [x] P008 | ecowater-water-softener-review | Position 25.4 on 2,290 impressions; most impressions are for "EcoWater refiner", which the page never covers, and its only source is a staging-site URL | 2 | done f4d35cd 2026-12-04
   - **GSC:** 2,290 impressions, 13 clicks, CTR 0.57%, position 25.44. Queries (inferred): "ecowater water refiner" 284 / pos 65.0; "ecowater water refining system" 251 / 52.0; "ecowater water softener" 121 / 21.9; "ecowater systems water refiner" 74 / 34.0.
   - **Missing vs intent:** "refiner" is absent from title, H2s and FAQ. Every source link points to `newstaging.ecowater.com`, a staging host. The same host is linked from 4 other pages (`water-refiner-vs-water-softener`, `culligan-vs-ecowater`, `ecowater-water-softener-cost`, `kinetico-vs-ecowater`).
   - **Edits:**
