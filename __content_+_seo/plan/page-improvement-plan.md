@@ -98,14 +98,14 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
 
 ## Batch 2
 
-- [ ] P006 | whirlpool-water-softener-review | Position 10.5 on 1,643 impressions; the page answers "who makes it" well but two of its four buttons use ASINs still unverified in the checklist, and it has one inbound link | 2
+- [ ] P006 | whirlpool-water-softener-review | Position 10.5 on 1,643 impressions; the page answers "who makes it" well but its H1 is 99 characters, no section answers "are they any good", and it has one inbound link | 2
   - **GSC:** 1,643 impressions, 14 clicks, CTR 0.85%, position 10.46. Queries (inferred): "whirlpool water softener" 324 / pos 17.1; "whirlpool water softener reviews" 53 / 11.1; "are whirlpool water softeners any good" 20 / 8.5; "who makes whirlpool water softeners" 13 / 8.4.
   - **Missing vs intent:** the H1 is 99 characters. No H2 answers "are they any good" in those words. Inbound links: 1.
   - **Edits:**
     - Shorten the H1 to "Whirlpool Water Softener Review: Who Makes It and What It Covers".
     - New H2 "Are Whirlpool Water Softeners Any Good?": a direct verdict drawn from the existing warranty, NSF and parts sections.
     - Links in (info pages): `how-long-does-a-water-softener-last` (exists), plus `advertised-vs-usable-softener-capacity` and `how-to-read-a-water-softener-warranty`.
-  - **Amazon buttons:** B0FWTXRMW6 (GE GXSH35W) and B0GMYSW7MG (EcoPure EPH130) are rows 1–2 of `asin-verification-checklist.md` with no "Match" recorded. Do not keep them until a person has matched the listing titles; keep the other two.
+  - **Amazon buttons:** B0FWTXRMW6 (GE GXSH35W) and B0GMYSW7MG (EcoPure EPH130) were matched by the owner on 2026-12-04 (`asin-verification-checklist.md`, rows 1–2): keep all four buttons, but state no manufacturer or warranty detail for those two from their listings.
   - **Risk:** the warranty and lineup come from whirlpoolwatersolutions.com documents; re-read them before quoting.
 
 - [ ] P007 | kinetico-water-softener-review | Position 21.7 on 3,076 impressions: off page one for "kinetico water softener" and "reviews", and its prices rest on a single dealer site | 2
@@ -129,7 +129,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
     - New H2 "EcoWater Refiner vs EcoWater Softener": what EcoWater's own documents say a "refiner" adds, linking to `water-refiner-vs-water-softener` (info page) for the general answer.
     - seoTitle → "EcoWater Water Softener and Refiner Review: Each Tier" (53 chars).
     - FAQ: "What is an EcoWater water refiner?"
-  - **Amazon buttons:** keep the existing three; add none. B0GMYSW7MG is one of them and is still unmatched in the checklist (see P006).
+  - **Amazon buttons:** keep the existing three; add none. B0GMYSW7MG is one of them; it was matched on 2026-12-04, but its manufacturer and warranty details stay off the page (see P006).
   - **Risk:** if the production pages differ from the staging copies, any spec quoted from staging must be re-checked or removed.
 
 - [ ] P009 | best-budget-water-softeners | Position 16.4 on 1,135 impressions; searchers say "affordable" and "cheap", the page says neither, and it ranks 55–60 for "affordable water softener" | 2
