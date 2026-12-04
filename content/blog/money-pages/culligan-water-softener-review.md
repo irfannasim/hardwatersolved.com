@@ -1,9 +1,10 @@
 ---
 title: "Culligan Water Softener Review: The Franchise Is the Product"
-seoTitle: "Culligan Water Softener Review: Price, Parts and Service"
-seoDescription: "This Culligan water softener review covers the dealer model, where price and service vary by franchise, and what the systems cost to own over time."
+seoTitle: "Culligan Water Softener: Models, Warranty and Costs Reviewed"
+seoDescription: "Culligan water softener review: the Aquasential Smart HE, HE Twin and Select Series, what the warranty covers, and why only a dealer quote sets the price."
 excerpt: "A Culligan softener is a well-documented, certified piece of equipment wrapped in a local franchise that sets its price, installs it, services it and decides what each visit costs. This review separates the two: what Culligan's own warranty and spec sheets promise, and what changes from one dealer to the next."
 date: "2026-10-01"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Reviews"
 featuredImage: "https://images.pexels.com/photos/13821194/pexels-photo-13821194.jpeg"
@@ -11,6 +12,8 @@ ogImageAlt: "Service technician in a high-visibility vest standing beside a whit
 faqs:
   - question: "How much does a Culligan water softener cost?"
     answer: "Culligan publishes no prices, because each independently operated dealer sets its own. Published owner accounts put installed purchases anywhere from under $1,000 to more than $5,000, depending on the model, size, extras and region, and rentals at roughly $55 to $120 a month in one market. The only reliable number is a written, itemized quote from your local dealer, compared against a second quote."
+  - question: "What Culligan water softener models are there?"
+    answer: "Culligan's website lists two current home softener lines, both sold through local dealers. The Aquasential Smart High Efficiency comes in 9, 10, 12 and 14 inch tanks with outdoor versions, plus a two-tank Smart HE Twin. The Aquasential Select Series comes in six sizes, all for indoor or outdoor installation, with demand regeneration. Older names such as Medallist and Gold Series are still found on existing installations, so ask which owner's guide and warranty apply to the unit you are quoted."
   - question: "What is Culligan's warranty on a water softener?"
     answer: "For the Aquasential Smart High Efficiency softener, Culligan lists a lifetime warranty on the Quadra-Hull tank and Cullex resin, 10 years on the circuit board, control valve body, salt storage and brine valve, 5 years on meters and probes, and 1 year on the entire conditioner. The owner's guide says the warranty goes to the original end user, service is arranged through your independently operated dealer, and you pay freight and local dealer charges."
   - question: "Can I buy Culligan softener parts myself?"
@@ -23,7 +26,7 @@ faqs:
     answer: "Renting suits short stays and households that want every service visit included. Buying is cheaper over the life of the unit for most owners who stay put. Ask the dealer for the rental rate, what it includes, the purchase price, and any rent-to-own credit, then compare the total over the years you expect to stay."
 ---
 
-A **Culligan water softener review** has to review two things: the softener and the franchise that sells it. The hardware is solid and well documented. Culligan's owner's guide states its high efficiency softeners are certified by WQA and IAPMO against NSF/ANSI 44; they carry a lifetime warranty on the tank and resin, and come in sizes from a 9-inch to a 14-inch tank. Everything else, from the price to the speed of a service call to what a repair visit costs, is set by the independently operated dealer in your area.
+Culligan's current home softeners are the **Aquasential Smart High Efficiency**, in 9 to 14 inch tanks and as a two-tank **Smart HE Twin**, and the **Aquasential Select Series**. A **Culligan water softener review** has to review two things: the softener and the franchise that sells it. The hardware is solid and well documented. Culligan's owner's guide states its high efficiency softeners are certified by WQA and IAPMO against NSF/ANSI 44; they carry a lifetime warranty on the tank and resin. Everything else, from the price to the speed of a service call to what a repair visit costs, is set by the independently operated dealer in your area.
 
 That split decides whether Culligan is good value for you. Where the local dealer is responsive and fairly priced, you are paying a premium for a well-supported system. Where it is not, the same softener becomes an expensive unit you can only fix through one company.
 
@@ -39,7 +42,7 @@ That split decides whether Culligan is good value for you. Where the local deale
 
 ## The Short Verdict
 
-> **Method.** This review is built from Culligan's current product page, its High Efficiency softener owner's guide (document 01021076, revision H, 11/19), and the certification statements printed in it. No unit was physically tested. Culligan is not sold on Amazon; the alternatives below were checked against their Amazon listings and brand stores. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
+> **Method.** This review is built from Culligan's current product page, its High Efficiency softener owner's guide (document 01021076, revision H, 11/19), the 2023 [Aquasential Smart High Efficiency owner's guide](https://www.culligan.com/wp-content/uploads/2023/10/ONG_SmartHE_Softener_01040719_D_07-2023.pdf) (CAT# 01040719 Rev D), the Select Series product page, and the certification statements printed in it. No unit was physically tested. Culligan is not sold on Amazon; the alternatives below were checked against their Amazon listings and brand stores. **Prices are not listed here** because they change often. Use the buttons to see the current price on Amazon.
 
 | | Culligan Aquasential Smart HE |
 |---|---|
@@ -51,6 +54,21 @@ That split decides whether Culligan is good value for you. Where the local deale
 | Price | Set by each dealer; not published |
 | Best for | Owners who want a dealer to handle everything and have a good one nearby |
 | Wrong for | Anyone who wants to buy parts or service from more than one source |
+
+## The Current Lineup
+
+Culligan's website lists two current home softener lines.
+
+The premium line is the **Aquasential Smart High Efficiency** water softener, sold in four sizes (9, 10, 12 and 14 inch tanks), each with an outdoor version and with upflow versions of the 9 and 10 inch, plus a **Smart HE Twin** with two tanks for continuous soft water during regeneration. According to Culligan's [product page](https://www.culligan.com/product/aquasential-smart-high-efficiency-water-softener), the single-tank model includes:
+
+- **Aqua-Sensor**, a probe that detects when the resin is exhausted and adjusts to changes in incoming hardness
+- **Proportional brining**, which refills only enough brine to restore the portion of resin actually used
+- **Dial-a-Softness** control
+- **Wi-Fi through the Culligan Connect app**, with salt-level, leak and maintenance alerts, and remote bypass
+
+A **HE Municipal** version adds carbon for chlorine taste and odor, certified to NSF/ANSI 42 as well as 44. Model names have changed over the years (Medallist, Gold Series, HE), so if a quote names an older series, ask which owner's guide and warranty apply to the unit being installed.
+
+The second line is the **Aquasential Select Series**. Culligan's [Select Series page](https://www.culligan.com/product/aquasential-select-series-water-softener) offers it in six sizes, all for indoor or outdoor installation, with demand regeneration, and lists its models as certified by WQA against NSF/ANSI 44, NSF/ANSI 372 and CSA B483.1. It does not list Aqua-Sensor or the Wi-Fi features above. Its warranty is shorter in two places: the softener tank is covered for ten years rather than for life, and the AccuSoft circuit board for five years rather than ten. The Cullex resin keeps a lifetime term, and the entire softener is covered for one year. If a quote does not name the line, ask.
 
 ## How the Culligan Franchise Model Works
 
@@ -67,17 +85,6 @@ That one clause explains why two neighbors in different towns can have very diff
 - **Salt delivery and service plans**, which are optional add-ons, not part of the warranty.
 
 Published owner accounts illustrate the spread. One homeowner in upstate New York reported dealer quotes of $2,500 to $5,500 to buy and $55 to $120 a month to rent; other surveys of Culligan pricing put systems anywhere from under $1,000 to about $5,000. Treat those as a sense of range, not a price list. The only number that matters is the itemized quote from the dealer who would actually service your unit.
-
-## The Current Lineup
-
-Culligan's current residential softener is the **Aquasential Smart High Efficiency** water softener, sold in four sizes (9, 10, 12 and 14 inch tanks) for indoor or outdoor installation, plus a **Smart HE Twin** with two tanks for continuous soft water during regeneration. According to Culligan's [product page](https://www.culligan.com/product/medallist-series-home-water-softener), the single-tank model includes:
-
-- **Aqua-Sensor**, a probe that detects when the resin is exhausted and adjusts to changes in incoming hardness
-- **Proportional brining**, which refills only enough brine to restore the portion of resin actually used
-- **Dial-a-Softness** control
-- **Wi-Fi through the Culligan Connect app**, with salt-level, leak and maintenance alerts, and remote bypass
-
-A **HE Municipal** version adds carbon for chlorine taste and odor, certified to NSF/ANSI 42 as well as 44. Model names have changed over the years (Medallist, Gold Series, HE), so if a quote names an older series, ask which owner's guide and warranty apply to the unit being installed.
 
 ## Salt Efficiency: The Claim and the Spec Sheet
 
@@ -106,6 +113,8 @@ Culligan lists these terms for the Aquasential Smart HE softener:
 | 10 years | Circuit board, control valve body, salt storage, brine valve |
 | 5 years | Meters and probes (Soft-Minder meter, Aqua-Sensor probe, remote display) |
 | 1 year | The entire conditioner |
+
+The 2023 [owner's guide for the current models](https://www.culligan.com/wp-content/uploads/2023/10/ONG_SmartHE_Softener_01040719_D_07-2023.pdf) gives the same lifetime, ten-year and one-year terms. Its five-year list names the Soft-Minder meter, Smart Brine probe, Salt Level Monitor and Aqua-Sensor probe, if fitted.
 
 The owner's guide adds the conditions:
 

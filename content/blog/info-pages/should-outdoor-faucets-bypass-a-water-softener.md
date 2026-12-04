@@ -40,7 +40,7 @@ Most outdoor water goes onto soil, and hardness does soil no harm. Calcium and m
 | Filling a pool or hot tub | Depends on the pool's water balance | Pool chemistry sets a target calcium hardness |
 | Pet water bowls and livestock troughs | Usually hard | Avoids extra sodium in drinking water |
 
-Extension services and manufacturers give the same advice. Penn State Extension's [water softening guide](https://extension.psu.edu/water-softening) says showers, sinks and laundry hookups "probably should be softened" while toilets, outside spigots and basement sinks "can be bypassed." Culligan's [Gold Series owner's guide](https://www.culligan.com/wp-content/uploads/2019/07pdf/Gold_Softener_01018854.pdf) opens its bypass section with "Normally, all water except outside lines passes through the water softener."
+Extension services and manufacturers give the same advice. Penn State Extension's [water softening guide](https://extension.psu.edu/water-softening) says showers, sinks and laundry hookups "probably should be softened" while toilets, outside spigots and basement sinks "can be bypassed." Culligan's [Gold Series owner's guide](https://www.culligan.com/wp-content/uploads/2019/07pdf/Gold_Softener_01018854.pdf) opens its bypass section with "Normally, all water except outside lines passes through the water softener." (The Gold Series is an older Culligan model; today's lineup is in the [Culligan water softener review](/blog/culligan-water-softener-review/).)
 
 ![Impact sprinkler on a garden hose watering a lawn beside a wooden fence and house](https://images.pexels.com/photos/17326319/pexels-photo-17326319.jpeg)
 

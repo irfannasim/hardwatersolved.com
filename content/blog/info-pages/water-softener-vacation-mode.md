@@ -60,7 +60,7 @@ For a normal vacation, the least effort is also the right answer. Leave the soft
 
 For a longer trip, the main is usually off, and the softener goes in bypass.
 
-Culligan's [Gold Series owner's guide](https://www.culligan.com/wp-content/uploads/2019/07pdf/Gold_Softener_01018854.pdf) names this as one of the times to bypass: "If you are going away on vacation and do not want the unit to recharge."
+Culligan's [Gold Series owner's guide](https://www.culligan.com/wp-content/uploads/2019/07pdf/Gold_Softener_01018854.pdf) names this as one of the times to bypass: "If you are going away on vacation and do not want the unit to recharge." The Gold Series is an older Culligan line; the current models are covered in the [Culligan water softener review](/blog/culligan-water-softener-review/).
 
 **Before you go:**
 
