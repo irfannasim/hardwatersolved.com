@@ -97,7 +97,7 @@ It exists for the softener that is large relative to its use: a couple with a fa
 **How to set it:**
 
 - **On a metered valve,** set it longer than your calculated interval, so it only acts when use is unusually low. Many installers settle on somewhere around 7 to 14 days. For the couple in the table above, the day override would trigger before the meter every time, which is exactly its job.
-- **On a timer-only valve,** the day override *is* the schedule. Set it to your calculated interval rounded down, so the softener regenerates before the capacity runs out.
+- **On a timer-only valve,** the day override *is* the schedule. Set it to your calculated interval rounded down, so the softener regenerates before the capacity runs out. On a mechanical Fleck 5600 that means [pulling out skipper wheel tabs](/blog/fleck-5600-mechanical-timer-setting/) for the regeneration nights.
 - **For a house left empty,** a scheduled regeneration keeps the bed moving, or you can use a vacation setting if your valve has one.
 
 Exact steps for reaching the capacity, reserve and day override settings on common valves are in [how to set capacity and reserve on a softener](/blog/how-to-set-softener-capacity-and-reserve/).

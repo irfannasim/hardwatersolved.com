@@ -3653,6 +3653,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Side-by-side table from three Pentair manuals showing where the codes differ (code 0 is a six-minute cam test on the 2510/9100 but six seconds on the 5810/5812; code 1 non-critical and code 4 only on the 5810/5812; UD recovers or becomes ER 0 on the 9100), with an SVG owner/dealer decision chart
 - **Links:** up H4, water-softener-error-code-or-blank-display; across servicing-a-water-softener-control-valve, water-softener-bypass-valve-testing, water-softener-stuck-in-regeneration, air-injection-iron-filter-troubleshooting, when-to-call-a-water-softener-technician; guides fleck-9100sxt-review, best-water-softener-replacement-valves; in from water-softener-error-code-or-blank-display, air-injection-iron-filter-troubleshooting, H4
 
+### 399. Setting a Fleck 5600 Mechanical Timer: Skipper Wheel, Time and Regeneration Length ✅ Published — 2026-12-04 — /blog/fleck-5600-mechanical-timer-setting/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H8
+- **Funnel role:** Setup for owners of an older dial-type valve, with an exit to the replacement valve guide
+- **Search intent:** Setting the clock, regeneration days and salt on an older mechanical Fleck 5600
+- **Focus keyword:** `fleck 5600 mechanical timer setting`
+- **Meta title:** `Fleck 5600 Mechanical Timer Setting: Clock, Day Pins, Salt`
+- **Slug:** `/blog/fleck-5600-mechanical-timer-setting/`
+- **Meta description:** `Fleck 5600 mechanical timer setting from Pentair's manual: set the 24-hour gear, pull out skipper wheel tabs for regeneration nights, check the brine cam.`
+- **Source:** master article plan item 028
+- **Unique angle:** The only page on the site for the non-SXT 5600, settings quoted from Pentair's manual: SVGs of the skipper wheel and of the fixed against adjustable regeneration steps; only the refill (salt) step is adjustable, and the brine cam's pound scale holds only with the matching BLFC
+- **Links:** up H8; across metered-vs-timer-based-water-softeners, what-time-should-a-water-softener-regenerate, how-often-should-a-water-softener-regenerate, how-long-does-water-softener-regeneration-take, water-softener-settings-calculator, how-to-set-hardness-on-a-water-softener, how-to-set-the-salt-dose-on-a-water-softener, how-to-set-softener-capacity-and-reserve, water-softener-keeps-losing-settings, how-to-manually-regenerate-a-water-softener, water-softener-will-not-regenerate; guides best-water-softener-replacement-valves, fleck-5600sxt-review; in from metered-vs-timer-based-water-softeners, water-softener-keeps-losing-settings, how-often-should-a-water-softener-regenerate, H8
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

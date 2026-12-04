@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="fmt-title fmt-desc">
+<title id="fmt-title">Fleck 5600 mechanical timer setting</title>
+<desc id="fmt-desc">Illustration of the two dials on a Fleck 5600 mechanical timer: the 24-hour gear with its red time-of-day arrow, and the skipper wheel with tabs pulled out for regeneration nights under a red pointer.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="74" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Fleck 5600 mechanical timer</text>
+<text x="600" y="116" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">Set the clock, then the regeneration nights</text>
+<circle cx="450" cy="355" r="145" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<circle cx="450" cy="355" r="80" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="450" y="350" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">24-hour</text>
+<text x="450" y="378" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">gear</text>
+<path d="M438 530 L462 530 L450 506 Z" fill="#dc2626"/>
+<circle cx="770" cy="355" r="100" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<text x="770" y="350" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Skipper</text>
+<text x="770" y="378" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#0b2f4a">wheel</text>
+<path d="M758 176 L782 176 L770 200 Z" fill="#dc2626"/>
+<line x1="450.0" y1="233.0" x2="450.0" y2="215.0" stroke="#3a5a72" stroke-width="5"/>
+<line x1="481.6" y1="237.2" x2="486.2" y2="219.8" stroke="#3a5a72" stroke-width="2"/>
+<line x1="511.0" y1="249.3" x2="520.0" y2="233.8" stroke="#3a5a72" stroke-width="2"/>
+<line x1="536.3" y1="268.7" x2="549.0" y2="256.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="555.7" y1="294.0" x2="571.2" y2="285.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="567.8" y1="323.4" x2="585.2" y2="318.8" stroke="#3a5a72" stroke-width="2"/>
+<line x1="572.0" y1="355.0" x2="590.0" y2="355.0" stroke="#3a5a72" stroke-width="5"/>
+<line x1="567.8" y1="386.6" x2="585.2" y2="391.2" stroke="#3a5a72" stroke-width="2"/>
+<line x1="555.7" y1="416.0" x2="571.2" y2="425.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="536.3" y1="441.3" x2="549.0" y2="454.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="511.0" y1="460.7" x2="520.0" y2="476.2" stroke="#3a5a72" stroke-width="2"/>
+<line x1="481.6" y1="472.8" x2="486.2" y2="490.2" stroke="#3a5a72" stroke-width="2"/>
+<line x1="450.0" y1="477.0" x2="450.0" y2="495.0" stroke="#3a5a72" stroke-width="5"/>
+<line x1="418.4" y1="472.8" x2="413.8" y2="490.2" stroke="#3a5a72" stroke-width="2"/>
+<line x1="389.0" y1="460.7" x2="380.0" y2="476.2" stroke="#3a5a72" stroke-width="2"/>
+<line x1="363.7" y1="441.3" x2="351.0" y2="454.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="344.3" y1="416.0" x2="328.8" y2="425.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="332.2" y1="386.6" x2="314.8" y2="391.2" stroke="#3a5a72" stroke-width="2"/>
+<line x1="328.0" y1="355.0" x2="310.0" y2="355.0" stroke="#3a5a72" stroke-width="5"/>
+<line x1="332.2" y1="323.4" x2="314.8" y2="318.8" stroke="#3a5a72" stroke-width="2"/>
+<line x1="344.3" y1="294.0" x2="328.8" y2="285.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="363.7" y1="268.7" x2="351.0" y2="256.0" stroke="#3a5a72" stroke-width="2"/>
+<line x1="389.0" y1="249.3" x2="380.0" y2="233.8" stroke="#3a5a72" stroke-width="2"/>
+<line x1="418.4" y1="237.2" x2="413.8" y2="219.8" stroke="#3a5a72" stroke-width="2"/>
+<line x1="770.0" y1="255.0" x2="770.0" y2="219.0" stroke="#0e7490" stroke-width="14" stroke-linecap="round"/>
+<line x1="820.0" y1="268.4" x2="827.0" y2="256.3" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+<line x1="856.6" y1="305.0" x2="887.8" y2="287.0" stroke="#0e7490" stroke-width="14" stroke-linecap="round"/>
+<line x1="870.0" y1="355.0" x2="884.0" y2="355.0" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+<line x1="856.6" y1="405.0" x2="887.8" y2="423.0" stroke="#0e7490" stroke-width="14" stroke-linecap="round"/>
+<line x1="820.0" y1="441.6" x2="827.0" y2="453.7" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+<line x1="770.0" y1="455.0" x2="770.0" y2="491.0" stroke="#0e7490" stroke-width="14" stroke-linecap="round"/>
+<line x1="720.0" y1="441.6" x2="713.0" y2="453.7" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+<line x1="683.4" y1="405.0" x2="652.2" y2="423.0" stroke="#0e7490" stroke-width="14" stroke-linecap="round"/>
+<line x1="670.0" y1="355.0" x2="656.0" y2="355.0" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+<line x1="683.4" y1="305.0" x2="652.2" y2="287.0" stroke="#0e7490" stroke-width="14" stroke-linecap="round"/>
+<line x1="720.0" y1="268.4" x2="713.0" y2="256.3" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+
+<text x="450" y="572" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Time of day</text>
+<text x="770" y="572" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Regeneration days</text>
+</svg>

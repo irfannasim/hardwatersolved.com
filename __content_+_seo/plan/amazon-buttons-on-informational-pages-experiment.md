@@ -23,6 +23,7 @@
 | `/blog/well-water-musty-or-earthy-smell/` | B01M8L30KQ Oceanic 1 cu ft GAC on a Fleck 5600 | "Test, Shock, Then Treat: the Order for Well Odors", after the step where UGA names carbon for an odor that persists (added 2026-12-04, master plan item 021) |
 | `/blog/salty-tasting-well-water/` | B00I0ZGOZM APEC ROES-50; B005LJ8EXU iSpring RCC7AK | "Fixing It at the Drinking Tap", after the sentence that makes point-of-use RO the fix for source chloride (added 2026-12-04, master plan item 022) |
 | `/blog/fleck-2510-5810-9100-error-codes/` | B0BZK1T59B Fleck 5800SXT meter valve (IPW) | "When the Code Says the Valve Is Finished", as the guide's successor to the discontinued 5810SXT (added 2026-12-04, master plan item 027) |
+| `/blog/fleck-5600-mechanical-timer-setting/` | B0BVGSG7DS AFWFilters Fleck 5600SXT metered head; B004N8ADBQ DuraWater Fleck 5600SXT metered head | "Replacing an Old Mechanical Timer With an SXT Head" (added 2026-12-04, master plan item 028) |
 
 ## The rules for this experiment
 

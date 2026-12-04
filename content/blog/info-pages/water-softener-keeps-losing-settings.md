@@ -58,7 +58,7 @@ The GE figure comes from GE Appliances' own [power outage memory](https://produc
 
 - On a **Clack** valve the fix is a coin cell costing a few dollars, and Clack's own [WS1 operation manual](https://www.clackcorp.com/wp-content/uploads/2025/10/V3115_WS1_1.25.pdf) gives the test: "If a power outage lasts less than 8 hours and the time of day flashes on and off, the non-rechargeable battery should be replaced."
 - On a **Fleck SXT** or **Autotrol Logix**, the backup is built into the electronics. A reserve that no longer carries the clock through short outages is a controller or timer replacement, which is a bigger decision. Many owners with infrequent outages simply live with resetting the clock.
-- On a **mechanical timer**, there is nothing wrong. Fleck's troubleshooting table lists "Power failure" as a reason a conditioner fails to regenerate, with the correction "Reset time of day". That is the whole fix.
+- On a **mechanical timer**, there is nothing wrong. Fleck's troubleshooting table lists "Power failure" as a reason a conditioner fails to regenerate, with the correction "Reset time of day". That is the whole fix, and [setting a Fleck 5600 mechanical timer](/blog/fleck-5600-mechanical-timer-setting/) shows where the 24-hour gear and skipper wheel are.
 
 **Softeners sold under a dealer or store brand** often use one of these valves under a different label. The valve maker's name is usually moulded into the valve body or printed on the circuit board behind the cover, and that tells you which row applies.
 

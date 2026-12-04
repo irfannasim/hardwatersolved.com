@@ -145,7 +145,7 @@ It is hard to recommend buying a new timer softener, but an existing one does no
 - **Cheap salt and cheap water**, where the saving takes many years to pay for a new valve head.
 - **A softener near the end of its life**, where the money is better saved toward a metered replacement.
 
-If you keep a timer unit, check its setting against the household's real use. Many were set years ago for a bigger family or a different hardness, and a simple reprogram recovers part of the metering saving.
+If you keep a timer unit, check its setting against the household's real use. Many were set years ago for a bigger family or a different hardness, and a simple reprogram recovers part of the metering saving. On an older Fleck 5600 with a clock and skipper wheel, [resetting the regeneration nights](/blog/fleck-5600-mechanical-timer-setting/) takes a few minutes.
 
 ## What Metering Will Not Fix
 
