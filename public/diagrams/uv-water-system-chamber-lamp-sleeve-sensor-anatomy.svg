@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="uva-title uva-desc">
+<title id="uva-title">Inside a UV water system chamber: lamp, quartz sleeve and UV sensor</title>
+<desc id="uva-desc">Cross-section of a vertical whole-house UV water system chamber. The UV lamp sits dry inside a quartz sleeve, water flows around the sleeve from the inlet to the outlet, retaining nuts and O-rings seal each end, a floating spring sits at the bottom, and on sensor models a UV sensor looks through the chamber wall and reports to the controller.</desc>
+<defs>
+<marker id="uva-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0e7490"/></marker>
+</defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Inside a UV chamber: what gets maintained</text>
+<!-- lamp connector -->
+<rect x="350" y="78" width="60" height="40" rx="6" fill="#0b2f4a"/>
+<!-- top retaining nut -->
+<rect x="336" y="122" width="88" height="22" rx="4" fill="#cbd5e1" stroke="#3a5a72" stroke-width="2"/>
+<!-- chamber -->
+<rect x="340" y="144" width="80" height="352" fill="#dbeafe" stroke="#3a5a72" stroke-width="4"/>
+<!-- sleeve -->
+<rect x="362" y="132" width="36" height="376" rx="3" fill="#ffffff" stroke="#0e7490" stroke-width="2.5"/>
+<!-- lamp -->
+<rect x="372" y="112" width="16" height="380" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<!-- bottom nut -->
+<rect x="336" y="496" width="88" height="22" rx="4" fill="#cbd5e1" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M370 508 l6 4 l-6 4 l6 4" fill="none" stroke="#3a5a72" stroke-width="1.5"/>
+<!-- o-rings -->
+<circle cx="360" cy="150" r="4" fill="#0b2f4a"/><circle cx="400" cy="150" r="4" fill="#0b2f4a"/>
+<circle cx="360" cy="490" r="4" fill="#0b2f4a"/><circle cx="400" cy="490" r="4" fill="#0b2f4a"/>
+<!-- ports -->
+<rect x="300" y="452" width="40" height="22" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<rect x="420" y="168" width="40" height="22" fill="#dbeafe" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M250 463 L296 463" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#uva-arr)"/>
+<path class="ln" d="M462 179 L506 179" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#uva-arr)"/>
+<path class="ln" d="M351 440 L351 214" fill="none" stroke="#0e7490" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#uva-arr)"/>
+<!-- sensor -->
+<rect x="420" y="300" width="34" height="26" rx="4" fill="#3a5a72"/>
+<path class="ln" d="M454 313 C500 313 520 380 560 380" fill="none" stroke="#52697a" stroke-width="2"/>
+<rect class="box" x="560" y="356" width="160" height="56" rx="8" fill="#ffffff" stroke="#0b2f4a" stroke-width="2"/>
+<text x="640" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Controller</text>
+<text x="640" y="400" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">timer, UV %, alarms</text>
+<!-- left labels -->
+<text x="40" y="94" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Lamp connector</text>
+<text x="40" y="112" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">clicks onto the base</text>
+<path class="ln" d="M180 100 L346 98" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="40" y="232" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed">UV lamp</text>
+<text x="40" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">about 9,000 hours:</text>
+<text x="40" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">replace every year</text>
+<path class="ln" d="M170 240 L238 240 L238 300 L376 300" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="40" y="350" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0e7490">Quartz sleeve</text>
+<text x="40" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">minerals coat it: clean,</text>
+<text x="40" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">or replace if it won't clean</text>
+<path class="ln" d="M210 358 L250 358 L250 380 L364 380" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="40" y="450" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0e7490">Inlet</text>
+<text x="40" y="470" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">from the 5 micron prefilter</text>
+<text x="40" y="560" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Bottom nut, O-ring, floating spring</text>
+<text x="40" y="578" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">removed to drain the chamber</text>
+<path class="ln" d="M300 552 L360 524" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<!-- right labels -->
+<text x="470" y="128" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Top retaining nut, O-ring</text>
+<text x="470" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">O-ring within 1/2 in of sleeve end</text>
+<path class="ln" d="M466 124 L428 132" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="514" y="184" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0e7490">Outlet</text>
+<text x="470" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">UV sensor (VH410M)</text>
+<text x="470" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">clean its window with the sleeve</text>
+<path class="ln" d="M470 292 L440 300" fill="none" stroke="#52697a" stroke-width="1.2"/>
+<text x="470" y="470" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Stainless chamber</text>
+<text x="470" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">water flows around the sleeve;</text>
+<text x="470" y="504" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">the lamp stays dry inside it</text>
+<path class="ln" d="M466 466 L424 440" fill="none" stroke="#52697a" stroke-width="1.2"/>
+</svg>

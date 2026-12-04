@@ -133,7 +133,7 @@ Almost every stage in the train is there to meet one or more of those limits. Th
 
 The only thing after UV is point-of-use treatment such as a kitchen RO unit. How RO and a softener work together is covered in [reverse osmosis and a water softener together](/blog/reverse-osmosis-and-water-softener-together/).
 
-Two cautions apply to UV even in the right position. It does not treat water that bypasses it, such as a raw outdoor tap line. And a UV unit does not fix the well defect that let bacteria in. A positive bacteria test should prompt a wellhead inspection and [shock chlorination](/blog/shock-chlorination-and-water-softener/), not just a lamp.
+Two cautions apply to UV even in the right position. It does not treat water that bypasses it, such as a raw outdoor tap line. And a UV unit does not fix the well defect that let bacteria in. A positive bacteria test should prompt a wellhead inspection and [shock chlorination](/blog/shock-chlorination-and-water-softener/), not just a lamp. Keeping it working, from the yearly lamp change to the sensor alarms, is covered in [UV water system maintenance](/blog/uv-water-system-maintenance/).
 
 ## Carbon, the Softener and Tannins
 

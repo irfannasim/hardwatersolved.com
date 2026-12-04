@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="uvf-title uvf-desc">
+<title id="uvf-title">UV water system maintenance</title>
+<desc id="uvf-desc">Illustration of a whole-house UV water system with its lamp lifted out of the stainless steel chamber, labelled with the three maintenance jobs covered in the article: replace the lamp every year, clean the quartz sleeve and act on the sensor alarm.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="72" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" text-anchor="middle" fill="#0b2f4a">UV water system maintenance</text>
+<text x="600" y="114" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="middle" fill="#52697a">Lamp, quartz sleeve and sensor alarms</text>
+<!-- chamber -->
+<rect x="540" y="300" width="90" height="270" fill="#dbeafe" stroke="#3a5a72" stroke-width="4"/>
+<rect x="526" y="284" width="118" height="18" rx="4" fill="#cbd5e1" stroke="#3a5a72" stroke-width="3"/>
+<rect x="526" y="568" width="118" height="18" rx="4" fill="#cbd5e1" stroke="#3a5a72" stroke-width="3"/>
+<rect x="566" y="292" width="38" height="286" rx="19" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<!-- lifted lamp -->
+<rect x="577" y="150" width="16" height="140" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<rect x="567" y="138" width="36" height="22" rx="5" fill="#0b2f4a"/>
+<path class="ln" d="M625 250 L625 180" fill="none" stroke="#52697a" stroke-width="4"/>
+<path class="ln" d="M612 194 L625 178 L638 194" fill="none" stroke="#52697a" stroke-width="4"/>
+<!-- sensor -->
+<rect x="630" y="420" width="30" height="24" rx="4" fill="#3a5a72"/>
+<!-- labels -->
+<rect class="box" x="250" y="190" width="250" height="52" rx="26" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="375" y="224" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Lamp every year</text>
+<rect class="box" x="250" y="380" width="250" height="52" rx="26" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="375" y="414" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Clean the sleeve</text>
+<rect class="box" x="700" y="406" width="250" height="52" rx="26" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="825" y="440" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Sensor alarm</text>
+<path class="ln" d="M500 216 L572 216" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<path class="ln" d="M500 406 L564 406" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<path class="ln" d="M700 432 L662 432" fill="none" stroke="#52697a" stroke-width="1.5"/>
+</svg>

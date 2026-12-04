@@ -79,7 +79,7 @@ Put the neutralizer after the softener and the house receives water that is hard
 
 UV works by shining light through a quartz sleeve into the water. Anything that coats the sleeve or absorbs the light reduces the dose that reaches bacteria. VIQUA, a UV manufacturer, lists [ideal water quality for UV](https://viqua.com/uv/pretreatment/) as hardness below 7 grains per gallon (120 ppm), total iron below 0.3 mg/L, manganese below 0.05 mg/L and turbidity below 1 NTU, and recommends a 5-micron filter ahead of the unit. On hard well water, that means the softener and any iron filter go first, and UV goes last, so nothing downstream of it can recontaminate the water.
 
-A UV light does not remove anything. It inactivates microorganisms at the moment the water passes the lamp. That is why it must be last: anything installed after it, including a softener with a resin bed and brine tank, is a place where bacteria can grow again.
+A UV light does not remove anything. It inactivates microorganisms at the moment the water passes the lamp. That is why it must be last: anything installed after it, including a softener with a resin bed and brine tank, is a place where bacteria can grow again. Once it is in place, the lamp, quartz sleeve and prefilter need regular care, set out in [UV water system maintenance](/blog/uv-water-system-maintenance/).
 
 Tannin units use anion resin, which catches negatively charged organic matter. Hardness and iron foul that resin. The usual order on a tannin well is iron filter, softener, then tannin unit, although combination units that mix both resins in one tank are also sold.
 

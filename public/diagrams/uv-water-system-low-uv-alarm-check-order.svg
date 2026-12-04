@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" role="img" aria-labelledby="uvl-title uvl-desc">
+<title id="uvl-title">Low UV alarm on a UV water system: what to check, in order</title>
+<desc id="uvl-desc">Decision chain for a UV water system sensor reading below 50 percent. Check lamp age, then a stained quartz sleeve or sensor window, then low or unsteady voltage, then a change in water quality, then whether the sensor is seated, with the action from the VIQUA owner's manual beside each check.</desc>
+<defs>
+<marker id="uvl-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#52697a"/></marker>
+<marker id="uvl-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="760" height="590" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Low UV alarm: check in this order</text>
+<rect class="box" x="60" y="62" width="300" height="56" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="210" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#dc2626">UV output below 50%</text>
+<text x="210" y="106" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">tone 2 s on, 2 s off; solenoid shuts at 49%</text>
+<!-- checks -->
+<rect class="box" x="60" y="146" width="300" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="170" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">1. Lamp past 9,000 hours?</text>
+<text x="210" y="190" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">about one year of running</text>
+<rect class="box" x="60" y="230" width="300" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="254" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">2. Sleeve or sensor stained?</text>
+<text x="210" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">minerals or sediment on the glass</text>
+<rect class="box" x="60" y="314" width="300" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="338" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">3. Voltage low or unsteady?</text>
+<text x="210" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">pump or fridge on the same circuit</text>
+<rect class="box" x="60" y="398" width="300" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="422" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">4. Has the water changed?</text>
+<text x="210" y="442" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">iron, hardness or turbidity back</text>
+<rect class="box" x="60" y="482" width="300" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="210" y="506" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">5. Sensor seated correctly?</text>
+<text x="210" y="526" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">after cleaning or service</text>
+<!-- down arrows (No) -->
+<path class="ln" d="M210 118 L210 142" fill="none" stroke="#52697a" stroke-width="5" marker-end="url(#uvl-arr)"/>
+<path class="ln" d="M210 202 L210 226" fill="none" stroke="#52697a" stroke-width="5" marker-end="url(#uvl-arr)"/>
+<path class="ln" d="M210 286 L210 310" fill="none" stroke="#52697a" stroke-width="5" marker-end="url(#uvl-arr)"/>
+<path class="ln" d="M210 370 L210 394" fill="none" stroke="#52697a" stroke-width="5" marker-end="url(#uvl-arr)"/>
+<path class="ln" d="M210 454 L210 478" fill="none" stroke="#52697a" stroke-width="5" marker-end="url(#uvl-arr)"/>
+<text x="224" y="136" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">start</text>
+<text x="224" y="220" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">no</text>
+<text x="224" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">no</text>
+<text x="224" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">no</text>
+<text x="224" y="472" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">no</text>
+<!-- yes arrows and actions -->
+<path class="ln" d="M360 174 L426 174" fill="none" stroke="#15803d" stroke-width="5" marker-end="url(#uvl-ok)"/>
+<path class="ln" d="M360 258 L426 258" fill="none" stroke="#15803d" stroke-width="5" marker-end="url(#uvl-ok)"/>
+<path class="ln" d="M360 342 L426 342" fill="none" stroke="#15803d" stroke-width="5" marker-end="url(#uvl-ok)"/>
+<path class="ln" d="M360 426 L426 426" fill="none" stroke="#15803d" stroke-width="5" marker-end="url(#uvl-ok)"/>
+<path class="ln" d="M360 510 L426 510" fill="none" stroke="#15803d" stroke-width="5" marker-end="url(#uvl-ok)"/>
+<text x="380" y="164" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#15803d">yes</text>
+<text x="380" y="248" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#15803d">yes</text>
+<text x="380" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#15803d">yes</text>
+<text x="380" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#15803d">yes</text>
+<text x="380" y="500" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#15803d">yes</text>
+<rect class="box" x="432" y="146" width="290" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="577" y="170" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Replace the lamp</text>
+<text x="577" y="190" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">same size and type, reset timer</text>
+<rect class="box" x="432" y="230" width="290" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="577" y="254" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Clean sleeve and sensor</text>
+<text x="577" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">together; fix the pretreatment</text>
+<rect class="box" x="432" y="314" width="290" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="577" y="338" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Give the UV its own circuit</text>
+<text x="577" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">not on a light switch</text>
+<rect class="box" x="432" y="398" width="290" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="577" y="422" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Have the water analysed</text>
+<text x="577" y="442" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">then service the stage that slipped</text>
+<rect class="box" x="432" y="482" width="290" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="577" y="506" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Reseat the sensor</text>
+<text x="577" y="526" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">until it seals watertight</text>
+<text x="380" y="570" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Causes and actions from the VIQUA VH-series owner's manual, section 5.2.1</text>
+</svg>

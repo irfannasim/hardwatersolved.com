@@ -3545,6 +3545,25 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 
 ---
 
+# Batch Additions 4 — Master Article Plan, Day 2 (2026-12-04)
+
+*Added from `plan/master-article-plan.md` (Day 2, items 019 to 028; the master plan is the queue and tick-box record). Numbering continues from the last entry above.*
+
+### 391. UV Water System Maintenance: Lamp, Quartz Sleeve and Sensor Alarms ✅ Published — 2026-12-04 — /blog/uv-water-system-maintenance/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H5
+- **Funnel role:** Support and retention for owners of an installed UV unit, with a tie-in to the UV guide
+- **Search intent:** How to maintain a whole-house UV system: lamp change, quartz sleeve cleaning, sensor alarms, prefilter and power
+- **Focus keyword:** `UV water system maintenance`
+- **Meta title:** `UV Water System Maintenance: Lamp, Sleeve and Alarm Fixes`
+- **Slug:** `/blog/uv-water-system-maintenance/`
+- **Meta description:** `UV water system maintenance from the maker's manual: change the lamp yearly, clean the quartz sleeve, decode the alarms and keep the prefilter and power on.`
+- **Source:** master article plan item 019
+- **Unique angle:** An alarm decoder table with every VIQUA display code and tone and the manual's own fix, plus an SVG check order for a low UV reading built from the manual's five causes; lamp, sleeve, sensor and sanitizing steps from the VIQUA owner's manual only
+- **Links:** up H5; across well-water-treatment-train-order, filter-before-or-after-water-softener, sediment-prefilter-before-a-softener, why-well-water-chemistry-changes, water-softener-tripping-breaker-or-gfci, water-softener-maintenance-schedule; guide best-uv-systems-for-well-water; in from well-water-treatment-train-order, filter-before-or-after-water-softener, H5
+
+---
+
 # Part 2 — Commercial Intent Layer (112 articles)
 
 *Added 2026-09-29. Part 1 (articles 001–260) is the informational layer and is fully published. Part 2 adds the commercial layer the informational articles hand off to.*
