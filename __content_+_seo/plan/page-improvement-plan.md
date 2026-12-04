@@ -125,7 +125,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **GSC:** 2,290 impressions, 13 clicks, CTR 0.57%, position 25.44. Queries (inferred): "ecowater water refiner" 284 / pos 65.0; "ecowater water refining system" 251 / 52.0; "ecowater water softener" 121 / 21.9; "ecowater systems water refiner" 74 / 34.0.
   - **Missing vs intent:** "refiner" is absent from title, H2s and FAQ. Every source link points to `newstaging.ecowater.com`, a staging host. The same host is linked from 4 other pages (`water-refiner-vs-water-softener`, `culligan-vs-ecowater`, `ecowater-water-softener-cost`, `kinetico-vs-ecowater`).
   - **Edits:**
-    - Replace every `newstaging.ecowater.com` link with the matching ecowater.com production document, after re-reading each one (here and on the 4 other pages, in their own commits).
+    - Staging links: checked 2026-12-04. No public ecowater.com copy of the six sheets exists any more, so the staging links stay; byte-identical Internet Archive fallbacks are listed in `research/audits/staging-links-2026-12-04.md`. Swap them only if a link dies or EcoWater republishes.
     - New H2 "EcoWater Refiner vs EcoWater Softener": what EcoWater's own documents say a "refiner" adds, linking to `water-refiner-vs-water-softener` (info page) for the general answer.
     - seoTitle → "EcoWater Water Softener and Refiner Review: Each Tier" (53 chars).
     - FAQ: "What is an EcoWater water refiner?"
