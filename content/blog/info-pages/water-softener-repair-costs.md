@@ -117,7 +117,7 @@ If a technician fixes one of these, a service call charge is fair. A new valve o
 
 Standard valves from companies like Fleck and Clack are sold through many distributors. Their parts are listed openly, and many plumbers and independent water treatment companies service them. Some dealer brands use their own valve designs, and parts reach homeowners only through that dealer network.
 
-That does not make those valves worse, but it does change the repair economics. Without published prices you cannot check a quote. If the local dealer closes, parts may be hard to find. Before you buy a softener, ask who else can service it and where you would buy a seal kit. After you own one, the same question decides whether a big repair is worth doing.
+That does not make those valves worse, but it does change the repair economics. Without published prices you cannot check a quote. If the local dealer closes, parts may be hard to find. Before you buy a softener, ask who else can service it and where you would buy a seal kit. After you own one, the same question decides whether a big repair is worth doing. The same test, whether you can price every part before you buy, is how the [best budget water softeners](/blog/best-budget-water-softeners/) are ranked.
 
 ## What a Repair Will Not Fix
 

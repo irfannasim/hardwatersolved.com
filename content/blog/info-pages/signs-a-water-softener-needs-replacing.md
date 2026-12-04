@@ -137,7 +137,7 @@ Any of these becomes a replacement sign only when it keeps coming back despite r
 
 ## What Replacing the Softener Will Not Fix
 
-- **The water that killed the old one.** If chlorine, chloramine or iron wore out the resin, a new softener on the same water wears out the same way. Budget for a carbon prefilter or an iron filter as part of the replacement.
+- **The water that killed the old one.** If chlorine, chloramine or iron wore out the resin, a new softener on the same water wears out the same way. Budget for a carbon prefilter or an iron filter as part of the replacement. If cost is the main limit, [budget water softeners ranked on ten-year cost](/blog/best-budget-water-softeners/) shows which affordable units have parts you can still buy.
 - **Wrong sizing.** A unit that was too small for the household cycled its valve to death. A like-for-like replacement repeats the problem, so size the new one from a fresh test and your meter readings.
 - **Problems a softener never solved.** A softener removes hardness. It does not remove bacteria, nitrate, arsenic or lead, and a new one will not change a water test for those.
 - **Leaks outside the softener.** A new unit on old, leaking bypass fittings or a loose drain line still puts water on the floor.
