@@ -34,3 +34,11 @@ New informational and troubleshooting articles come only from `__content_+_seo/p
 3. **After each article is committed,** tick its line in the same commit or the one immediately after it: change `[ ]` to `[x]`, append `done <commit hash> <YYYY-MM-DD>`, and update the Progress line at the top.
 4. **After the day's articles,** run `npm run plan:status`, `npm test`, `npm run build` (which also runs `check:affiliate`) and `npm run check:diagrams` on every new SVG.
 5. **Never write an article whose slug is not in the plan.** Add it to the plan first, with a new permanent ID, after checking it against the published pages (titles, H2s and intent) and the plan's *Dropped/merged* list. `plan:status` fails if a planned slug is duplicated or already published but not ticked.
+6. **Never send a request to Amazon.** Link checks, source checks and any script or writer agent working on an article must skip `amazon.*`, `amzn.to`, `amzn.com` and `a.co` URLs entirely: no `curl`, `fetch`, WebFetch or browser visit, not even a HEAD request. Amazon buttons are verified offline by `check:affiliate` and against `__content_+_seo/research/asin/`, never by visiting the listing. See *Affiliate links* below.
+
+## Affiliate links
+
+- **Hard rule: nothing touches Amazon over the network.** No script, link checker, writer or subagent may send a request to an Amazon host (`amazon.<any tld>` and its subdomains, `amzn.to`, `amzn.com`, `a.co`, Amazon image hosts). This includes one-off checks of a button URL. `check:affiliate` (`scripts/check-affiliate-links.mjs`) checks the tag and format of every Amazon link in the built HTML offline.
+- **Any code that makes outbound requests must skip Amazon by default** by calling `isAmazonUrl()` from `scripts/amazon-guard.mjs` before each request, including redirects. `download-images.mjs` already does. When writing a throwaway link checker in a scratchpad, filter Amazon URLs out before the first request, not after.
+- **Why this rule is spelled out:** on 2026-12-04 a writer agent's link-check loop for `salty-tasting-well-water` ran `curl` against that page's two `amazon.com/dp/` button URLs. No content was taken from the responses, but the request itself broke the rule.
+- ASINs come only from `__content_+_seo/research/asin/` and must already be linked on the site. No price, rating, stock or availability claims.

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import https from 'https';
+import { isAmazonUrl } from './scripts/amazon-guard.mjs';
 
 const CACHE_DIR = path.join(process.cwd(), 'public', 'images', 'pexels');
 
@@ -39,7 +40,9 @@ const downloadImage = (url, dest) => {
     return new Promise((resolve, reject) => {
         // Download optimized 1200px width version to save space
         const fetchUrl = `${url}?auto=compress&cs=tinysrgb&fit=crop&q=80&w=1200`;
-        
+        // Never request Amazon, even through a redirect (see scripts/amazon-guard.mjs).
+        if (isAmazonUrl(fetchUrl)) return reject(new Error('Amazon URL skipped: requests to Amazon are not allowed'));
+
         https.get(fetchUrl, (response) => {
             if (response.statusCode === 200) {
                 const file = fs.createWriteStream(dest);
@@ -49,6 +52,10 @@ const downloadImage = (url, dest) => {
                 });
             } else if (response.statusCode === 301 || response.statusCode === 302) {
                 // Follow redirect
+                if (isAmazonUrl(response.headers.location)) {
+                    response.resume();
+                    return reject(new Error('Redirect to Amazon skipped: requests to Amazon are not allowed'));
+                }
                 https.get(response.headers.location, (res) => {
                     const file = fs.createWriteStream(dest);
                     res.pipe(file);
