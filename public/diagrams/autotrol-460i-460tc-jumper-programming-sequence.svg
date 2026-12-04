@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-labelledby="ajp-title ajp-desc">
+<title id="ajp-title">Autotrol 460i and 460TC timer setting: jumper and TIME SET button sequence</title>
+<desc id="ajp-desc">The Autotrol 460i and 460TC timers are set by moving a jumper to the pins beside each setting name and pressing the TIME SET button. The 460i takes time, hardness and capacity; the 460TC takes time, days between regenerations and clock format. The jumper must go back on the TIME pins afterwards.</desc>
+<defs>
+<marker id="ajp-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3a5a72"/></marker>
+</defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Setting a 460i or 460TC: move the jumper, press TIME SET</text>
+<rect class="box" x="210" y="62" width="340" height="56" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="380" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Power on, open the access door</text>
+<text x="380" y="106" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Outlet not controlled by a wall switch</text>
+<path class="ln" d="M300 118 L210 160" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<path class="ln" d="M460 118 L550 160" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<text x="200" y="186" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0e7490">460i (metered)</text>
+<text x="560" y="186" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0e7490">460TC (time clock)</text>
+<rect class="box" x="40" y="200" width="320" height="66" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="200" y="226" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Jumper on TIME</text>
+<text x="200" y="248" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Press to the nearest hour; PM light</text>
+<rect class="box" x="400" y="200" width="320" height="66" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="560" y="226" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Jumper on TIME</text>
+<text x="560" y="248" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Press to the nearest hour; PM light</text>
+<path class="ln" d="M200 266 L200 292" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<path class="ln" d="M560 266 L560 292" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<rect class="box" x="40" y="298" width="320" height="66" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="200" y="324" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Jumper on HARDNESS</text>
+<text x="200" y="346" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">1 to 99 grains per gallon</text>
+<rect class="box" x="400" y="298" width="320" height="66" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="560" y="324" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Jumper on DAYS</text>
+<text x="560" y="346" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">1 to 30 days between regenerations</text>
+<path class="ln" d="M200 364 L200 390" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<path class="ln" d="M560 364 L560 390" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<rect class="box" x="40" y="396" width="320" height="66" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="200" y="422" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Jumper on CAPACITY</text>
+<text x="200" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">1 to 99 kilograins</text>
+<rect class="box" x="400" y="396" width="320" height="66" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="560" y="422" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Jumper on CLOCK</text>
+<text x="560" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">0 = AM/PM clock, 1 = 24-hour clock</text>
+<path class="ln" d="M200 462 L290 504" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<path class="ln" d="M560 462 L470 504" fill="none" stroke="#3a5a72" stroke-width="5" marker-end="url(#ajp-arr)"/>
+<rect class="box" x="150" y="510" width="460" height="66" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="380" y="536" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Put the jumper back on the TIME pins</text>
+<text x="380" y="558" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#dc2626">Left on any other pins, the display may go blank</text>
+</svg>

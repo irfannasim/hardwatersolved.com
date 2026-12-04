@@ -3547,7 +3547,7 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 
 # Batch Additions 4 — Master Article Plan, Day 2 (2026-12-04)
 
-*Added from `plan/master-article-plan.md` (Day 2, items 019 to 028; the master plan is the queue and tick-box record). Numbering continues from the last entry above.*
+*Added from `plan/master-article-plan.md` (Day 2, items 019 to 029; the master plan is the queue and tick-box record). Numbering continues from the last entry above.*
 
 ### 391. UV Water System Maintenance: Lamp, Quartz Sleeve and Sensor Alarms ✅ Published — 2026-12-04 — /blog/uv-water-system-maintenance/
 - **Publish in:** Batch Additions 4 (master plan Day 2)
@@ -3665,6 +3665,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Source:** master article plan item 028
 - **Unique angle:** The only page on the site for the non-SXT 5600, settings quoted from Pentair's manual: SVGs of the skipper wheel and of the fixed against adjustable regeneration steps; only the refill (salt) step is adjustable, and the brine cam's pound scale holds only with the matching BLFC
 - **Links:** up H8; across metered-vs-timer-based-water-softeners, what-time-should-a-water-softener-regenerate, how-often-should-a-water-softener-regenerate, how-long-does-water-softener-regeneration-take, water-softener-settings-calculator, how-to-set-hardness-on-a-water-softener, how-to-set-the-salt-dose-on-a-water-softener, how-to-set-softener-capacity-and-reserve, water-softener-keeps-losing-settings, how-to-manually-regenerate-a-water-softener, water-softener-will-not-regenerate; guides best-water-softener-replacement-valves, fleck-5600sxt-review; in from metered-vs-timer-based-water-softeners, water-softener-keeps-losing-settings, how-often-should-a-water-softener-regenerate, H8
+
+### 400. Autotrol 255 and Performa Timer Setting: 440i, 460i and 460TC Controls ✅ Published — 2026-12-04 — /blog/autotrol-255-and-performa-timer-setting/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H8
+- **Funnel role:** Setup and support for owners of an older Autotrol valve, with an exit to the replacement valve guide
+- **Search intent:** Setting the clock, days, hardness or capacity on an Autotrol 255 or Performa 440i, 460i or 460TC timer, moving the regeneration hour, and checking the faults the manuals list
+- **Focus keyword:** `autotrol 255 timer setting`
+- **Meta title:** `Autotrol 255 Timer Setting: 440i, 460i and 460TC Controls`
+- **Slug:** `/blog/autotrol-255-and-performa-timer-setting/`
+- **Meta description:** `Set an Autotrol 255 or Performa timer from Pentair's manuals: the 460i jumper pins, the 440i skipper wheel, the regeneration hour and the faults listed.`
+- **Source:** master article plan item 029
+- **Unique angle:** The 400-series controls are set with one TIME SET button and a jumper moved between labelled pins, not a menu, and the regeneration hour moves only by offsetting the clock (SVGs of both); every fault row from Pentair's 255 and Performa manuals split into owner checks and dealer jobs
+- **Links:** up H8; across servicing-a-water-softener-control-valve, metered-vs-timer-based-water-softeners, water-softener-error-code-or-blank-display, how-to-manually-regenerate-a-water-softener, how-to-set-hardness-on-a-water-softener, how-often-should-a-water-softener-regenerate, fleck-5600-mechanical-timer-setting, what-time-should-a-water-softener-regenerate, how-to-set-softener-capacity-and-reserve, water-softener-keeps-losing-settings, water-softener-bypass-valve-testing, water-softener-will-not-regenerate; guide best-water-softener-replacement-valves; in from servicing-a-water-softener-control-valve, water-softener-error-code-or-blank-display, metered-vs-timer-based-water-softeners, H8
 
 ---
 

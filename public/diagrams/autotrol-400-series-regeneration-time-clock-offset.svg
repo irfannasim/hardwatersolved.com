@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="aco-title aco-desc">
+<title id="aco-title">Changing the Autotrol 400 series regeneration time by setting the clock early</title>
+<desc id="aco-desc">The Autotrol 440i, 460i and 460TC timers have a fixed regeneration hour. Setting the displayed clock two hours behind real time moves a 2:00 a.m. regeneration to 4:00 a.m. real time.</desc>
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Clock set 2 hours slow: regeneration moves 2 hours later</text>
+<text x="40" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#52697a">What the timer reads</text>
+<line class="ln" x1="80" y1="140" x2="700" y2="140" stroke="#3a5a72" stroke-width="4"/>
+<line class="ln" x1="80" y1="130" x2="80" y2="150" stroke="#3a5a72" stroke-width="2"/>
+<line class="ln" x1="235" y1="130" x2="235" y2="150" stroke="#3a5a72" stroke-width="2"/>
+<line class="ln" x1="390" y1="130" x2="390" y2="150" stroke="#3a5a72" stroke-width="2"/>
+<line class="ln" x1="700" y1="130" x2="700" y2="150" stroke="#3a5a72" stroke-width="2"/>
+<text x="80" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">8 PM</text>
+<text x="235" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">10 PM</text>
+<text x="390" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">12 AM</text>
+<text x="545" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0e7490">2 AM</text>
+<text x="700" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">4 AM</text>
+<text x="40" y="276" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#52697a">Real time in the house</text>
+<line class="ln" x1="80" y1="240" x2="700" y2="240" stroke="#3a5a72" stroke-width="4"/>
+<line class="ln" x1="80" y1="230" x2="80" y2="250" stroke="#3a5a72" stroke-width="2"/>
+<line class="ln" x1="235" y1="230" x2="235" y2="250" stroke="#3a5a72" stroke-width="2"/>
+<line class="ln" x1="390" y1="230" x2="390" y2="250" stroke="#3a5a72" stroke-width="2"/>
+<line class="ln" x1="700" y1="230" x2="700" y2="250" stroke="#3a5a72" stroke-width="2"/>
+<text x="80" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">10 PM</text>
+<text x="235" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">12 AM</text>
+<text x="390" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">2 AM</text>
+<text x="545" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0e7490">4 AM</text>
+<text x="700" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#0b2f4a">6 AM</text>
+<line class="ln" x1="545" y1="146" x2="545" y2="234" stroke="#0e7490" stroke-width="5"/>
+<circle cx="545" cy="140" r="8" fill="#0e7490"/>
+<circle cx="545" cy="240" r="8" fill="#0e7490"/>
+<text x="560" y="184" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0e7490">Regeneration</text>
+<text x="560" y="202" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0e7490">starts</text>
+<rect class="box" x="40" y="330" width="680" height="66" rx="8" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="380" y="356" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Factory start: 2:00 a.m. on the display (460i, 460TC), about 2:30 a.m. (440i)</text>
+<text x="380" y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Set the clock earlier than real time to regenerate later, later to regenerate earlier</text>
+</svg>

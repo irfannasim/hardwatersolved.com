@@ -137,7 +137,7 @@ This follows Clack's WS1/WS1.25 drawings and service manual.
 
 Autotrol's 255 valve uses a different design. A camshaft pushes rubber valve discs open against a spring. There is no piston and no seal stack. Pentair notes the discs are made from a chloramine-resistant rubber and usually do not need changing, so confirm a specific disc is failing before you take the top plate off. The sealing surface to inspect is the raised ridge under each disc's top shoulder. Check each cavity for debris.
 
-Reassembly is where these valves get damaged. See the screw procedure in the next section.
+Reassembly is where these valves get damaged. See the screw procedure in the next section. If the fault is the timer on top rather than the discs, [setting an Autotrol 255 or Performa timer](/blog/autotrol-255-and-performa-timer-setting/) covers the 440i, 460i and 460TC.
 
 ## Seating and Tightening Cautions
 
