@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 27 of 28 done (1 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 28 of 28 done (0 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -147,7 +147,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
 
 ## Day 3
 
-- [ ] 029 | autotrol-255-and-performa-timer-setting | Autotrol 255 and Performa Timer Setting and Faults | Installation & settings | NOEVID | none | NOEVID
+- [x] 029 | autotrol-255-and-performa-timer-setting | Autotrol 255 and Performa Timer Setting and Faults | Installation & settings | NOEVID | none | NOEVID | done bb7b435 2026-12-04
   - Intent: setting the older Autotrol 255/Performa timers. servicing-a-water-softener-control-valve covers its valve discs, not the timer.
   - Links to: servicing-a-water-softener-control-valve, metered-vs-timer-based-water-softeners, water-softener-error-code-or-blank-display. From: servicing-a-water-softener-control-valve.
   - Sources: Pentair Autotrol 255/Performa manuals.
