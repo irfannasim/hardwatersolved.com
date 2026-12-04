@@ -50,7 +50,7 @@ Refined pellets are close to pure. A [Cargill safety data sheet](https://images.
 **What the residue costs you:**
 
 1. **Sludge on the floor.** Every 1 percent of insoluble material in 480 lb of salt a year, a typical four-person household, is about 5 lb of grit left in the tank each year.
-2. **A blocked brine well or injector.** The [WaterBoss owner's manual](https://www.waterboss.com/wp-content/uploads/2020/07/WB_V4_Manual.pdf) says rock salt "is not recommended because it contains impurities that can plug up the injector assembly." An injector with a plugged throat cannot draw brine, and the water turns hard.
+2. **A blocked brine well or injector.** The [WaterBoss owner's manual](https://www.waterboss.com/wp-content/uploads/2020/07/WB_V4_Manual.pdf) says rock salt "is not recommended because it contains impurities that can plug up the injector assembly." An injector with a plugged throat cannot draw brine, and the water turns hard. On a WaterBoss, the manual's other brine-path causes are covered in [WaterBoss water softener troubleshooting](/blog/waterboss-water-softener-troubleshooting/).
 3. **A slightly bigger salt bill.** A grade that is 96 percent sodium chloride delivers about 4 percent less softening per pound than a pure one.
 
 To see how dirty your own bag is, dissolve a cup of it in a jar of warm water. The method and how to read the result are in [why softener salt looks brown or dirty](/blog/water-softener-salt-looks-brown-or-dirty/).

@@ -3601,6 +3601,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** One SVG calendar grid for the whole train (sediment, iron filter, neutralizer, softener, carbon, UV, yearly well test), each interval tied to the maker's manual or EPA; a table of where a missed upstream task shows up downstream; a yearly service day ordered so the UV goes last
 - **Links:** up H5; across well-water-treatment-train-order, sediment-prefilter-before-a-softener, air-injection-iron-filter-troubleshooting, acid-neutralizer-maintenance, water-softener-maintenance-schedule, carbon-filter-and-water-softener-together, how-well-water-chlorination-systems-work, uv-water-system-maintenance, well-pump-flow-and-backwashing; guide best-uv-systems-for-well-water; in from water-softener-maintenance-schedule, well-water-treatment-train-order, acid-neutralizer-maintenance, H5
 
+### 395. WaterBoss Water Softener Troubleshooting: Settings, Brine and Sediment Faults ✅ Published — 2026-12-04 — /blog/waterboss-water-softener-troubleshooting/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H4
+- **Funnel role:** Support for owners of a WaterBoss (brand troubleshooting)
+- **Search intent:** A WaterBoss owner fixing an E1 to E5 code, hard water, or a salt or brine fault
+- **Focus keyword:** `waterboss water softener troubleshooting`
+- **Meta title:** `WaterBoss Water Softener Troubleshooting: Codes & Fixes`
+- **Slug:** `/blog/waterboss-water-softener-troubleshooting/`
+- **Meta description:** `WaterBoss water softener troubleshooting from the owner's manual: E1 to E5 codes, hard water, salt and brine faults, and what goes to the HelpLine.`
+- **Source:** master article plan item 024
+- **Unique angle:** The whole WaterBoss owner's-manual troubleshooting table, E1 to E5 included, sorted into owner checks and HelpLine jobs; the display used as the diagnostic tool (waterMizer leak check and an SVG of the numbered regeneration readout)
+- **Links:** up H4; across water-softener-error-code-or-blank-display, water-softener-stuck-in-regeneration, water-softener-salt-bridge, how-to-clean-a-water-softener-brine-tank, brine-tank-full-of-water-or-overflowing, water-softener-drain-line-requirements, sediment-prefilter-before-a-softener, water-softener-resin-fouling, iron-filter-before-water-softener, how-to-read-a-water-softener-warranty; guide waterboss-water-softener-review; in from water-softener-error-code-or-blank-display, water-softener-salt-types-compared, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

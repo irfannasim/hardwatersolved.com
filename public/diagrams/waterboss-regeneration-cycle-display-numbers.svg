@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 610" width="760" height="610" role="img" aria-labelledby="wbrc-title wbrc-desc">
+<title id="wbrc-title">WaterBoss regeneration cycle numbers on the display</title>
+<desc id="wbrc-desc">The order of the WaterBoss water softener regeneration readout from the owner's manual: 01 first backwash, 02 brine and slow rinse, 03 second backwash, 04 brine refill, then HO service, with what to watch at each step while troubleshooting.</desc>
+<defs>
+<marker id="wbrc-ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#52697a"/></marker>
+</defs>
+<rect width="760" height="610" fill="#ffffff"/>
+<text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">WaterBoss regeneration: what each display number means</text>
+<rect class="box" x="30" y="66" width="340" height="44" rx="22" fill="#ffffff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="200" y="94" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0e7490">Hold Regenerate about 5 seconds</text>
+<path class="ln" d="M80 110 L80 140" stroke="#52697a" stroke-width="5" marker-end="url(#wbrc-ah)"/>
+
+<rect class="box" x="40" y="150" width="80" height="56" rx="10" fill="#f5f5f4" stroke="#78716c" stroke-width="2.5"/>
+<text x="80" y="186" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">01</text>
+<rect class="box" x="136" y="150" width="350" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="150" y="173" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">First Backwash</text>
+<text x="150" y="194" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Watch: water runs out of the drain line</text>
+<path class="ln" d="M80 206 L80 226" stroke="#52697a" stroke-width="5" marker-end="url(#wbrc-ah)"/>
+
+<rect class="box" x="40" y="234" width="80" height="56" rx="10" fill="#f3eefe" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="80" y="270" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">02</text>
+<rect class="box" x="136" y="234" width="350" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="150" y="257" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Brine/Slow Rinse (cycles 2 and 3)</text>
+<text x="150" y="278" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Watch: brine is drawn out of the cabinet</text>
+<path class="ln" d="M80 290 L80 310" stroke="#52697a" stroke-width="5" marker-end="url(#wbrc-ah)"/>
+
+<rect class="box" x="40" y="318" width="80" height="56" rx="10" fill="#f5f5f4" stroke="#78716c" stroke-width="2.5"/>
+<text x="80" y="354" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">03</text>
+<rect class="box" x="136" y="318" width="350" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="150" y="341" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Second Backwash</text>
+<text x="150" y="362" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Watch: water runs to the drain again</text>
+<path class="ln" d="M80 374 L80 394" stroke="#52697a" stroke-width="5" marker-end="url(#wbrc-ah)"/>
+
+<rect class="box" x="40" y="402" width="80" height="56" rx="10" fill="#dbeafe" stroke="#0e7490" stroke-width="2.5"/>
+<text x="80" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">04</text>
+<rect class="box" x="136" y="402" width="350" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="150" y="425" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Brine Refill</text>
+<text x="150" y="446" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Watch: the valve refills the brine cabinet</text>
+<path class="ln" d="M80 458 L80 478" stroke="#52697a" stroke-width="5" marker-end="url(#wbrc-ah)"/>
+
+<rect class="box" x="40" y="486" width="80" height="56" rx="10" fill="#e0f2f1" stroke="#0e7490" stroke-width="2.5"/>
+<text x="80" y="522" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">HO</text>
+<rect class="box" x="136" y="486" width="350" height="56" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="150" y="509" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Service (shown briefly)</text>
+<text x="150" y="530" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#52697a">Then the soft-water gallons remaining</text>
+
+<path class="ln" d="M506 150 L516 150 L516 458 L506 458" fill="none" stroke="#dc2626" stroke-width="2"/>
+<rect class="box" x="530" y="196" width="200" height="104" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="544" y="221" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Number never changes</text>
+<text x="544" y="243" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Unit stays in</text>
+<text x="544" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">regeneration: see the</text>
+<text x="544" y="283" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">stuck-cycle checks</text>
+<rect class="box" x="530" y="318" width="200" height="104" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="544" y="343" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">E1 to E5 on screen</text>
+<text x="544" y="365" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">Controller error: read</text>
+<text x="544" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">the code table before</text>
+<text x="544" y="405" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">cycling the power</text>
+
+<text x="30" y="584" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">The owner's manual says a regeneration typically takes about 30 minutes.</text>
+</svg>
