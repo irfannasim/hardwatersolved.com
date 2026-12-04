@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="wbh-title wbh-desc">
+<title id="wbh-title">Water softener before or after the water heater</title>
+<desc id="wbh-desc">Illustration of the plumbing order: the cold main may send outdoor taps off on hard water first, then passes through the water softener, and only then feeds the cold taps and the water heater, which supplies the hot taps with softened water.</desc>
+<defs>
+<marker id="wbh-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker>
+<marker id="wbh-as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+</defs>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="72" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Softener first, then the water heater</text>
+<text x="600" y="114" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#52697a">The heater's cold feed must come from the softened side</text>
+<text x="255" y="330" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#c2410c">Cold main</text>
+<path class="ln" d="M255 360 L462 360" fill="none" stroke="#c2410c" stroke-width="8" marker-end="url(#wbh-ah)"/>
+<path class="ln" d="M350 366 L350 422" fill="none" stroke="#c2410c" stroke-width="6" marker-end="url(#wbh-ah)"/>
+<rect class="box" x="255" y="432" width="190" height="76" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="350" y="463" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Outdoor taps</text>
+<text x="350" y="492" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#52697a">may stay hard</text>
+<rect class="box" x="470" y="318" width="140" height="84" rx="12" fill="#ffffff" stroke="#0e7490" stroke-width="4"/>
+<text x="540" y="368" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Softener</text>
+<path class="ln" d="M610 360 L782 360" fill="none" stroke="#0e7490" stroke-width="8" marker-end="url(#wbh-as)"/>
+<text x="696" y="338" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0e7490">soft</text>
+<path class="ln" d="M696 366 L696 422" fill="none" stroke="#0e7490" stroke-width="6" marker-end="url(#wbh-as)"/>
+<rect class="box" x="626" y="432" width="140" height="76" rx="10" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="696" y="478" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Cold taps</text>
+<rect class="box" x="790" y="318" width="155" height="84" rx="12" fill="#f8fafc" stroke="#3a5a72" stroke-width="4"/>
+<text x="867" y="352" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Water</text>
+<text x="867" y="380" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">heater</text>
+<path class="ln" d="M867 312 L867 262" fill="none" stroke="#0e7490" stroke-width="6" marker-end="url(#wbh-as)"/>
+<rect class="box" x="790" y="178" width="155" height="76" rx="10" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="867" y="224" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Hot taps</text>
+<text x="600" y="580" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" fill="#dc2626">Hot water hard but cold soft? Check the heater's feed.</text>
+</svg>

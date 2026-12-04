@@ -88,7 +88,7 @@ A typical US family of four uses roughly 45–60 gallons of hot water a day, so 
 
 ![Plumbing diagram of a water heater teed off before versus after the softener, the error that makes hot water hard and cold water soft](/diagrams/water-heater-plumbed-before-vs-after-softener.svg "If the heater's cold feed leaves the main before the softener, hot water stays hard")
 
-If the hot water never softens, the heater is taking its cold feed from the untreated side of the system.
+If the hot water never softens, the heater is taking its cold feed from the untreated side of the system. Why the heater must always be on the softened side, and which other lines may branch off first, is in [water softener before or after the water heater](/blog/water-softener-before-or-after-water-heater/).
 
 **This happens for three reasons, and only one of them is deliberate:**
 

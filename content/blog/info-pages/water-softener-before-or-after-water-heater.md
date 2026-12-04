@@ -1,13 +1,14 @@
 ---
 title: "Should a Softener Go Before or After the Water Heater?"
-seoTitle: "Water Softener Before or After the Water Heater? Before"
-seoDescription: "The softener goes before the water heater, on the cold main. Why the heater needs soft water, which cold lines may branch off first, and how to check yours."
+seoTitle: "Water Softener Before or After Water Heater? Check the Lines"
+seoDescription: "Hot water hard but cold soft? A softener belongs before the water heater. How to check which side your heater's cold feed is on, and what may skip it."
 excerpt: "A water softener always goes before the water heater. The heater is the appliance hard water damages most, and softeners are rated only for cold water. The real planning question is which cold lines may branch off ahead of the softener, and why the heater can never be one of them. This page covers that, plus a four-step diagnostic for houses that already have it wrong."
 date: "2026-09-26"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Installation and Setup"
-featuredImage: "https://images.pexels.com/photos/34938441/pexels-photo-34938441.jpeg"
-ogImageAlt: "Technician fitting valves and supply piping beneath a white storage water heater tank, with a red expansion vessel and blue filter housings nearby"
+featuredImage: "/diagrams/water-softener-before-or-after-water-heater-featured.svg"
+ogImageAlt: "Illustration of the plumbing order: the cold main may send outdoor taps off on hard water, then passes through the water softener before feeding the cold taps and the water heater, which supplies the hot taps"
 faqs:
   - question: "Does a water softener go before or after the water heater?"
     answer: "Before. The softener belongs on the cold main ahead of the water heater so the heater receives softened water. Heat drives calcium carbonate out of solution, so the heater is where hard water does the most damage, and softeners are rated for cold water only. One manufacturer lists 40°F to 110°F as the maximum water temperature range."
@@ -25,7 +26,7 @@ faqs:
 
 For **water softener before or after water heater**, the answer is always before. The softener goes on the cold main, and the heater takes its cold feed from the softened side. The heater is the appliance hard water damages most, because heat drives calcium carbonate out of solution onto elements and tank walls. Softeners are rated for cold water only, so they cannot be installed after the heater.
 
-That answer is easy. The harder part is plumbing. Several cold lines are commonly branched off before the softener on purpose, and the heater's cold feed ends up among them more often than it should. This page covers which lines may branch off early, why the heater cannot, how to keep hot water out of the softener, and how to diagnose a house that already has it wrong. For choosing the room and spot, see the hub page on [where to install a water softener](/blog/where-to-install-a-water-softener/).
+That answer is easy. The harder part is plumbing, and the sign that it went wrong is **hot water that tests hard while cold water tests soft**. Several cold lines are commonly branched off before the softener on purpose, and the heater's cold feed ends up among them more often than it should. This page covers which lines may branch off early, why the heater cannot, how to keep hot water out of the softener, and how to diagnose a house that already has it wrong. For choosing the room and spot, see the hub page on [where to install a water softener](/blog/where-to-install-a-water-softener/).
 
 ## Water Softener Before or After Water Heater: Why Before Is the Only Answer
 

@@ -111,7 +111,7 @@ The same logic applies to the pipework. The question of whether soft water short
 
 The benefit depends heavily on the heater's age and condition when the softener arrives.
 
-**A new heater, softened from day one,** gets the full benefit. Almost no scale forms, a gas unit keeps its rated efficiency, and an electric unit's elements stay clean. The only extra job is the anode check. If you are replacing a heater and planning a softener anyway, installing the softener first, or at the same time, is the best order.
+**A new heater, softened from day one,** gets the full benefit. Almost no scale forms, a gas unit keeps its rated efficiency, and an electric unit's elements stay clean. The only extra job is the anode check. If you are replacing a heater and planning a softener anyway, installing the softener first, or at the same time, is the best order. On the plumbing, the softener always goes [before the water heater](/blog/water-softener-before-or-after-water-heater/), with the heater's cold feed taken from the softened side.
 
 **A heater of three to eight years** has some scale, but usually not enough to have damaged the lining. Flush it once when the softener goes in, check the anode at the same visit, and it should settle into the easier maintenance routine above. This is also the group most likely to find a well-worn anode, because nobody has looked at it.
 
