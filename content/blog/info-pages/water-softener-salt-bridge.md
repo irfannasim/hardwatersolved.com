@@ -134,7 +134,7 @@ Breaking the bridge fixes today. These conditions decide whether you are doing i
 
 ## Getting Softening Back Afterwards
 
-Clearing the bridge does not soften the water. The resin is still fully exhausted, and the brine tank still needs time to make usable brine.
+Clearing the bridge does not soften the water. The resin is still fully exhausted, and the brine tank still needs time to make usable brine. The recovery is the same as for a softener that [ran out of salt](/blog/water-softener-ran-out-of-salt/).
 
 1. **Return the unit to service** if you bypassed it.
 2. **Check the water level under the salt.** A few inches is normal. If the tank is flooded with water well up into the salt, you have a separate fault and the bridge was a symptom rather than the cause.

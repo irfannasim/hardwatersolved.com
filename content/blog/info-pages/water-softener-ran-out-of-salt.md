@@ -1,14 +1,14 @@
 ---
 title: "How to Restart a Softener After Running Out of Salt"
 seoTitle: "Water Softener Ran Out of Salt? 5 Easy Steps to Recover"
-seoDescription: "Water softener ran out of salt? Refilling is not enough. Give the salt at least 2 hours to make brine, run a manual cycle, then decide if a second is needed."
+seoDescription: "Water softener ran out of salt? Refilling is not enough: wait 2 hours for brine, run a manual cycle, test, and check a tank that is now full of water."
 excerpt: "The kettle is scaling again, the soap will not lather, and the brine tank turns out to be empty. Pouring in a bag of salt feels like the fix, but the resin is completely exhausted and the salt has not dissolved yet, so the next regeneration may rinse the bed with barely salty water. Recovery takes a wait, a manual cycle, a test, sometimes a second cycle, and a flush of the hard water already sitting in the water heater."
 date: "2026-09-24"
-updatedDate: "2026-09-25"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
-featuredImage: "https://images.pexels.com/photos/6690851/pexels-photo-6690851.jpeg"
-ogImageAlt: "Heap of fine white salt crystals in a wooden bowl with a wooden scoop, the kind of dry salt that has to dissolve into brine before an emptied softener can regenerate"
+featuredImage: "/diagrams/water-softener-ran-out-of-salt-featured.svg"
+ogImageAlt: "Illustration of the six-step recovery after a water softener ran out of salt: add salt, wait at least two hours, regenerate while watching the brine level, test the next morning, a second cycle only if needed, then flush the water heater"
 faqs:
   - question: "What happens if my water softener runs out of salt?"
     answer: "The softener keeps regenerating on its normal schedule, but it draws plain water instead of brine, so the resin is rinsed rather than recharged. Once the resin's remaining capacity is used up, hard water passes straight through to the taps. The control does not detect this. Pentair's Fleck troubleshooting table lists no salt in the brine tank as a cause of hard water, with the correction to add salt and keep the salt level above the water level."
@@ -20,6 +20,8 @@ faqs:
     answer: "Normally not. Manufacturers treat an empty brine tank as a cause of hard water whose fix is simply adding salt, not as a repair. The resin is exhausted, not destroyed, and regenerating it with good brine restores it. The main exceptions are well water with significant iron or manganese, which can foul an exhausted bed faster, and a unit that ran empty for so long that scale formed in the water heater and fixtures in the meantime."
   - question: "Should I regenerate my water softener twice after running out of salt?"
     answer: "Only if a test after the first regeneration shows the water is still not soft. Test a cold softened tap the morning after the first cycle. If it reads at or near zero, one cycle was enough. If it still reads a few grains, give the brine tank at least two hours after the first cycle's refill, then run a second regeneration. Autotrol's Logix controls can queue a second cycle automatically, shown as X2 on the display."
+  - question: "Why is my brine tank full of water after running out of salt?"
+    answer: "Running out of salt does not add water. A tank that refills after each regeneration normally holds a few inches of water under the salt, and with no salt on top it is just easier to see. Water standing well up into the new salt, or a level that rises after each cycle, is a separate fault: Fleck's troubleshooting table lists a plugged drain line flow control, a plugged injector, a timer not cycling, and debris in the brine valve or brine line flow control. More salt will not lower it."
   - question: "Why is my water still hard after adding salt to my softener?"
     answer: "Most often because no regeneration has run with proper brine yet: the salt needs time to dissolve and the softener needs a regeneration to use it. If you have waited, regenerated and the water is still hard, check for a salt bridge, confirm the brine tank level falls during the brine draw step, and check that the bypass valve is fully in service. Persistent hardness after two good cycles points to the brine draw system, the settings or worn resin."
 ---
@@ -88,8 +90,6 @@ Start an immediate regeneration with your control's long press: Fleck's SXT uses
 
 ## Step 4: Test, Then Decide Whether a Second Cycle Is Needed
 
-![Brushed nickel faucet on a white vanity, the kind of cold softened tap to flush and test the morning after an emptied softener's first regeneration](https://images.pexels.com/photos/10099095/pexels-photo-10099095.jpeg)
-
 One regeneration is not guaranteed to restore a bed that ran completely dry. There are two reasons.
 
 - **The first cycle's brine may have been weaker than normal**, especially if the wait was short.
@@ -129,6 +129,22 @@ Usually not. The resin is exhausted, not worn out, and good brine restores it. T
 - **Scale in appliances.** Every day on hard water adds scale to the water heater, kettle and fixtures. The longer the gap, the more there is to clean.
 - **Iron on well water.** If the raw water carries iron or manganese, an exhausted bed can collect more of it than usual. Fleck's troubleshooting table links iron in treated water to a fouled mineral bed, with corrections that include checking backwash and brine draw, regenerating more often and lengthening the backwash. Orange or brown backwash water during the recovery cycle is the sign; see [water softener resin fouling](/blog/water-softener-resin-fouling/).
 - **Old resin revealed.** A bed that was already near the end of its life may never recover full capacity. Running out of salt did not cause that, but it can be the moment it shows.
+
+## If the Brine Tank Is Full of Water After You Refill
+
+An empty salt tank and a tank full of water are different faults, and the first does not cause the second. Running out of salt takes away the salt, not the valve's control of the water: each regeneration still draws water out during brine draw and puts a set amount back during refill.
+
+**What normal looks like.** On a tank that refills at the end of regeneration, a few inches of water sit under the salt between cycles. Fleck's [5600SXT manual](https://www.pentair.com/content/dam/extranet/web/nam/fleck/manuals/42684-fleck-5600sxt-downflow-manual.pdf) has about 1 inch (25 mm) of water placed above the grid plate at start-up, and says the refill water "must come above the grid plate and make contact with the salt." With no salt on top, that water is simply easier to see, so it can look like more than it is. A tank set to pre-fill sits nearly dry between cycles by design.
+
+**What is not normal.** Water standing well up into the new salt, or a level that climbs after each regeneration, means more water is going in than is being drawn out. The same manual's troubleshooting table lists five causes of "Excessive water in brine tank":
+
+- a plugged drain line flow control,
+- a plugged injector system,
+- a timer that is not cycling,
+- foreign material in the brine valve, and
+- foreign material in the brine line flow control.
+
+None of them is a lack of salt, so a second bag will not bring the level down. The brine-level check in Step 3 shows it: if the level does not fall during the brine step, brine is not being drawn. [Why a brine tank is full of water or overflowing](/blog/brine-tank-full-of-water-or-overflowing/) takes those causes in order, starting with how to stop the water.
 
 ## If the Water Is Still Hard After Two Cycles
 

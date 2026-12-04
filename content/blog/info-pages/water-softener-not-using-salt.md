@@ -186,7 +186,7 @@ This article is the starting point for softener mechanical faults on this site. 
 
 The observation test proves brine is leaving the tank. It does not prove the brine is strong, and it does not prove the resin is healthy.
 
-**Weak brine.** If the salt was only just added, or the tank sits in a cold space, brine may not be saturated. The Clack manual advises waiting at least two hours after adding salt to an empty tank before regenerating. Four hours is a safer margin.
+**Weak brine.** If the salt was only just added, or the tank sits in a cold space, brine may not be saturated. The Clack manual advises waiting at least two hours after adding salt to an empty tank before regenerating. Four hours is a safer margin. The rest of the recovery from an empty tank is in [restarting a softener that ran out of salt](/blog/water-softener-ran-out-of-salt/).
 
 **Tired resin.** A bed that sat exhausted for months while a bridge starved it can foul with iron or organics, and a softener drawing brine perfectly will still fail to soften. If hardness stays high after two good regenerations, read [water softener resin fouling](/blog/water-softener-resin-fouling/).
 

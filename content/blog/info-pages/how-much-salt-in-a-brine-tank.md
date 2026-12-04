@@ -118,7 +118,7 @@ Either way the water is going hard, and confirming that is the first step — th
 
 The other failure direction gets less attention because it is less common, but the recovery has a step people skip.
 
-**What running out actually does.** Regeneration still runs on schedule. The valve sequences normally, the injector draws, and it draws water rather than brine. The bed is rinsed but not recharged, and hard water reaches the taps within days as residual capacity runs out. No harm comes to the resin from a short period without salt.
+**What running out actually does.** Regeneration still runs on schedule. The valve sequences normally, the injector draws, and it draws water rather than brine. The bed is rinsed but not recharged, and hard water reaches the taps within days as residual capacity runs out. No harm comes to the resin from a short period without salt. The recovery is set out step by step, with the manufacturers' own timings, in [what to do when a water softener ran out of salt](/blog/water-softener-ran-out-of-salt/).
 
 **What it looks like from inside the house.** Scale returning on the kettle, soap that will not lather, a change in how water feels in the shower. These usually show up before anyone thinks to check the tank.
 

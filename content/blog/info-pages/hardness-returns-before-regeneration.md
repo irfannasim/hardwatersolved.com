@@ -45,7 +45,7 @@ Two cycles of data is enough. Then read the pattern.
 |---|---|---|---|
 | Hard on the same day of every cycle, gradually climbing | The bed is exhausting predictably, just sooner than the valve thinks | Hardness setting too low, or the unit is undersized | Free, then possibly equipment |
 | Hard at random — fine for six days once, two days the next | The bed is not being used evenly | Channelling, fouling, or low flow through the bed | Cheap to inspect |
-| Was fine, then went hard abruptly and stayed hard | A cycle did not happen, or happened without salt | Missed regeneration, salt bridge, power cut clock reset | Free |
+| Was fine, then went hard abruptly and stayed hard | A cycle did not happen, or happened without salt | Missed regeneration, [an empty salt tank](/blog/water-softener-ran-out-of-salt/), salt bridge, power cut clock reset | Free |
 | Hard only in the last evening before regeneration | The bed is right, the safety margin is not | Reserve set too low or to zero | Free |
 
 ![Four illustrative charts of hardness returning before water softener regeneration: capacity, channelling, missed cycle and reserve patterns](/diagrams/water-softener-hardness-breakthrough-timing-signatures.svg "Illustrative patterns: the day hardness appears in the cycle names the fault")
