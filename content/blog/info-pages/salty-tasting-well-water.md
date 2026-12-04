@@ -101,7 +101,7 @@ One reading does not prove intrusion. USGS cautions that chloride is naturally h
 
 ### Road salt
 
-![A snowplow truck spreading road salt on a snowy road during a winter storm, a common source of chloride in shallow private wells](https://images.pexels.com/photos/35826495/pexels-photo-35826495.jpeg)
+![Cross-section of a salted road and a salt storage pile beside a private well: meltwater carries chloride down through thin soil to bedrock near the surface, where the well casing ends, with markers for Wisconsin DNR's three road salt questions](/diagrams/road-salt-to-shallow-well-cross-section.svg "Heavy salting, bedrock close to the surface and a shallow casing are the three clues")
 
 Connecticut's health department calls road salt, "both its storage and application to roads in winter," a significant source of sodium and chloride in groundwater. A USGS study of [chloride in the glacial aquifer system](https://pubs.usgs.gov/sir/2009/5086/) of the northern United States found the highest chloride in shallow wells in urban areas. In its river-basin data, the density of major roads was one of the factors that best explained the highest chloride levels.
 

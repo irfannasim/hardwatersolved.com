@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="rsw-title rsw-desc">
+<title id="rsw-title">How road salt can reach a shallow private well</title>
+<desc id="rsw-desc">Cross-section of a salted road and a salt storage pile beside a private well. Meltwater carries chloride down through thin soil towards bedrock close to the surface, where the well's casing ends and an open borehole continues into the rock. Numbered markers match Wisconsin DNR's three road salt questions: heavy winter salting nearby, bedrock close to the surface, and a shallow well casing.</desc>
+<defs>
+<marker id="rsw-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#dc2626"/></marker>
+</defs>
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="380" y="38" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">How road salt can reach a shallow well</text>
+<rect x="30" y="172" width="510" height="138" fill="#f1f5f9"/>
+<rect x="30" y="310" width="510" height="160" fill="#cbd5e1"/>
+<path class="ln" d="M30 172 L540 172" fill="none" stroke="#3a5a72" stroke-width="2"/>
+<path class="ln" d="M30 310 L540 310" fill="none" stroke="#3a5a72" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="40" y="160" width="210" height="12" fill="#3a5a72"/>
+<circle cx="70" cy="157" r="2.5" fill="#ffffff" stroke="#3a5a72" stroke-width="1"/>
+<circle cx="100" cy="156" r="2.5" fill="#ffffff" stroke="#3a5a72" stroke-width="1"/>
+<circle cx="135" cy="157" r="2.5" fill="#ffffff" stroke="#3a5a72" stroke-width="1"/>
+<circle cx="170" cy="156" r="2.5" fill="#ffffff" stroke="#3a5a72" stroke-width="1"/>
+<circle cx="205" cy="157" r="2.5" fill="#ffffff" stroke="#3a5a72" stroke-width="1"/>
+<circle cx="235" cy="156" r="2.5" fill="#ffffff" stroke="#3a5a72" stroke-width="1"/>
+<circle cx="64" cy="128" r="13" fill="#dc2626"/>
+<text x="64" y="133" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="86" y="134" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Salted road</text>
+<path d="M285 172 L330 118 L375 172 Z" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="330" y="104" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Salt storage pile</text>
+<path class="ln" d="M110 182 L140 262" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#rsw-arr)"/>
+<path class="ln" d="M200 182 L240 262" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#rsw-arr)"/>
+<path class="ln" d="M330 182 L380 258" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#rsw-arr)"/>
+<path class="ln" d="M392 266 L446 300" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#rsw-arr)"/>
+<text x="150" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Meltwater carries chloride down</text>
+<text x="40" y="200" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">Thin soil</text>
+<rect class="box" x="430" y="122" width="80" height="34" rx="6" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<text x="470" y="144" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Well</text>
+<rect x="464" y="156" width="12" height="154" fill="#ffffff" stroke="#3a5a72" stroke-width="2"/>
+<rect x="464" y="310" width="12" height="120" fill="#dbeafe" stroke="#3a5a72" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="502" cy="284" r="13" fill="#dc2626"/>
+<text x="502" y="289" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="64" cy="350" r="13" fill="#dc2626"/>
+<text x="64" y="355" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="86" y="356" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Bedrock close to the surface</text>
+<text x="380" y="452" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">Open borehole below the casing</text>
+<path class="ln" d="M384 448 L460 420" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<text x="560" y="140" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">Wisconsin DNR asks:</text>
+<rect class="box" x="560" y="160" width="180" height="58" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="574" y="184" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">1. Heavy salting</text>
+<text x="574" y="204" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">in winter nearby?</text>
+<rect class="box" x="560" y="232" width="180" height="58" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="574" y="256" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">2. Bedrock close</text>
+<text x="574" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">to the surface?</text>
+<rect class="box" x="560" y="304" width="180" height="58" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="574" y="328" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">3. Shallow well</text>
+<text x="574" y="348" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#52697a">casing?</text>
+<text x="380" y="500" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Schematic, not to scale. Questions from Wisconsin DNR; road salt storage and spreading named by Connecticut DPH.</text>
+</svg>
