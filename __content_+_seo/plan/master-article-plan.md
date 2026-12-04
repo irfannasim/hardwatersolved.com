@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 25 of 28 done (3 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 26 of 28 done (2 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -136,7 +136,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: owner-level checks on a three-compartment tank before a dealer visit.
   - Links to: water-softener-error-code-or-blank-display, when-to-call-a-water-softener-technician; guide: hague-watermax-review. From: when-to-call-a-water-softener-technician.
   - Sources: Hague WaterMax owner's manual (60-series manual already cited).
-- [ ] 027 | fleck-2510-5810-9100-error-codes | Fleck 2510SXT, 5810 and 9100SXT Error Codes | Troubleshooting (valve) | NOEVID ("fleck 5600 sxt" 27/22.3 and "fleck 5600 water softener" 12/21.6 are the nearest) | B0BZK1T59B (Fleck 5800SXT meter valve, IPW), B0BVGSG7DS (AFWFilters Fleck 5600SXT head) | ASIN-OK
+- [x] 027 | fleck-2510-5810-9100-error-codes | Fleck 2510SXT, 5810 and 9100SXT Error Codes | Troubleshooting (valve) | NOEVID ("fleck 5600 sxt" 27/22.3 and "fleck 5600 water softener" 12/21.6 are the nearest) | B0BZK1T59B (Fleck 5800SXT meter valve, IPW), B0BVGSG7DS (AFWFilters Fleck 5600SXT head) | ASIN-OK | done b109cd1 2026-12-04
   - Intent: the codes the existing cross-manufacturer table explicitly leaves out ("Other Fleck … controls have their own tables").
   - Links to: water-softener-error-code-or-blank-display, servicing-a-water-softener-control-valve; guides: fleck-9100sxt-review, best-water-softener-replacement-valves. From: water-softener-error-code-or-blank-display.
   - Sources: Pentair Fleck 2510SXT, 5810/5812 and 9100SXT service manuals.
