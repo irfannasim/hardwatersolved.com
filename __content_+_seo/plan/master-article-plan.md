@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 19 of 28 done (9 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 20 of 28 done (8 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -112,7 +112,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: annual lamp change, sleeve cleaning, what the UV sensor alarm means, prefiltering. Equipment upkeep, not disinfection claims.
   - Links to: well-water-treatment-train-order, filter-before-or-after-water-softener; guide: best-uv-systems-for-well-water. From: well-water-treatment-train-order.
   - Sources: VIQUA VH410/VH410M owner's manual (already cited on the UV guide).
-- [ ] 021 | well-water-musty-or-earthy-smell | Musty, Earthy or Fishy Well Water: Non-Sulfur Odors Traced | Well water | NOEVID (sulfur cluster 1,110 impr on the sulfur guide) | B01M8L30KQ (Oceanic 1 cu ft GAC on Fleck 5600), B00D0I7WN2 (AFWFilters catalytic carbon 15) | ASIN-OK
+- [x] 021 | well-water-musty-or-earthy-smell | Musty, Earthy or Fishy Well Water: Non-Sulfur Odors Traced | Well water | NOEVID (sulfur cluster 1,110 impr on the sulfur guide) | B01M8L30KQ (Oceanic 1 cu ft GAC on Fleck 5600), B00D0I7WN2 (AFWFilters catalytic carbon 15) | ASIN-OK | done 6f9365e 2026-12-04
   - Intent: odors that are not rotten egg. Chemical, fuel or solvent odors are sent to the health department and a lab, with no treatment advice.
   - Links to: sulfur-smell-after-water-softener, brine-tank-smells, iron-bacteria-in-well-water; guide: best-carbon-prefilters-for-water-softeners. From: sulfur-smell-after-water-softener, brine-tank-smells.
   - Sources: university extension taste-and-odor guides; EPA private wells.
