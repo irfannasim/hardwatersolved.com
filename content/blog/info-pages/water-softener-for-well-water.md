@@ -166,6 +166,7 @@ This page is the hub for our well-water guides. Start with the one that matches 
 - [How a well water chlorination system works](/blog/how-well-water-chlorination-systems-work/)
 - [Acid neutralizer maintenance: calcite top-ups and backwash](/blog/acid-neutralizer-maintenance/)
 - [UV water system maintenance: lamp, quartz sleeve and sensor alarms](/blog/uv-water-system-maintenance/)
+- [Well water treatment maintenance calendar: every stage on one schedule](/blog/well-water-treatment-maintenance-calendar/)
 
 **Other problems softeners don't fix**
 - [Sulfur smell after a water softener](/blog/sulfur-smell-after-water-softener/)

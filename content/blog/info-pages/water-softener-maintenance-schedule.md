@@ -26,7 +26,7 @@ faqs:
 
 A **water softener maintenance schedule** comes down to five minutes a month and one hour a year. Monthly: check the salt, probe for a bridge, record the meter, look for leaks and test a tap. Yearly: clean the brine tank and injector, test raw against soft water, and check the settings. Those two routines prevent most faults that lead to service calls.
 
-The monthly meter reading is the piece most people leave out, and it is the most useful. It shows capacity loss months before the water turns hard.
+The monthly meter reading is the piece most people leave out, and it is the most useful. It shows capacity loss months before the water turns hard. On a well with an iron filter, neutralizer or UV as well, the [well water treatment maintenance calendar](/blog/well-water-treatment-maintenance-calendar/) puts every stage on one schedule.
 
 ## The Water Softener Maintenance Schedule at a Glance
 

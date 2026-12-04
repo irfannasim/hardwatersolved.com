@@ -143,6 +143,6 @@ Some problems keep coming back however often you top up or backwash:
 | Hardness between stages | Two weeks after each top-up | Calcite adds hardness (Clack) |
 | Full lab panel | Yearly, or when readings drift | Well chemistry changes over time |
 
-[Virginia Cooperative Extension](https://www.pubs.ext.vt.edu/442/442-665/442-665.html) puts the rule simply: maintain the device to the manufacturer's specifications, or it may not work as intended. Where your manual gives an interval, it wins over this table.
+[Virginia Cooperative Extension](https://www.pubs.ext.vt.edu/442/442-665/442-665.html) puts the rule simply: maintain the device to the manufacturer's specifications, or it may not work as intended. Where your manual gives an interval, it wins over this table. To fit these checks around the other stages on a well, see the [well water treatment maintenance calendar](/blog/well-water-treatment-maintenance-calendar/).
 
 Good acid neutralizer maintenance is mostly measurement. Mark the bed, read the outlet pH under load and log every top-up. Within a year you will know your own interval instead of guessing at one. Back on the [water softener for well water](/blog/water-softener-for-well-water/) hub, the rest of the well series covers the stages around it.

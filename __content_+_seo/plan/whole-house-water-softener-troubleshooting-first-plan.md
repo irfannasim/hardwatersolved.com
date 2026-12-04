@@ -3588,6 +3588,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** Chloride, not sodium, is the marker: a working softener adds sodium but no chloride, so raw against softened chloride (plus sulfate, TDS and hardness) separates source chloride from brine carry-over; each source matched to timing clues from USGS, EPA and four state agencies; SVG of saltwater upconing
 - **Links:** up H5; across why-softened-water-tastes-salty, sodium-in-softened-water, how-does-a-whole-house-water-softener-work, home-water-test-vs-lab-test, why-well-water-chemistry-changes, florida-well-water-treatment, reverse-osmosis-and-water-softener-together; guide best-ro-systems-to-pair-with-a-water-softener; in from why-softened-water-tastes-salty, florida-well-water-treatment, H5
 
+### 394. Well Water Treatment Maintenance Calendar: Every Stage, Every Season ✅ Published — 2026-12-04 — /blog/well-water-treatment-maintenance-calendar/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H5
+- **Funnel role:** Retention and ownership: one schedule that routes owners to each stage's page
+- **Search intent:** A well owner with several treatment stages wants one maintenance schedule for all of them
+- **Focus keyword:** `well water treatment maintenance calendar`
+- **Meta title:** `Well Water Treatment Maintenance Calendar: 7 Stages, 1 Plan`
+- **Slug:** `/blog/well-water-treatment-maintenance-calendar/`
+- **Meta description:** `A well water treatment maintenance calendar for sediment, iron filter, neutralizer, softener, carbon, UV and the yearly well test, with each maker's interval.`
+- **Source:** master article plan item 023
+- **Unique angle:** One SVG calendar grid for the whole train (sediment, iron filter, neutralizer, softener, carbon, UV, yearly well test), each interval tied to the maker's manual or EPA; a table of where a missed upstream task shows up downstream; a yearly service day ordered so the UV goes last
+- **Links:** up H5; across well-water-treatment-train-order, sediment-prefilter-before-a-softener, air-injection-iron-filter-troubleshooting, acid-neutralizer-maintenance, water-softener-maintenance-schedule, carbon-filter-and-water-softener-together, how-well-water-chlorination-systems-work, uv-water-system-maintenance, well-pump-flow-and-backwashing; guide best-uv-systems-for-well-water; in from water-softener-maintenance-schedule, well-water-treatment-train-order, acid-neutralizer-maintenance, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

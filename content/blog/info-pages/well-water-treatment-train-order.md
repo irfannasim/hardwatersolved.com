@@ -163,4 +163,4 @@ A correct well water treatment order only lets each stage do its job. It cannot 
 - **The softener still cannot stand in for any other stage.** It removes hardness and a little dissolved iron. It does not correct pH, remove oxidized iron, bacteria or sulfide, or disinfect. See [can a water softener remove iron](/blog/can-a-water-softener-remove-iron/).
 - **The water can change after installation.** A train designed on one test can outgrow its settings. See [why well water chemistry changes](/blog/why-well-water-chemistry-changes/).
 
-Get the lab results first. Choose the stages the numbers call for, and put them in the well water treatment order above. Add sample ports between stages so you can check each one against the stage before it.
+Get the lab results first. Choose the stages the numbers call for, and put them in the well water treatment order above. Add sample ports between stages so you can check each one against the stage before it. Once the train is running, the [well water treatment maintenance calendar](/blog/well-water-treatment-maintenance-calendar/) puts every stage's upkeep on one schedule.

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="wmc-title wmc-desc">
+<title id="wmc-title">Well water treatment maintenance calendar for every stage</title>
+<desc id="wmc-desc">A well water treatment maintenance calendar grid. Rows are the sediment filter, iron filter, acid neutralizer, softener, carbon filter, UV system and the well lab test, in the order water meets them. Columns run from every few days to every few years. Dashed jobs are run by the valve automatically; solid jobs are done by the owner.</desc>
+<defs>
+<marker id="wmc-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+</defs>
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Well water treatment maintenance calendar</text>
+<text x="380" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Stages in the order the water meets them; take your own maker's interval where it differs</text>
+<!-- column headers -->
+<text x="206" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Every</text>
+<text x="206" y="115" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">few days</text>
+<text x="322" y="107" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Monthly</text>
+<text x="438" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Every</text>
+<text x="438" y="115" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">few months</text>
+<text x="554" y="107" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Yearly</text>
+<text x="670" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Every</text>
+<text x="670" y="115" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">few years</text>
+<!-- water direction arrow -->
+<path class="ln" d="M22 140 L22 548" fill="none" stroke="#0e7490" stroke-width="5" marker-end="url(#wmc-ar)"/>
+<!-- row labels -->
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0b2f4a">
+<text x="38" y="164">Sediment</text>
+<text x="38" y="222">Iron filter</text>
+<text x="38" y="280">Neutralizer</text>
+<text x="38" y="338">Softener</text>
+<text x="38" y="396">Carbon</text>
+<text x="38" y="454">UV</text>
+<text x="38" y="512">Well test</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#52697a">
+<text x="38" y="182">filter</text>
+<text x="38" y="240">air injection</text>
+<text x="38" y="298">calcite</text>
+<text x="38" y="356">salt-based</text>
+<text x="38" y="414">filter</text>
+<text x="38" y="472">VIQUA VH410</text>
+<text x="38" y="530">certified lab</text>
+</g>
+<!-- cells: x = 152, 268, 384, 500, 616 ; w = 108 ; rows y = 138 + 58*i ; h = 50 -->
+<g fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5">
+<!-- sediment -->
+<rect class="box" x="268" y="138" width="108" height="50" rx="6"/>
+<rect class="box" x="384" y="138" width="108" height="50" rx="6"/>
+<!-- iron -->
+<rect class="box" x="152" y="196" width="108" height="50" rx="6" stroke-dasharray="5 4" fill="#ffffff"/>
+<rect class="box" x="268" y="196" width="108" height="50" rx="6"/>
+<rect class="box" x="500" y="196" width="108" height="50" rx="6"/>
+<rect class="box" x="616" y="196" width="108" height="50" rx="6"/>
+<!-- neutralizer -->
+<rect class="box" x="152" y="254" width="108" height="50" rx="6" stroke-dasharray="5 4" fill="#ffffff"/>
+<rect class="box" x="384" y="254" width="108" height="50" rx="6"/>
+<rect class="box" x="500" y="254" width="108" height="50" rx="6"/>
+<!-- softener -->
+<rect class="box" x="268" y="312" width="108" height="50" rx="6"/>
+<rect class="box" x="500" y="312" width="108" height="50" rx="6"/>
+<rect class="box" x="616" y="312" width="108" height="50" rx="6"/>
+<!-- carbon -->
+<rect class="box" x="152" y="370" width="108" height="50" rx="6" stroke-dasharray="5 4" fill="#ffffff"/>
+<rect class="box" x="384" y="370" width="108" height="50" rx="6"/>
+<rect class="box" x="616" y="370" width="108" height="50" rx="6"/>
+<!-- uv -->
+<rect class="box" x="268" y="428" width="108" height="50" rx="6"/>
+<rect class="box" x="384" y="428" width="108" height="50" rx="6"/>
+<rect class="box" x="500" y="428" width="108" height="50" rx="6"/>
+<rect class="box" x="616" y="428" width="108" height="50" rx="6"/>
+<!-- well -->
+<rect class="box" x="500" y="486" width="108" height="50" rx="6"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0b2f4a">
+<!-- sediment -->
+<text x="322" y="159">Log the</text><text x="322" y="176">gauges</text>
+<text x="438" y="159">Change at</text><text x="438" y="176">8-10 psi rise</text>
+<!-- iron -->
+<text x="206" y="217">Backwash</text><text x="206" y="234">3 days or less</text>
+<text x="322" y="217">Check days</text><text x="322" y="234">left and clock</text>
+<text x="554" y="217">Settings and</text><text x="554" y="234">air draw</text>
+<text x="670" y="217">Media: about</text><text x="670" y="234">5 years</text>
+<!-- neutralizer -->
+<text x="206" y="275">Backwash, if</text><text x="206" y="292">backwashing</text>
+<text x="438" y="275">Outlet pH,</text><text x="438" y="292">bed level</text>
+<text x="554" y="275">Top up, then</text><text x="554" y="292">retest hardness</text>
+<!-- softener -->
+<text x="322" y="333">Salt, meter,</text><text x="322" y="350">tap test</text>
+<text x="554" y="333">Brine tank,</text><text x="554" y="350">injector</text>
+<text x="670" y="333">Resin sample</text><text x="670" y="350">3-5 years</text>
+<!-- carbon -->
+<text x="206" y="391">Backwash on</text><text x="206" y="408">day override</text>
+<text x="438" y="391">Total chlorine</text><text x="438" y="408">at outlet</text>
+<text x="670" y="391">Media when</text><text x="670" y="408">chlorine shows</text>
+<!-- uv -->
+<text x="322" y="449">Power light,</text><text x="322" y="466">no alarm</text>
+<text x="438" y="449">5 micron</text><text x="438" y="466">every 6 months</text>
+<text x="554" y="449">Lamp, sleeve,</text><text x="554" y="466">sensor</text>
+<text x="670" y="449">Sleeve if it</text><text x="670" y="466">won't clean</text>
+<!-- well -->
+<text x="554" y="507">Coliform,</text><text x="554" y="524">nitrate, TDS, pH</text>
+</g>
+<!-- legend and events -->
+<rect class="box" x="38" y="560" width="686" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="54" y="574" width="34" height="18" rx="4" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="98" y="588" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">Valve does it; you check it ran</text>
+<rect x="340" y="574" width="34" height="18" rx="4" fill="#f8fafc" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="384" y="588" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0b2f4a">You do it</text>
+<text x="54" y="612" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dc2626">Test the well now after flooding, well repairs, or a change in taste, odor or color (EPA)</text>
+</svg>
