@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 1 of 15 done (14 open).**
+**Progress: 2 of 15 done (13 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -47,7 +47,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** none. No verified product fits a drain-location question.
   - **Risk:** legality differs by state and county. Only state rules that have been read may be named; everything else stays "check your local code".
 
-- [ ] P002 | water-softener-ran-out-of-salt | Position 10.3 on 1,596 impressions; strong procedure, but nothing on the common "tank full of water after running out" case, no diagram, and only 3 pages link to it | 1
+- [x] P002 | water-softener-ran-out-of-salt | Position 10.3 on 1,596 impressions; strong procedure, but nothing on the common "tank full of water after running out" case, no diagram, and only 3 pages link to it | 1 | done 2be2ad9 2026-12-04
   - **GSC:** 1,596 impressions, 14 clicks, CTR 0.88%, position 10.26. Query seen: "water softener ran out of salt and filled with water" 4 / pos 2.5 (the sheet's row cap hides most of this page's long tail).
   - **Missing vs intent:** the H1 ("How to Restart a Softener After Running Out of Salt") and seoTitle differ in wording, which is fine, but no H2 or FAQ covers high water in the brine tank after a refill, the most common follow-up. The 5-step recovery is text only. Inbound links: 3.
   - **Edits:**
