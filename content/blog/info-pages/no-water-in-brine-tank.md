@@ -4,7 +4,7 @@ seoTitle: "No Water in Brine Tank? When It's Normal and When It's Not"
 seoDescription: "A dry brine tank is normal on pre-fill softeners and mid-regeneration. A timing check shows whether yours is normal or a refill fault, and what to fix."
 excerpt: "You lift the lid, push the salt aside and find no water underneath. Before ordering parts, find out when your softener refills. Some are built to sit dry until a couple of hours before regenerating, every tank is nearly empty for a stretch in the middle of a regeneration, and in a lot of tanks the water is simply hidden under the salt. A few minutes with a flashlight and the regeneration clock tells you whether you have a design feature or a refill that has stopped working."
 date: "2026-09-23"
-updatedDate: "2026-09-25"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
 featuredImage: "https://images.pexels.com/photos/11873897/pexels-photo-11873897.jpeg"
@@ -19,7 +19,7 @@ faqs:
   - question: "How much water should be in my brine tank?"
     answer: "On a post-fill tank, typically a few inches, enough to cover the grid plate or the bottom of the brine well by an inch or so; the Fleck 5600SXT manual specifies about an inch above the grid plate at start-up. The exact amount depends on the salt setting, because the refill is sized to dissolve that much salt. On a pre-fill tank, very little water sits in the tank between cycles."
   - question: "Can I add water to my brine tank manually?"
-    answer: "Yes, as a temporary measure while you find the fault. Add a few gallons, enough to cover the grid plate or the base of the brine well, then wait at least two to four hours for the salt to dissolve before running a manual regeneration. Do not keep topping it up by hand indefinitely, because the valve should be refilling it; a tank that needs manual water every time has a refill fault."
+    answer: "Not as a fix. The Fleck 5600SXT manual's only instruction to put water in the brine tank is at installation, about an inch above the grid plate before any salt goes in, and Clack's WS1 manual gives none. Check the water under the salt, but do not pour any in. Softeners set to pre-fill sit nearly dry between cycles by design. A tank that should hold water but is dry has a refill fault, and the valve should be refilling it; find that fault rather than topping the tank up by hand. Our guide to how much salt to keep in a brine tank gives the same advice."
   - question: "What happens if there is no water in the brine tank?"
     answer: "No brine is made, so the softener regenerates with nothing to recharge the resin. Hardness returns within days as the resin runs out of capacity, and the salt level stops dropping because none of it is dissolving. The softener continues to cycle normally and shows no error, which is why this fault can run for weeks before anyone notices."
 ---
@@ -132,16 +132,15 @@ A genuine refill failure is not an emergency, but it is not harmless either.
 
 **Confirm with a test.** A hardness test at a cold tap tells you whether the softener has actually run out. The method is in [how to check if your water softener is working](/blog/how-to-check-if-water-softener-is-working/).
 
-## A Stopgap While You Find the Fault
+## Should You Pour Water In While You Find the Fault?
 
-If you need soft water before the repair:
+No. The manuals give no hand-filling stopgap. The Fleck 5600SXT manual's only instruction to put water in the brine tank is at installation, about an inch above the grid plate before any salt goes in. The Clack WS1 manual says nothing about adding water. [How much salt to keep in a brine tank](/blog/how-much-salt-in-a-brine-tank/) gives the same advice for every softener: check the water under the salt, but do not pour any in.
 
-1. **Add water by hand** — a few gallons, enough to cover the grid plate or the bottom of the brine well by an inch or two.
-2. **Wait at least two hours,** better four. The Clack manual advises waiting at least two hours after filling an empty tank with salt before regenerating, so the brine can reach strength.
-3. **Run a manual regeneration.**
-4. **Test the water afterwards.**
+What to do instead:
 
-This works once or twice. It is not a fix. A tank that needs water carried to it every cycle has a refill fault that will not clear itself.
+1. **Check whether the tank should be dry.** A valve set to pre-fill refills the brine tank about two hours before regeneration and sits nearly dry between cycles by design.
+2. **If it should hold water, treat the dry tank as a refill fault** and work through the causes above. Carrying water to it hides the fault without clearing it.
+3. **Test the water at a cold tap** so you know whether the softener has actually run out.
 
 ## Where This Check Runs Out
 
@@ -162,6 +161,6 @@ This works once or twice. It is not a fix. A tank that needs water carried to it
 7. **Water enters but disappears:** look for leaks and cracks.
 8. **Valve never reaches refill:** work on the control.
 9. **Check the refill time** against the salt setting.
-10. **Stopgap if needed:** add water by hand, wait, regenerate, test.
+10. **Do not pour water in by hand.** A dry tank that should hold water has a refill fault; fix that, then test.
 
 No water in the brine tank is one of the few softener symptoms that is as likely to be correct as broken. The water is either hidden under the salt, waiting for a pre-fill, or gone because the refill has failed — and a flashlight and the regeneration clock tell those three apart before you need a single tool.
