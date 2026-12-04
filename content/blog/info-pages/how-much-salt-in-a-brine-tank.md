@@ -4,7 +4,7 @@ seoTitle: "How Much Salt Should Be in a Brine Tank? The Right Level"
 seoDescription: "How much salt in a brine tank: a few inches above the water line, never more than two thirds full. Overfilling bridges; refilling late means hard water."
 excerpt: "Two pieces of advice circulate about brine tank salt levels and they contradict each other. The bag says keep it full. The manual says do not. One of them is written by the people who sell you salt, and following it reliably produces the hardened crust that stops the softener working — which is then diagnosed as a fault and fixed with a service call. There is a correct band, it is narrower than most people think, and it is measured against the water line rather than the tank."
 date: "2026-09-22"
-updatedDate: "2026-09-25"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
 featuredImage: "https://images.pexels.com/photos/11616420/pexels-photo-11616420.jpeg"
@@ -21,7 +21,7 @@ faqs:
   - question: "What happens if there is too much salt in a brine tank?"
     answer: "Nothing good and nothing useful. Brine reaches saturation with far less salt than most tanks hold, so extra salt does not produce stronger brine or better softening. What it does produce is weight on the lower layers, which compacts and fuses them into a bridge, and a larger surface exposed to humid air, which accelerates the same process. Overfilled tanks also make it harder to spot a bridge, because the level appears healthy either way."
   - question: "What happens if a water softener runs out of salt?"
-    answer: "Regeneration still runs on schedule but draws plain water instead of brine, so the resin is not recharged and hard water reaches the taps within days. No damage is done to the resin by running empty briefly. Refill the tank, wait about four hours for the brine to reach saturation, then run two manual regenerations a day apart to bring a fully exhausted bed back to capacity."
+    answer: "Regeneration still runs on schedule but draws plain water instead of brine, so the resin is not recharged and hard water reaches the taps within days. No damage is done to the resin by running empty briefly. Refill the tank and wait at least two hours before regenerating, the minimum Clack's WS1 manual gives for fresh salt to become brine; waiting longer does no harm. Then run one manual regeneration and test a cold tap the next morning. Run a second regeneration only if the water is still not soft."
 ---
 
 **How much salt in a brine tank** comes down to one rule: keep it three to four inches above the water line, between one third and two thirds of the tank's height, and at least six inches below the rim. Below that band the softener runs out of brine. Above it, the salt fuses into a bridge.
@@ -126,10 +126,10 @@ The other failure direction gets less attention because it is less common, but t
 
 1. **Add salt to the working band** — two thirds, not the rim.
 2. **Confirm there is water in the tank.** Some units need water present to draw brine; if the tank is bone dry, add three to five gallons.
-3. **Wait at least four hours.** Brine saturation is not instant. Salt needs contact time to reach full concentration, and this is the step almost everyone skips.
-4. **Run a manual regeneration.** A single cycle will only partially recharge a fully exhausted bed.
-5. **Run a second one the next day.** This is what restores full capacity.
-6. **Test at the kitchen tap.** Hardness should read at or near zero.
+3. **Wait at least two hours.** Brine is not instant: salt needs contact time to dissolve. Clack's [WS1 manual](https://www.clackcorp.com/wp-content/uploads/2025/10/V3115_WS1_1.25.pdf) says that if the brine tank does not contain salt, "fill with salt and wait at least 2 hours before regenerating." Longer, such as overnight, does no harm, and this is the step almost everyone skips.
+4. **Run one manual regeneration.** Pentair's [Fleck 5600SXT manual](https://www.pentair.com/content/dam/extranet/web/nam/fleck/manuals/42684-fleck-5600sxt-downflow-manual.pdf) lists "No salt is in brine tank" as a cause of hard water, with the correction to add salt and "maintain salt level above water level." A bed that started fully exhausted can come out of one cycle with less usable capacity than usual.
+5. **Test at the kitchen tap the next morning.** At or near zero means you are done.
+6. **Run a second regeneration only if the test calls for it,** at least two hours after the first cycle's refill so that water has time to become brine.
 
 **If hardness persists after two cycles with confirmed brine,** the empty tank was a symptom rather than the whole cause, and the next place to look is [why hardness returns before the next regeneration](/blog/hardness-returns-before-regeneration/).
 

@@ -4,7 +4,7 @@ seoTitle: "Water Softener Salt Bridge: How to Find and Break It"
 seoDescription: "A water softener salt bridge leaves a full-looking tank with no brine underneath. The broom handle test finds it in ten seconds and costs nothing to fix."
 excerpt: "The brine tank looks fine. It is two-thirds full of salt, the lid closes, nothing is leaking — and the house has been hard for three weeks. A salt bridge is the fault that hides behind a reassuring surface, because the salt you can see is welded into an arch with an empty void beneath it, and the water underneath never touches a grain. It takes ten seconds to confirm, costs nothing to fix, and comes back within months unless you change what caused it."
 date: "2026-09-22"
-updatedDate: "2026-09-25"
+updatedDate: "2026-12-04"
 author: "Irfan Nasim"
 category: "Softener Troubleshooting"
 featuredImage: "https://images.pexels.com/photos/12842079/pexels-photo-12842079.jpeg"
@@ -138,9 +138,9 @@ Clearing the bridge does not soften the water. The resin is still fully exhauste
 
 1. **Return the unit to service** if you bypassed it.
 2. **Check the water level under the salt.** A few inches is normal. If the tank is flooded with water well up into the salt, you have a separate fault and the bridge was a symptom rather than the cause.
-3. **Wait at least four hours before regenerating.** Brine saturation is not instant — salt needs contact time with water to reach full strength. Regenerating immediately draws weak brine and wastes the cycle.
-4. **Run a manual regeneration.** Then run a second one the following day. The first only partially recharges a badly depleted bed.
-5. **Test the water after the second cycle.** Hardness at the kitchen tap should read at or near zero.
+3. **Wait at least two hours before regenerating.** Brine is not instant: salt needs contact time with water to dissolve. Clack's [WS1 manual](https://www.clackcorp.com/wp-content/uploads/2025/10/V3115_WS1_1.25.pdf) gives at least 2 hours after adding salt to a tank without it, and longer does no harm. Regenerating immediately draws weak brine and wastes the cycle.
+4. **Run one manual regeneration.** A bed that has sat exhausted can come out of one cycle with less usable capacity than usual.
+5. **Test the water the next morning.** Hardness at the kitchen tap should read at or near zero. If it still reads a few grains, run a second regeneration, at least two hours after the first cycle's refill.
 6. **Mark the salt level and date it.** A strip of tape on the tank wall does it. In two weeks the level must have visibly dropped. If it has not, either the bridge reformed or the softener is not drawing brine at all — a distinct fault covered in [why hardness returns before the next regeneration](/blog/hardness-returns-before-regeneration/).
 
 **If hardness stays high after two full cycles with confirmed brine strength, the bridge was not the whole story.** Long-running bridges starve the resin for months, and a bed that has sat exhausted can foul. That possibility is worked through in [what is water softener resin fouling](/blog/water-softener-resin-fouling/).
@@ -167,7 +167,7 @@ The prevention is unglamorous and it works.
 6. **Use warm water and an hour of patience** on anything that resists.
 7. **Scoop out chunks that survive a hand squeeze.**
 8. **Check the tank floor** for a sludge layer, which is a different problem entirely.
-9. **Wait four hours,** then run two regenerations a day apart.
+9. **Wait at least two hours,** run one regeneration, test the next morning, and run a second only if the water is still not soft.
 10. **Test the water, tape-mark the salt level, and check in two weeks** that it has fallen.
 
 The reason this fault costs people months of hard water is not that it is difficult. It is that a full-looking tank is the most convincing alibi in the system, and nobody thinks to interrogate it. Ten seconds with a broom handle settles the question permanently.
