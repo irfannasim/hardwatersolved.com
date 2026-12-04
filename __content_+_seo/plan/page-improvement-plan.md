@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 3 of 15 done (12 open).**
+**Progress: 4 of 15 done (11 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -72,7 +72,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** none. No verified product fits.
   - **Risk:** doses differ between manuals and bleach strengths (5.25% vs 6–8.25%). Any new figure must be quoted with its strength; do not convert doses without stating the arithmetic.
 
-- [ ] P004 | culligan-water-softener-review | The site's largest impression pool (10,047) at position 10.6 with 3 clicks; brand searchers want models, cost and how to get a quote, and the page is linked from only one other page | 1
+- [x] P004 | culligan-water-softener-review | The site's largest impression pool (10,047) at position 10.6 with 3 clicks; brand searchers want models, cost and how to get a quote, and the page is linked from only one other page | 1 | done 8286a13 2026-12-04
   - **GSC:** 10,047 impressions, 3 clicks, CTR 0.03%, position 10.63. Queries (inferred): "culligan water softener" 6,978 / pos 9.4; "culligan water softeners" 1,058 / 10.6; "water softener culligan" 369 / 9.2; "culligan soft water" 344 / 11.8; "culligan water softener prices" 83 / 16.2.
   - **Missing vs intent:** most of these searches are navigational (people looking for Culligan itself), so CTR will stay low; the realistic target is the review and price share of them. The title leads with "Review", the first paragraph is about the franchise model, and the lineup is the third H2. Sources are culligan.com only. Inbound links: 1 (`renting-vs-buying-a-water-softener`).
   - **Edits:**
