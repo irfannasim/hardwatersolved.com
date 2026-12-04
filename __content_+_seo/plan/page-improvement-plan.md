@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 2 of 15 done (13 open).**
+**Progress: 3 of 15 done (12 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -59,7 +59,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** none. Salt is not a verified ASIN on the site.
   - **Risk:** the normal brine-tank water level differs by valve (dry vs wet brine tank designs). State only what the cited manuals say.
 
-- [ ] P003 | how-to-sanitize-a-water-softener | Searchers say "disinfect" and "bleach in the brine tank"; the page ranks 38–60 for those words because neither appears in its title, H2s or opening | 1
+- [x] P003 | how-to-sanitize-a-water-softener | Searchers say "disinfect" and "bleach in the brine tank"; the page ranks 38–60 for those words because neither appears in its title, H2s or opening | 1 | done 3751670 2026-12-04
   - **GSC:** 1,370 impressions, 21 clicks, CTR 1.53%, position 12.52. Queries (inferred): "disinfect water softener" 51 / pos 56.4; "sanitize water softener" 47 / 38.8; "adding bleach to water softener brine tank" 47 / 41.5; "how to disinfect water softener" 39 / 59.9; "how to sanitize a water softener" 9 / 17.7. The *Dropped/merged* row "Disinfect or sanitize a softener" points here.
   - **Missing vs intent:** "disinfect" appears only as "disinfection/disinfected" in body text. The page says the dose goes into the brine well, not the brine tank, but no heading answers "can I add bleach to the brine tank" directly. The brine-tank cleaning queries belong to `how-to-clean-a-water-softener-brine-tank`; keep the two pages separate and cross-linked rather than competing.
   - **Edits:**
