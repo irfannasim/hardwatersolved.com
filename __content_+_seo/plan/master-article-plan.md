@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 23 of 28 done (5 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 24 of 28 done (4 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -128,7 +128,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: WaterBoss-specific settings, sediment and brine faults. The review covers buying, not fixing.
   - Links to: water-softener-not-using-salt, water-softener-error-code-or-blank-display; guide: waterboss-water-softener-review. From: water-softener-not-using-salt.
   - Sources: WaterBoss owner's manual (already cited).
-- [ ] 025 | aquasure-harmony-troubleshooting | Aquasure Harmony Troubleshooting: Aquatrol Settings and Faults | Troubleshooting (brand) | NOEVID ("aquasure harmony series alternatives" 36/5.3 is commercial) | none | NOEVID
+- [x] 025 | aquasure-harmony-troubleshooting | Aquasure Harmony Troubleshooting: Aquatrol Settings and Faults | Troubleshooting (brand) | NOEVID ("aquasure harmony series alternatives" 36/5.3 is commercial) | none | NOEVID | done 22eacb0 2026-12-04
   - Intent: programming the Aquatrol head and fixing its common faults. The review covers buying, not fixing.
   - Links to: how-to-set-hardness-on-a-water-softener, water-softener-settings-calculator; guide: aquasure-harmony-review. From: how-to-set-hardness-on-a-water-softener.
   - Sources: Aquasure Harmony Series owner's manual (already cited).
