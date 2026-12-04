@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 18 of 28 done (10 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 19 of 28 done (9 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -108,7 +108,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
 
 ## Day 2
 
-- [ ] 019 | uv-water-system-maintenance | UV Water System Maintenance: Lamp, Quartz Sleeve and Sensor Alarms | Well water | CLUSTER: best-uv-systems-for-well-water 10/41.1 | B00LQK8Y06 (VIQUA VH410M), B0054RB5HG (VIQUA VH410) | ASIN-OK, NEEDS-ASIN (replacement lamp and sleeve)
+- [x] 019 | uv-water-system-maintenance | UV Water System Maintenance: Lamp, Quartz Sleeve and Sensor Alarms | Well water | CLUSTER: best-uv-systems-for-well-water 10/41.1 | B00LQK8Y06 (VIQUA VH410M), B0054RB5HG (VIQUA VH410) | ASIN-OK, NEEDS-ASIN (replacement lamp and sleeve) | done 1f443bc 2026-12-04
   - Intent: annual lamp change, sleeve cleaning, what the UV sensor alarm means, prefiltering. Equipment upkeep, not disinfection claims.
   - Links to: well-water-treatment-train-order, filter-before-or-after-water-softener; guide: best-uv-systems-for-well-water. From: well-water-treatment-train-order.
   - Sources: VIQUA VH410/VH410M owner's manual (already cited on the UV guide).
