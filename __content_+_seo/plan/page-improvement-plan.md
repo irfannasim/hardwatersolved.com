@@ -1,6 +1,6 @@
 # Page Improvement Plan: existing pages with demand that rank or click poorly
 
-**Progress: 6 of 15 done (9 open).**
+**Progress: 7 of 15 done (8 open).**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks it, together with the master plan.*
 
@@ -108,7 +108,7 @@ Created 2026-12-04. This is a proposal: nothing on the site has been edited yet.
   - **Amazon buttons:** B0FWTXRMW6 (GE GXSH35W) and B0GMYSW7MG (EcoPure EPH130) were matched by the owner on 2026-12-04 (`asin-verification-checklist.md`, rows 1–2): keep all four buttons, but state no manufacturer or warranty detail for those two from their listings.
   - **Risk:** the warranty and lineup come from whirlpoolwatersolutions.com documents; re-read them before quoting.
 
-- [ ] P007 | kinetico-water-softener-review | Position 21.7 on 3,076 impressions: off page one for "kinetico water softener" and "reviews", and its prices rest on a single dealer site | 2
+- [x] P007 | kinetico-water-softener-review | Position 21.7 on 3,076 impressions: off page one for "kinetico water softener" and "reviews", and its prices rest on a single dealer site | 2 | done 7bd951b 2026-12-04
   - **GSC:** 3,076 impressions, 9 clicks, CTR 0.29%, position 21.73. Queries (inferred): "kinetico water softener" 699 / pos 18.2; "kinetico water softeners" 167 / 24.5; "are kinetico systems worth it?" 77 / 31.4; "kinetico water softener reviews" 71 / 23.9; "kinetico water softener review" 63 / 17.6.
   - **Missing vs intent:** the title is framed as a cost model; the "is it worth it" question is answered only inside the cost section. Sources: kinetico.com and one dealer (watercenterplaza.com). Inbound links: 3.
   - **Edits:**
