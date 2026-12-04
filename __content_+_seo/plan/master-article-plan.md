@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 20 of 28 done (8 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 21 of 28 done (7 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -116,7 +116,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: odors that are not rotten egg. Chemical, fuel or solvent odors are sent to the health department and a lab, with no treatment advice.
   - Links to: sulfur-smell-after-water-softener, brine-tank-smells, iron-bacteria-in-well-water; guide: best-carbon-prefilters-for-water-softeners. From: sulfur-smell-after-water-softener, brine-tank-smells.
   - Sources: university extension taste-and-odor guides; EPA private wells.
-- [ ] 022 | salty-tasting-well-water | Salty-Tasting Well Water: Chloride, Saltwater Intrusion or the Softener? | Well water | NOEVID (Florida article covers coastal TDS in passing) | B005LJ8EXU (iSpring RCC7AK), B00I0ZGOZM (APEC ROES-50) | ASIN-OK
+- [x] 022 | salty-tasting-well-water | Salty-Tasting Well Water: Chloride, Saltwater Intrusion or the Softener? | Well water | NOEVID (Florida article covers coastal TDS in passing) | B005LJ8EXU (iSpring RCC7AK), B00I0ZGOZM (APEC ROES-50) | ASIN-OK | done 5c599e5 2026-12-04
   - Intent: telling chloride in the source apart from softener brine carry-over. why-softened-water-tastes-salty covers only the softener cause.
   - Links to: why-softened-water-tastes-salty, florida-well-water-treatment, reverse-osmosis-and-water-softener-together; guide: best-ro-systems-to-pair-with-a-water-softener. From: why-softened-water-tastes-salty, florida-well-water-treatment.
   - Sources: USGS on saltwater intrusion; EPA secondary standard for chloride; state health guidance.
