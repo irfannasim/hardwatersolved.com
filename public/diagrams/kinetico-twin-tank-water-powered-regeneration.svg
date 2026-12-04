@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" role="img" aria-labelledby="ktt-title ktt-desc">
+<title id="ktt-title">How a Kinetico twin-tank softener regenerates without electricity</title>
+<desc id="ktt-desc">Diagram of a Kinetico non-electric twin-tank water softener: hard water drives a built-in meter and valve, tank 1 softens the water going to the house, and at the set volume the valve switches service to the other tank and sends soft water and brine through the used one to regenerate it, then on to the drain.</desc>
+<defs>
+<marker id="ktt-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker>
+<marker id="ktt-as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7490"/></marker>
+<marker id="ktt-ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7c3aed"/></marker>
+<marker id="ktt-ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#78716c"/></marker>
+</defs>
+<rect width="760" height="540" fill="#ffffff"/>
+<text x="380" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Kinetico twin tank: regeneration without electricity</text>
+<text x="40" y="88" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Hard water in</text>
+<path class="ln" d="M40 100 L272 100" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#ktt-ah)"/>
+<rect class="box" x="280" y="68" width="200" height="64" rx="10" fill="#f8fafc" stroke="#3a5a72" stroke-width="2"/>
+<text x="380" y="95" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Meter and valve</text>
+<text x="380" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">driven by moving water</text>
+<path class="ln" d="M480 100 L712 100" fill="none" stroke="#0e7490" stroke-width="4" marker-end="url(#ktt-as)"/>
+<text x="720" y="88" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0e7490">Soft water to house</text>
+<path class="ln" d="M300 132 L300 160 L180 160 L180 188" fill="none" stroke="#c2410c" stroke-width="3" marker-end="url(#ktt-ah)"/>
+<path class="ln" d="M220 196 L220 172 L340 172 L340 140" fill="none" stroke="#0e7490" stroke-width="3" marker-end="url(#ktt-as)"/>
+<path class="ln" d="M440 132 L440 188" fill="none" stroke="#0e7490" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ktt-as)"/>
+<text x="452" y="168" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0e7490">soft water to regenerate</text>
+<rect class="box" x="150" y="196" width="100" height="230" rx="40" fill="#ecfeff" stroke="#0e7490" stroke-width="3"/>
+<text x="200" y="456" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Tank 1: in service</text>
+<rect class="box" x="400" y="196" width="100" height="230" rx="40" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="450" y="456" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Tank 2: regenerating</text>
+<rect class="box" x="600" y="290" width="110" height="136" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="655" y="363" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Brine drum</text>
+<path class="ln" d="M600 330 L508 330" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#ktt-ab)"/>
+<text x="554" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#7c3aed">brine</text>
+<path class="ln" d="M500 400 L560 400 L560 470 L600 470" fill="none" stroke="#78716c" stroke-width="3" marker-end="url(#ktt-ad)"/>
+<text x="608" y="475" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#78716c">to drain</text>
+<text x="380" y="510" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">The meter counts gallons. At the set volume the valve switches service to the fresh tank and regenerates the used one.</text>
+</svg>

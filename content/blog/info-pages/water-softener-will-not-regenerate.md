@@ -167,7 +167,7 @@ That diagnosis has its own guide: [why a water softener is not using salt](/blog
 
 ## Timer and Metered Units Fail Differently
 
-The type of control you own changes which of these checks matters most. A water-powered Kinetico has no power supply, clock or board at all, so it has its own short list in [Kinetico water softener troubleshooting](/blog/kinetico-water-softener-troubleshooting/).
+The type of control you own changes which of these checks matters most. A water-powered Kinetico has no power supply, clock or board at all, so it has its own short list in [Kinetico water softener troubleshooting](/blog/kinetico-water-softener-troubleshooting/). How that water-powered design works, and whether it is worth its price, is covered in the [Kinetico water softener review](/blog/kinetico-water-softener-review/).
 
 | | Timer-based (time clock) | Metered (demand-initiated) |
 |---|---|---|
