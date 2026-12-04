@@ -12,10 +12,12 @@
 //  - an item marked done lacks "done <commit hash> <YYYY-MM-DD>"
 //  - a planned (open or on-hold) slug already exists as a published article
 //  - the "Progress: X of N done" line does not match the counts
+// Also checks __content_+_seo/plan/page-improvement-plan.md (see page-plan-status.mjs).
 // Not part of the production build.
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { checkPagePlan } from './page-plan-status.mjs';
 
 const ROOT = process.cwd();
 const PLAN = path.join(ROOT, '__content_+_seo', 'plan', 'master-article-plan.md');
@@ -89,6 +91,16 @@ console.log(`  done ${done.length} | open ${open.length} | on hold ${hold.length
 if (next.length) console.log(`  next up: ${next.join(', ')}`);
 for (const w of warnings) console.log(`  WARN  ${w}`);
 for (const e of errors) console.log(`  ERROR ${e}`);
+
+const PAGE_PLAN = path.join(ROOT, '__content_+_seo', 'plan', 'page-improvement-plan.md');
+if (fs.existsSync(PAGE_PLAN)) {
+    const pp = checkPagePlan(fs.readFileSync(PAGE_PLAN, 'utf8'), published);
+    console.log(`plan:status  ${path.relative(ROOT, PAGE_PLAN)}`);
+    console.log(`  done ${pp.done.length} | open ${pp.open.length} | on hold ${pp.hold.length}`);
+    if (pp.next.length) console.log(`  next up: ${pp.next.join(', ')}`);
+    for (const e of pp.errors) console.log(`  ERROR ${e}`);
+    errors.push(...pp.errors);
+}
 if (errors.length) {
     console.log(`plan:status FAILED (${errors.length} error${errors.length === 1 ? '' : 's'})`);
     process.exit(1);
