@@ -32,7 +32,7 @@ The genuinely interesting case is different: the smell that **appeared after** t
 
 ![Flexible kitchen faucet over a stainless steel sink, the tap used for the hot-versus-cold odour comparison](https://images.pexels.com/photos/32633673/pexels-photo-32633673.jpeg)
 
-Do this before anything else. It costs nothing and eliminates whole categories of cause.
+Do this before anything else. It costs nothing and eliminates whole categories of cause. If the water smells musty, earthy or fishy rather than of rotten eggs, the checks differ: see [musty, earthy or fishy well water](/blog/well-water-musty-or-earthy-smell/).
 
 1. Fill a glass from the **cold tap**, carry it away from the sink — drain odours contaminate the test — and smell it.
 2. Repeat with the **hot tap**, again away from the sink.

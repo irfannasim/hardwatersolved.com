@@ -20,6 +20,7 @@
 | `/blog/air-injection-iron-filter-troubleshooting/` | B004FVZHLC AFWFilters Air Injection Silver 10; B0C93PNSS1 Oceanic AIO 12x52 | End of "A Backwash Too Weak for the Well" and in "Iron or Sulfide Above What the Unit Is Rated For" (added 2026-12-03, master plan item 014) |
 | `/blog/how-to-rebed-a-water-softener/` | B01N7G2UHT ResinTech CG10 | "Before You Start: Measure the Tank and Gather the Parts", after the parts list (added 2026-12-03, master plan item 015) |
 | `/blog/uv-water-system-maintenance/` | B00LQK8Y06 VIQUA VH410M; B0054RB5HG VIQUA VH410 | "When the Sensor Reports Low UV" (VH410M) and "When to Replace the Whole Unit" (VH410) (added 2026-12-04, master plan item 019) |
+| `/blog/well-water-musty-or-earthy-smell/` | B01M8L30KQ Oceanic 1 cu ft GAC on a Fleck 5600 | "Test, Shock, Then Treat: the Order for Well Odors", after the step where UGA names carbon for an odor that persists (added 2026-12-04, master plan item 021) |
 
 ## The rules for this experiment
 

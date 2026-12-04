@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" role="img" aria-labelledby="wmo-title wmo-desc">
+<title id="wmo-title">Musty or earthy well water smell: checks that locate the source</title>
+<desc id="wmo-desc">Decision chart for a musty, earthy, grassy or fishy smell in well water. Fuel, solvent, chemical, detergent or sewage smells go straight to the health department and a certified lab, rotten egg goes to the sulfur guide, and four checks in order separate the drain, some fixtures, the house plumbing, the softener, and the pressure tank or well.</desc>
+<defs>
+<marker id="wmo-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#52697a"/></marker>
+</defs>
+<rect width="760" height="660" fill="#ffffff"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2f4a">Odd smell in well water: route it, then locate it</text>
+
+<!-- Triage row A: chemical -->
+<rect class="box" x="30" y="62" width="300" height="54" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="180" y="85" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Fuel, solvent, sharp chemical,</text>
+<text x="180" y="104" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">detergent or sewage smell</text>
+<rect class="box" x="430" y="62" width="300" height="54" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="580" y="85" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">Stop. Call the health department</text>
+<text x="580" y="104" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">and test at a certified lab</text>
+<path class="ln" d="M330,89 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+
+<!-- Triage row B: rotten egg -->
+<rect class="box" x="30" y="132" width="300" height="44" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="180" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Rotten egg smell</text>
+<rect class="box" x="430" y="132" width="300" height="44" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="580" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">Hydrogen sulfide: the sulfur guide</text>
+<path class="ln" d="M330,154 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+
+<path class="ln" d="M30,198 H730" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="30" y="226" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0b2f4a">Musty, earthy, grassy or fishy: run the checks in order</text>
+<text x="80" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">CHECK</text>
+<text x="580" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#52697a">LIKELY SOURCE</text>
+
+<!-- Check 1 -->
+<rect class="box" x="30" y="256" width="300" height="54" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="180" y="279" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">1. Glass swirled away from the</text>
+<text x="180" y="298" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">sink: no smell in the glass?</text>
+<rect class="box" x="430" y="256" width="300" height="54" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="580" y="279" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">The drain</text>
+<text x="580" y="298" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">clean, disinfect and flush it</text>
+<path class="ln" d="M330,283 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="366" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Yes</text>
+<path class="ln" d="M180,310 V334" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="192" y="327" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No</text>
+
+<!-- Check 2 -->
+<rect class="box" x="30" y="336" width="300" height="54" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="180" y="359" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">2. Only certain faucets</text>
+<text x="180" y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">smell, not all of them?</text>
+<rect class="box" x="430" y="336" width="300" height="54" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="580" y="359" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Those fixtures</text>
+<text x="580" y="378" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">or the pipes that feed them</text>
+<path class="ln" d="M330,363 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="366" y="354" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Yes</text>
+<path class="ln" d="M180,390 V414" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="192" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No</text>
+
+<!-- Check 3 -->
+<rect class="box" x="30" y="416" width="300" height="54" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="180" y="439" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">3. Gone after running the</text>
+<text x="180" y="458" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">water for a few minutes?</text>
+<rect class="box" x="430" y="416" width="300" height="54" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="580" y="439" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">House plumbing</text>
+<text x="580" y="458" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">water that stood in the pipes</text>
+<path class="ln" d="M330,443 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="366" y="434" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Yes</text>
+<path class="ln" d="M180,470 V494" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="192" y="487" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No</text>
+
+<!-- Check 4 -->
+<rect class="box" x="30" y="496" width="300" height="54" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="180" y="519" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">4. Softened taps smell, but an</text>
+<text x="180" y="538" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#0b2f4a">untreated tap does not?</text>
+<rect class="box" x="430" y="496" width="300" height="54" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="580" y="519" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">The softener</text>
+<text x="580" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">clean the brine tank, then sanitize</text>
+<path class="ln" d="M330,523 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="366" y="514" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">Yes</text>
+<path class="ln" d="M180,550 V574" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+<text x="192" y="567" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0b2f4a">No</text>
+
+<!-- Result 5 -->
+<rect class="box" x="30" y="576" width="300" height="54" rx="8" fill="#f1f5f9" stroke="#0b2f4a" stroke-width="2"/>
+<text x="180" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Every tap, hot and cold,</text>
+<text x="180" y="618" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">and it does not clear</text>
+<rect class="box" x="430" y="576" width="300" height="54" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="580" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Pressure tank or the well</text>
+<text x="580" y="618" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">lab test first, then shock, then carbon</text>
+<path class="ln" d="M330,603 H428" fill="none" stroke="#52697a" stroke-width="2.5" marker-end="url(#wmo-ah)"/>
+</svg>

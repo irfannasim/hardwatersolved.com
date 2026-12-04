@@ -3562,6 +3562,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** An alarm decoder table with every VIQUA display code and tone and the manual's own fix, plus an SVG check order for a low UV reading built from the manual's five causes; lamp, sleeve, sensor and sanitizing steps from the VIQUA owner's manual only
 - **Links:** up H5; across well-water-treatment-train-order, filter-before-or-after-water-softener, sediment-prefilter-before-a-softener, why-well-water-chemistry-changes, water-softener-tripping-breaker-or-gfci, water-softener-maintenance-schedule; guide best-uv-systems-for-well-water; in from well-water-treatment-train-order, filter-before-or-after-water-softener, H5
 
+### 392. Musty, Earthy or Fishy Well Water: Non-Sulfur Odors Traced ✅ Published — 2026-12-04 — /blog/well-water-musty-or-earthy-smell/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H5
+- **Funnel role:** Symptom diagnosis that routes to cleaning, a lab test, or carbon only when warranted
+- **Search intent:** A well owner with a musty, earthy or fishy (non-sulfur) odor wants the cause and what to do
+- **Focus keyword:** `musty or earthy smell in well water`
+- **Meta title:** `Musty or Earthy Smell in Well Water: Find the Real Source`
+- **Slug:** `/blog/well-water-musty-or-earthy-smell/`
+- **Meta description:** `A musty or earthy smell in well water often starts in a drain, the pipes, the pressure tank or the well. Four checks find it. Chemical odors go to a lab.`
+- **Source:** master article plan item 021
+- **Unique angle:** Decision table and SVG chart from UGA, EPA, NDSU, Penn State and Minnesota Health: chemical, fuel and sewage odors go straight to the health department and a lab; musty, earthy and fishy odors get four checks in order (drain, fixtures, plumbing and softener, then pressure tank or well) before any treatment
+- **Links:** up H5; across sulfur-smell-after-water-softener, brine-tank-smells, how-to-sanitize-a-water-softener, iron-bacteria-in-well-water, why-well-water-chemistry-changes, can-a-water-softener-remove-tannins, water-test-panel-before-treatment, shock-chlorination-and-water-softener, how-well-water-chlorination-systems-work, well-water-treatment-train-order; guide best-carbon-prefilters-for-water-softeners; in from sulfur-smell-after-water-softener, brine-tank-smells, H5
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)

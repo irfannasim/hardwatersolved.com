@@ -71,7 +71,7 @@ The Minnesota Department of Health's advice for this case is to contact the inst
 
 ## Musty or Earthy: A Tank That Sat Still
 
-A musty, earthy or mildew smell usually traces back to time. Water that stands still in a softener gives anything living in it a chance to grow.
+A musty, earthy or mildew smell usually traces back to time. Water that stands still in a softener gives anything living in it a chance to grow. If untreated taps smell musty too, the softener is not the source: [musty, earthy or fishy well water](/blog/well-water-musty-or-earthy-smell/) traces the smell from the drain back to the well.
 
 DuPont, a major resin maker, says in its technical note on [preventing biological growth on ion exchange resins](https://www.dupont.com/content/dam/water/amer/us/en/water/public/documents/en/IER-Preventing-Biological-Growth-Testing-TechFact-45-D01092-en.pdf) that "most biological growth problems are caused by inactivity of the resin during extended storage in the vessel or under pH neutral conditions, such as water softeners." The same note describes concentrated salt solution as biostatic: it stops growth. That is why two situations produce most musty brine tanks:
 

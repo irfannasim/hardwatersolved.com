@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="wmf-title wmf-desc">
+<title id="wmf-title">Musty, earthy or fishy well water smell</title>
+<desc id="wmf-desc">Illustration of a glass of well water with odor lines rising from it, labelled with the non-sulfur smells the article traces: musty, earthy and fishy.</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="600" y="76" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Musty, earthy or fishy well water</text>
+<text x="600" y="120" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="middle" fill="#52697a">Find where the smell starts before you treat it</text>
+<path class="ln" d="M550 250 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#52697a" stroke-width="3"/>
+<path class="ln" d="M600 250 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#52697a" stroke-width="3"/>
+<path class="ln" d="M650 250 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#52697a" stroke-width="3"/>
+<path d="M500 270 L700 270 L676 560 L524 560 Z" fill="#ffffff" stroke="#3a5a72" stroke-width="4" stroke-linejoin="round"/>
+<path d="M509 340 L691 340 L676 556 L524 556 Z" fill="#dbeafe"/>
+<path class="ln" d="M509 340 L691 340" fill="none" stroke="#0e7490" stroke-width="3"/>
+<path class="ln" d="M522 300 L540 520" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+<rect class="box" x="250" y="300" width="186" height="52" rx="26" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="343" y="335" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Musty</text>
+<rect class="box" x="250" y="430" width="186" height="52" rx="26" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="343" y="465" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Earthy</text>
+<rect class="box" x="764" y="365" width="186" height="52" rx="26" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="857" y="400" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0b2f4a">Fishy</text>
+<path class="ln" d="M436 326 L503 320" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<path class="ln" d="M436 456 L512 450" fill="none" stroke="#52697a" stroke-width="1.5"/>
+<path class="ln" d="M764 391 L692 391" fill="none" stroke="#52697a" stroke-width="1.5"/>
+</svg>
