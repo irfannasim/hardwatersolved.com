@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 18 of 29 done (11 open). On hold: 12. Dropped/merged: 33.**
+**Progress: 18 of 28 done (10 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -112,10 +112,6 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: annual lamp change, sleeve cleaning, what the UV sensor alarm means, prefiltering. Equipment upkeep, not disinfection claims.
   - Links to: well-water-treatment-train-order, filter-before-or-after-water-softener; guide: best-uv-systems-for-well-water. From: well-water-treatment-train-order.
   - Sources: VIQUA VH410/VH410M owner's manual (already cited on the UV guide).
-- [ ] 020 | how-to-read-a-well-water-test-report | How to Read a Well Water Test Report, Line by Line | Testing | CLUSTER: "hard water testing" 20/78.7; testing pages | none | NOEVID
-  - Intent: reading a full panel (hardness, iron, manganese, pH, TDS, sulfide, alkalinity) in the order that decides equipment. water-test-panel-before-treatment covers what to order and how-to-read-a-water-hardness-report covers hardness only. Health parameters are routed to the lab and health department.
-  - Links to: water-test-panel-before-treatment, how-to-read-a-water-hardness-report, interpreting-ph-and-hardness-together, test-iron-and-manganese-before-sizing. From: water-test-panel-before-treatment, how-to-read-a-water-hardness-report.
-  - Sources: EPA secondary standards; state extension well-test interpretation guides.
 - [ ] 021 | well-water-musty-or-earthy-smell | Musty, Earthy or Fishy Well Water: Non-Sulfur Odors Traced | Well water | NOEVID (sulfur cluster 1,110 impr on the sulfur guide) | B01M8L30KQ (Oceanic 1 cu ft GAC on Fleck 5600), B00D0I7WN2 (AFWFilters catalytic carbon 15) | ASIN-OK
   - Intent: odors that are not rotten egg. Chemical, fuel or solvent odors are sent to the health department and a lab, with no treatment advice.
   - Links to: sulfur-smell-after-water-softener, brine-tank-smells, iron-bacteria-in-well-water; guide: best-carbon-prefilters-for-water-softeners. From: sulfur-smell-after-water-softener, brine-tank-smells.
@@ -182,6 +178,7 @@ Do not write these until the blocker is cleared. If one is cleared, move it into
 These were considered and rejected. Do not re-propose them. "→" names the page that already answers the intent; where GSC shows demand, the fix is to improve that page, not to write a new one.
 
 | Candidate | Reason |
+| 020 How to read a well water test report, line by line (`how-to-read-a-well-water-test-report`) | Duplicate, found on reading the pages before drafting (2026-12-04) → how-to-read-a-water-hardness-report ("How to Read a Water Hardness Report From a Lab": a full sample panel with units, reporting limit, ND and the Standard column) and water-test-panel-before-treatment ("Reading the Results in the Right Order"). Gaps (µg/L vs mg/L, MCL vs SMCL columns, coliform and nitrate-as-N lines, lab qualifier flags) belong as one short section in the hardness-report page, not a new article |
 |---|---|
 | Clack WS1 programming; Clack WS1 error codes | → clack-ws1-water-softener-review (four-menu walk-through, error codes) and water-softener-error-code-or-blank-display |
 | Fleck 5600SXT error codes | → water-softener-error-code-or-blank-display (cross-manufacturer table) |
@@ -245,7 +242,7 @@ One consolidated list of products that the owner should check on Amazon and send
 
 | # | Product type | Suggested Amazon search | Articles that need it |
 |---|---|---|---|
-| 1 | Total hardness drop-count test kit (gpg) | `total hardness test kit drop count gpg` | 003, 020 |
+| 1 | Total hardness drop-count test kit (gpg) | `total hardness test kit drop count gpg` | 003 |
 | 2 | Pocket pH meter, ATC, two-point calibration, ±0.1 pH | `pH meter ATC two point calibration 0.01 resolution` | 005, 013 |
 | 3 | pH buffer solutions 4.01 / 7.00 | `pH buffer solution 4.01 7.00 calibration` | 005, 013 |
 | 4 | Calcite (and Corosex) neutralizer refill media | `calcite media acid neutralizer refill` | 013 |
