@@ -1,7 +1,7 @@
 ---
 title: "Well Water Treatment Maintenance Calendar: Every Stage, Every Season"
 seoTitle: "Well Water Treatment Maintenance Calendar: 7 Stages, 1 Plan"
-seoDescription: "A well water treatment maintenance calendar for sediment, iron filter, neutralizer, softener, carbon, UV and the yearly well test, with each maker's interval."
+seoDescription: "A well water treatment maintenance calendar for sediment, iron filter, neutralizer, softener, carbon, UV and the yearly test, with each maker's interval."
 excerpt: "A well system with five or six treatment stages comes with five or six manuals, each with its own schedule. This page puts them on one calendar: what the valves do by themselves every few days, a monthly walk from the pressure tank to the UV, the readings that set your own intervals, one yearly service day, and the events that should bring a check forward. Every interval comes from the maker's manual or an agency, and each stage links to its own how-to."
 date: "2026-12-04"
 author: "Irfan Nasim"

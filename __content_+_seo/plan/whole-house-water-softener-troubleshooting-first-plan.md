@@ -3596,7 +3596,7 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Focus keyword:** `well water treatment maintenance calendar`
 - **Meta title:** `Well Water Treatment Maintenance Calendar: 7 Stages, 1 Plan`
 - **Slug:** `/blog/well-water-treatment-maintenance-calendar/`
-- **Meta description:** `A well water treatment maintenance calendar for sediment, iron filter, neutralizer, softener, carbon, UV and the yearly well test, with each maker's interval.`
+- **Meta description:** `A well water treatment maintenance calendar for sediment, iron filter, neutralizer, softener, carbon, UV and the yearly test, with each maker's interval.`
 - **Source:** master article plan item 023
 - **Unique angle:** One SVG calendar grid for the whole train (sediment, iron filter, neutralizer, softener, carbon, UV, yearly well test), each interval tied to the maker's manual or EPA; a table of where a missed upstream task shows up downstream; a yearly service day ordered so the UV goes last
 - **Links:** up H5; across well-water-treatment-train-order, sediment-prefilter-before-a-softener, air-injection-iron-filter-troubleshooting, acid-neutralizer-maintenance, water-softener-maintenance-schedule, carbon-filter-and-water-softener-together, how-well-water-chlorination-systems-work, uv-water-system-maintenance, well-pump-flow-and-backwashing; guide best-uv-systems-for-well-water; in from water-softener-maintenance-schedule, well-water-treatment-train-order, acid-neutralizer-maintenance, H5
