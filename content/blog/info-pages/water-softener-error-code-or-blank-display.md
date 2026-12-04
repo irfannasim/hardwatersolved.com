@@ -85,6 +85,7 @@ Honesty about the gaps matters more here than completeness, because a wrong code
 - **Whirlpool models other than the WHES40 family**, and other retail brands built by contract manufacturers, may use different codes even where the cabinet looks similar. If a failed board on either retail brand pushes you towards replacing the unit, [compare Whirlpool and GE on real capacity, warranty and parts availability](/blog/whirlpool-vs-ge-water-softener/) first.
 - **EcoWater dealer units.** EcoWater's manuals number their codes 1, 3, 4 and 5, shown as Err01, Err1 or "Error code: 1" depending on the series. They are covered with the salt messages and HydroLink alerts in [EcoWater water softener troubleshooting](/blog/ecowater-water-softener-troubleshooting/).
 - **WaterBoss 700, 900 and 950.** The four-button controller shows E1 to E5 (Home not found, Motor error, Home offset, Home latched, Memory Error), which [WaterBoss water softener troubleshooting](/blog/waterboss-water-softener-troubleshooting/) explains alongside the manual's resets.
+- **Hague WaterMax.** Hague's manuals list no numbered codes; a blank screen, the flow indicator and the rest of Hague's troubleshooting table are covered in [Hague WaterMax troubleshooting](/blog/hague-watermax-troubleshooting/).
 
 If your code is not in the table, the family approach still works: read your manual's one-line description, decide whether it describes the motor, the sensor, the memory or the meter, and use the matching section below.
 

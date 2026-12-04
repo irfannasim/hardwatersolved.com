@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" role="img" aria-labelledby="hwd-title hwd-desc">
+<title id="hwd-title">Hague WaterMax brine water depth by salt setting</title>
+<desc id="hwd-desc">Scale of the water depth in a Hague WaterMax brine cabinet, measured from the cabinet floor, for salt settings of 3.0, 6.2, 9.6 and 14.4 pounds in Modes 1 and 3 and in Mode 2, from Hague's Salt Depths table.</desc>
+<rect width="760" height="590" fill="#ffffff"/>
+<text x="380" y="40" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Hague WaterMax: brine water depth by salt setting</text>
+<text x="380" y="66" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#52697a">Measured from the floor of the brine cabinet (Hague Salt Depths table)</text>
+<text x="190" y="118" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Modes 1 and 3</text>
+<text x="490" y="118" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2f4a">Mode 2 (Absolute Brining)</text>
+<line class="ln" x1="120" y1="140" x2="120" y2="500" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="500" x2="120" y2="500" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="440" x2="120" y2="440" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="380" x2="120" y2="380" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="320" x2="120" y2="320" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="260" x2="120" y2="260" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="200" x2="120" y2="200" stroke="#3a5a72" stroke-width="1.5"/>
+<line class="ln" x1="112" y1="140" x2="120" y2="140" stroke="#3a5a72" stroke-width="1.5"/>
+<text x="104" y="505" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">0 in</text>
+<text x="104" y="445" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">4</text>
+<text x="104" y="385" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">8</text>
+<text x="104" y="325" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">12</text>
+<text x="104" y="265" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">16</text>
+<text x="104" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">20</text>
+<text x="104" y="145" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52697a">24 in</text>
+<rect x="140" y="140" width="100" height="360" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<line x1="143" y1="367" x2="237" y2="367" stroke="#7c3aed" stroke-width="3"/>
+<line x1="143" y1="320" x2="237" y2="320" stroke="#7c3aed" stroke-width="3"/>
+<line x1="143" y1="252" x2="237" y2="252" stroke="#7c3aed" stroke-width="3"/>
+<line x1="143" y1="170" x2="237" y2="170" stroke="#7c3aed" stroke-width="3"/>
+<text x="252" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">14.4 lb: 22 in</text>
+<text x="252" y="257" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">9.6 lb: 16-1/2 in</text>
+<text x="252" y="325" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">6.2 lb: 12 in</text>
+<text x="252" y="372" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">3.0 lb: 8-7/8 in</text>
+<rect x="440" y="140" width="100" height="360" rx="8" fill="#ffffff" stroke="#3a5a72" stroke-width="3"/>
+<line x1="443" y1="410" x2="537" y2="410" stroke="#7c3aed" stroke-width="3"/>
+<line x1="443" y1="367" x2="537" y2="367" stroke="#7c3aed" stroke-width="3"/>
+<line x1="443" y1="339" x2="537" y2="339" stroke="#7c3aed" stroke-width="3"/>
+<line x1="443" y1="296" x2="537" y2="296" stroke="#7c3aed" stroke-width="3"/>
+<text x="552" y="301" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">14.4 lb: 13-5/8 in</text>
+<text x="552" y="344" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">9.6 lb: 10-3/4 in</text>
+<text x="552" y="372" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">6.2 lb: 8-7/8 in</text>
+<text x="552" y="415" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0b2f4a">3.0 lb: 6 in</text>
+<text x="380" y="535" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Mode 2 depths are 50% of the full brine refill, so the water sits lower for the same salt.</text>
+<text x="380" y="558" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52697a">Ask the dealer which mode and salt setting are programmed before you compare.</text>
+</svg>

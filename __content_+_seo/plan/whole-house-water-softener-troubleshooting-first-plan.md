@@ -3627,6 +3627,19 @@ Eleven hub pages anchor the site. Every spoke links up to its hub; hubs link dow
 - **Unique angle:** SVG map of the eight Aquatrol screens with their factory defaults; flags two defaults that look like faults (Timer mode with a 72-hour override, and the SET-8 brine fill default against the manual's own 6, 8 and 10 minute table); sorts the manual's ten-row fault table into owner checks and Aquasure or installer jobs
 - **Links:** up H4; across how-to-set-hardness-on-a-water-softener, water-softener-settings-calculator, water-softener-error-code-or-blank-display, metered-vs-timer-based-water-softeners, what-time-should-a-water-softener-regenerate, water-softener-keeps-losing-settings, water-softener-salt-bridge, brine-tank-full-of-water-or-overflowing; guide aquasure-harmony-review; in from how-to-set-hardness-on-a-water-softener, H4
 
+### 397. Hague WaterMax Troubleshooting: What an Owner Can Check ✅ Published — 2026-12-04 — /blog/hague-watermax-troubleshooting/
+- **Publish in:** Batch Additions 4 (master plan Day 2)
+- **Hub:** H4
+- **Funnel role:** Support for owners of a dealer-sold Hague WaterMax
+- **Search intent:** What a WaterMax owner can check before a dealer visit
+- **Focus keyword:** `hague watermax troubleshooting`
+- **Meta title:** `Hague WaterMax Troubleshooting: Simple Owner Checks`
+- **Slug:** `/blog/hague-watermax-troubleshooting/`
+- **Meta description:** `Hague WaterMax troubleshooting from Hague's manuals: the salt, brine depth, bypass, drain and display checks you can do, and what to leave to the dealer.`
+- **Source:** master article plan item 026
+- **Unique angle:** Hague's own troubleshooting table split into owner checks and dealer jobs for both the 60 Series and the Signature Series; a flow-indicator leak and metering test, and SVG of the brine water depth to expect for each salt setting and mode from Hague's Salt Depths table
+- **Links:** up H4; across water-softener-error-code-or-blank-display, when-to-call-a-water-softener-technician, how-to-clean-a-water-softener-brine-tank, water-softener-salt-bridge, brine-tank-full-of-water-or-overflowing, water-softener-drain-line-requirements, water-softener-stuck-in-regeneration, how-to-read-a-water-softener-warranty; guide hague-watermax-review; in from when-to-call-a-water-softener-technician, water-softener-error-code-or-blank-display, H4
+
 ---
 
 # Part 2 — Commercial Intent Layer (112 articles)
