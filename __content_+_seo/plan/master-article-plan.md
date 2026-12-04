@@ -1,6 +1,6 @@
 # Master Article Plan: informational and troubleshooting articles
 
-**Progress: 26 of 28 done (2 open). On hold: 12. Dropped/merged: 34.**
+**Progress: 27 of 28 done (1 open). On hold: 12. Dropped/merged: 34.**
 
 *Update the Progress line every time you tick a box. `npm run plan:status` checks that it matches the list.*
 
@@ -140,7 +140,7 @@ Created 2026-12-02. This is the single queue for new informational and troublesh
   - Intent: the codes the existing cross-manufacturer table explicitly leaves out ("Other Fleck … controls have their own tables").
   - Links to: water-softener-error-code-or-blank-display, servicing-a-water-softener-control-valve; guides: fleck-9100sxt-review, best-water-softener-replacement-valves. From: water-softener-error-code-or-blank-display.
   - Sources: Pentair Fleck 2510SXT, 5810/5812 and 9100SXT service manuals.
-- [ ] 028 | fleck-5600-mechanical-timer-setting | Setting a Fleck 5600 Mechanical Timer: Skipper Wheel, Time and Regeneration Length | Installation & settings | NOEVID | B0BVGSG7DS, B004N8ADBQ (Fleck 5600SXT heads, for replacing an old timer valve) | ASIN-OK
+- [x] 028 | fleck-5600-mechanical-timer-setting | Setting a Fleck 5600 Mechanical Timer: Skipper Wheel, Time and Regeneration Length | Installation & settings | NOEVID | B0BVGSG7DS, B004N8ADBQ (Fleck 5600SXT heads, for replacing an old timer valve) | ASIN-OK | done c26be00 2026-12-04
   - Intent: the older mechanical (non-SXT) timer: day pins, time-of-day dial and cycle pins. The SXT pages do not cover it.
   - Links to: metered-vs-timer-based-water-softeners, how-to-set-hardness-on-a-water-softener, what-time-should-a-water-softener-regenerate; guide: best-water-softener-replacement-valves. From: metered-vs-timer-based-water-softeners.
   - Sources: Pentair Fleck 5600 mechanical timer service manual.
